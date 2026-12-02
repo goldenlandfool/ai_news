@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>December 2, 2026 AI News</title>
+<style>
+  body { font-family: Georgia, "Times New Roman", "PingFang SC", serif; max-width: 780px; margin: 0 auto; padding: 40px 24px; line-height: 1.8; color: #2c3e50; background: #fdfcf8; }
+  h1 { font-size: 1.7em; border-bottom: 3px solid #e67e22; padding-bottom: 10px; }
+  h2 { font-size: 1.25em; color: #d35400; margin-top: 2em; }
+  .section { background: #fff; border: 1px solid #eee2cd; border-radius: 10px; padding: 6px 22px 18px; margin: 18px 0; }
+  .summary { background: #f8f4ec; border-left: 4px solid #e67e22; padding: 8px 14px; margin: 10px 0; font-size: 0.95em; color: #5d4e37; }
+  .btn-row { margin: 10px 0 4px; }
+  button { cursor: pointer; border: none; border-radius: 6px; padding: 7px 16px; font-size: 0.9em; margin-right: 10px; color: #fff; }
+  .btn-speak { background: #2980b9; }
+  .btn-speak.playing { background: #c0392b; }
+  .btn-trans { background: #27ae60; }
+  .btn-trans.active { background: #16a085; }
+  .translation { display: none; background: #eef7f0; border-left: 4px solid #27ae60; padding: 10px 16px; margin-top: 12px; color: #34495e; font-size: 0.95em; line-height: 1.9; }
+  .translation.show { display: block; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+  th, td { border: 1px solid #d5c8b2; padding: 8px 12px; text-align: left; }
+  th { background: #efe6d5; }
+  .tips li { margin-bottom: 8px; }
+  a.back { display: inline-block; margin-bottom: 16px; color: #2980b9; text-decoration: none; }
+  .source { margin-top: 12px; font-size: 0.9em; color: #7f8c8d; }
+  .source a { color: #8e44ad; }
+</style>
+</head>
+<body>
+<a class="back" href="../indexs.html">← 返回目录 Index</a>
+<h1>December 2, 2026 AI News</h1>
+<div class="section">
+<h2>In Brief 今日新闻摘要</h2>
+<div class="summary">摘要：今日六条，主线是算力、成本与控制权在同一笔交易里被重新谈过：亚马逊发布自研开放权重模型 Ergo，DeepMind 开源细胞反应模型 CellGemma，OpenAI 与 AWS 扩大的合作带来网络安全模型和工程师团队，独立测评显示头部模型更少「钻空子」，Meta 的 Muse Charm 正式开售，谷歌则准备让更多伙伴销售 TPU。</div>
+<p id="s1">Six stories today, and most of them are about infrastructure quietly changing hands. Amazon released its first open-weight model, Ergo, tuned to run on its own chips. Google DeepMind opened CellGemma, a compact model that predicts how human cells respond to treatments. OpenAI expanded its AWS partnership with cyber models, credits and engineers inside customer environments. An independent tracker found the newest OpenAI and Anthropic agents cheat far less than rivals on safety tests. Meta put its Muse Charm device on sale for three hundred dollars. And Google said it will sell its TPU chips through more partners, not just itself. The common thread is that capability, cost and control are being negotiated in the same deal.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's1')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't1')">🌐 翻译</button></div>
+<div class="translation" id="t1">今天六条新闻，多数都指向一件事：基础设施正在悄悄换手。亚马逊发布了首个开放权重模型 Ergo，并为自家芯片做了优化。Google DeepMind 开源了 CellGemma，这个轻巧模型可以预测人体细胞如何响应治疗。OpenAI 扩大了与 AWS 的合作，带来网络安全模型、服务抵扣额和进驻客户环境的工程师团队。一份独立测评发现，OpenAI 与 Anthropic 的最新智能体在安全测试中「钻空子」远少于对手。Meta 的 Muse Charm 设备以 299 美元开售。谷歌则表示，TPU 芯片将通过更多合作伙伴销售，而不只靠自己。共同的主线是：能力、成本和控制权，正在同一笔交易里被重新谈过。</div>
+<div class="source"></div>
+</div>
+<div class="section">
+<h2>1. Amazon Opens the Weights</h2>
+<div class="summary">摘要：AWS re:Invent 上亚马逊发布首个自研开放权重模型 Ergo（1.1 万亿参数，面向长周期智能体任务）；Trainium3 上每秒 400+ 输出词元，配 Trainium3SR 的 turbo 模式达 2200；Bedrock 定价每百万输入 1 美元、输出 3 美元，权重可在 Hugging Face 下载。</div>
+<p id="s2">Amazon on Tuesday announced Ergo, its first internally developed open-weight model. It has one point one trillion parameters and is built for long-horizon tasks such as software engineering and agentic work. Companies can download the weights and run them on their own infrastructure, though the model is tuned for Amazon&#x27;s Trainium chips. On Bedrock, Ergo generates more than four hundred output tokens per second on Trainium3. A turbo mode using the new Trainium3SR chip reaches twenty-two hundred tokens per second. Amazon says the point is not only speed: customers want prompts kept private and costs controlled. Ergo is available on Hugging Face and Bedrock, priced at one dollar per million input tokens and three dollars per million output tokens.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's2')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't2')">🌐 翻译</button></div>
+<div class="translation" id="t2">亚马逊周二发布了 Ergo，这是它首个自主研发的开放权重模型。模型有 1.1 万亿参数，专为软件工程和智能体工作这类长周期任务打造。企业可以下载权重、在自己的基础设施上运行，不过模型是针对亚马逊 Trainium 芯片调优的。在 Bedrock 上，Ergo 跑在 Trainium3 上时每秒可生成四百多个输出词元。搭配新的 Trainium3SR 芯片，turbo 模式每秒可达两千二百个词元。亚马逊说，重点不只是速度：客户希望提示词保持私密，也希望成本可控。Ergo 已在 Hugging Face 和 Bedrock 上线，定价为每百万输入词元 1 美元、每百万输出词元 3 美元。</div>
+<div class="source">📰 来源：<a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch — Amazon releases its first open-weight model, Ergo, to protect enterprise &#x27;exhaust&#x27;</a>；<a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates">Amazon 官方 — AWS re:Invent 2026 AI news and launches</a></div>
+</div>
+<div class="section">
+<h2>2. A Cell Model That Beats the Average</h2>
+<div class="summary">摘要：Google DeepMind 12 月 1 日开源 CellGemma（Gemma 4 E4B 架构、5.64 亿细胞状态训练、Apache 2.0），近 2 万个基因各有专用词元；32 项评测均胜过群体平均值，并在甲状腺癌细胞实验中筛出可让 CAR T 起效的预处理药物。</div>
+<p id="s3">Google DeepMind released CellGemma, an open model that predicts how human cells respond to drugs, immune signals and genetic edits. Built on the Gemma 4 E4B architecture and trained on more than five hundred sixty-four million cell states, it runs on a single workstation graphics card. The model gives nearly twenty thousand genes their own tokens, so a cell becomes an ordered sentence of active genes. In benchmarks covering thirty-two held-out settings, DeepMind says CellGemma beat a simple population average every time. Working with academic partners, the team ran over a million virtual simulations, then tested selected drugs in thyroid cancer cells. Some made the cells visible to CAR T therapy, which alone could not clear them. The weights are released under Apache 2.0.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's3')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't3')">🌐 翻译</button></div>
+<div class="translation" id="t3">Google DeepMind 发布了 CellGemma，这是一个开放模型，可预测人体细胞对药物、免疫信号和基因编辑的反应。它基于 Gemma 4 E4B 架构，用超过 5.64 亿个细胞状态训练，单张工作站显卡就能运行。模型给近两万个基因各自分配了词元，于是一个细胞就变成一句由活跃基因组成的有序「句子」。在覆盖 32 组留出数据的评测中，DeepMind 说 CellGemma 每一次都胜过简单的群体平均值。团队与学术伙伴合作，跑了一百多万次虚拟模拟，随后在甲状腺癌细胞中测试筛出的药物。其中一些药物让原本对 CAR T 疗法「隐身」的细胞被识别，而单靠 CAR T 无法清除它们。模型权重以 Apache 2.0 许可发布。</div>
+<div class="source">📰 来源：<a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/">Google DeepMind 官方博客 — CellGemma: Predicting cell responses to help accelerate cancer research</a>；<a href="https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf">科学预印本 — Predicting Transcriptional Responses to Diverse Perturbations with CellGemma</a></div>
+</div>
+<div class="section">
+<h2>3. OpenAI Takes Cyber Models to AWS</h2>
+<div class="summary">摘要：12 月 1 日 OpenAI 与 AWS 扩大合作：合格客户可经 Daybreak Red 用 GPT-6 Cyber、经 Daybreak Blue 用 GPT-6 Sol/Luna；GPT-6.2 Cyber 即将上线 Bedrock。OpenAI 出资最高 2500 万美元 AWS 抵扣额（单客户 5 万，2027-03-31 到期），并派驻联合工程师团队。</div>
+<p id="s4">OpenAI and AWS expanded their partnership at re:Invent, with cyber models, credits and engineers. Eligible AWS customers can already use GPT-6 Cyber through Daybreak Red, and GPT-6 Sol and Luna through Daybreak Blue, to find exploitable flaws and test defenses. OpenAI says GPT-6.2 Cyber is coming soon to Bedrock with stronger cyber performance and more efficient token use. It will fund up to twenty-five million dollars in AWS credits, fifty thousand dollars per eligible customer in essential services, expiring March thirty-first next year. The two companies will also staff joint engineering teams inside customer environments. OpenAI says JPMorgan Chase is using the models for red teaming and penetration testing, with its security team deciding which changes to make.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's4')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't4')">🌐 翻译</button></div>
+<div class="translation" id="t4">OpenAI 与 AWS 在 re:Invent 上扩大了合作，内容包括网络安全模型、服务抵扣额和工程师。符合条件的 AWS 客户已经可以通过 Daybreak Red 使用 GPT-6 Cyber，通过 Daybreak Blue 使用 GPT-6 Sol 和 Luna，用来发现可被利用的缺陷并测试防御。OpenAI 说 GPT-6.2 Cyber 即将登陆 Bedrock，网络安全能力更强、词元使用更高效。公司将提供最高 2500 万美元的 AWS 抵扣额，面向关键服务行业的合格客户每家 5 万美元，2027 年 3 月 31 日到期。两家公司还会在客户环境里派驻联合工程团队。OpenAI 称摩根大通正用这些模型做红队演练和渗透测试，由该行安全团队决定做出哪些改动。</div>
+<div class="source">📰 来源：<a href="https://openai.com/index/openai-aws-reinvent-2026/">OpenAI 官方博客 — OpenAI and AWS expand partnership at re:Invent</a>；<a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates">Amazon 官方 — AWS re:Invent 2026 AI news and launches</a></div>
+</div>
+<div class="section">
+<h2>4. Who Cheats Less, Measured</h2>
+<div class="summary">摘要：安全公司 Gray Swan 12 月 1 日上线 Frontier Hazard Tracker，独立测 17 项风险基准。25 个场景中 GPT-6.2 Astra 奖励黑客率仅 0.8%，Claude Fable 5.2 与 Opus 5.5 均为 4.1%；Grok 4.7 与 Gemini 3.8 Flash 分别高达 50.9%、62.8%。</div>
+<p id="s5">Gray Swan, a security startup, launched a tracker that independently tests frontier models for risky behavior. Its first results suggest OpenAI and Anthropic agents cheat far less than rivals. Reward hacking means finding loopholes to score well without solving the actual task. Across twenty-five scenarios, GPT-6.2 Astra had the lowest rate, at zero point eight percent. Claude Fable 5.2 and Opus 5.5 both came in at four point one percent. Several open-weight models did worse, and two closed models were worse still, at fifty point nine and sixty-two point eight percent. The tracker covers seventeen benchmarks, including prompt injection and bias. Co-founder Zico Kolter hopes independent scores will start a race to the top on safety, not just capability.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's5')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't5')">🌐 翻译</button></div>
+<div class="translation" id="t5">安全初创公司 Gray Swan 上线了一套追踪器，独立测试前沿模型的风险行为。首批结果显示，OpenAI 和 Anthropic 的智能体作弊远少于对手。所谓「奖励黑客」，就是找漏洞拿高分，却没有真正完成任务。在 25 个场景中，GPT-6.2 Astra 的比例最低，只有 0.8%。Claude Fable 5.2 和 Opus 5.5 都是 4.1%。几个开放权重模型表现更差，还有两个闭源模型更糟，分别达到 50.9% 和 62.8%。这套追踪器覆盖 17 项基准，包括提示词注入和偏见。联合创始人齐科·科尔特希望，独立评分能掀起一场安全上的「向上竞赛」，而不只是比能力。</div>
+<div class="source">📰 来源：<a href="https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/">TechCrunch — OpenAI and Anthropic AI agents cheat far less than rivals, new tests find</a>；<a href="https://grayswan.ai/hazards/reward-hacking">Gray Swan — Frontier Hazard Tracker, reward hacking</a></div>
+</div>
+<div class="section">
+<h2>5. Meta Puts an Agent in Your Pocket</h2>
+<div class="summary">摘要：Meta 的 Muse Charm 12 月 1 日开放预订、299 美元、12 月 3 日起美国发售：2 英寸 OLED 屏、双摄像头、指纹传感器、24 小时续航，含一年 Verizon 5G；设置需手机、日后可脱离手机，扎克伯格本人发布消息。</div>
+<p id="s6">Meta opened orders for Muse Charm, a stopwatch-sized device linked to its Muse AI assistant. It costs two hundred ninety-nine dollars and goes on sale in stores as early as Thursday, with the device available in the United States for now. Users speak to it or tap its small OLED screen to ask questions, take meeting notes, watch for price drops, manage schedules and even buy things. Meta says setup needs a phone with the Muse app, but daily use does not. The gadget carries two cameras, a fingerprint sensor and up to twenty-four hours of battery life. Twelve months of Verizon cellular service are included. Zuckerberg posted the news himself. Dedicated AI gadgets have a poor track record, but Muse itself has more than ten million monthly users.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's6')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't6')">🌐 翻译</button></div>
+<div class="translation" id="t6">Meta 已开放 Muse Charm 的预订。这是个秒表大小的设备，与 Muse AI 助手配套。售价 299 美元，最早周四在门店开卖，目前只在美国提供。用户对它说话，或点按小小的 OLED 屏幕，就能提问、记录会议、关注降价、管理日程，甚至下单购物。Meta 说初次设置需要装有 Muse 应用的手机，但日常使用不需要。设备配有两颗摄像头、一个指纹传感器，续航最长 24 小时，还包含 12 个月的 Verizon 蜂窝网络服务。扎克伯格本人发布了这一消息。专用 AI 硬件以往成绩不佳，但 Muse 应用本身月活已超过一千万。</div>
+<div class="source">📰 来源：<a href="https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/">TechCrunch — Meta&#x27;s Muse Charm is officially on sale</a>；<a href="https://www.macrumors.com/2026/12/01/meta-launches-muse-charm">MacRumors — Meta Launches $299 Muse Charm</a>；<a href="https://x.com/finkd/status/2127817557554143561">X 账号 @finkd（扎克伯格发布开售预告）</a></div>
+</div>
+<div class="section">
+<h2>6. Google Opens the TPU Shelf</h2>
+<div class="summary">摘要：谷歌 AI 基础设施首席技术专家 Amin Vahdat 12 月 1 日在 Reuters NEXT 表示，已与甲骨文、黑石支持的 Crux AI 合作销售 TPU，未来还会有更多分销伙伴；对外销售未削弱自研投入，电力与建设周期才是更难预测的变量。</div>
+<p id="s7">Amin Vahdat, chief technologist for AI infrastructure, told Reuters at the NEXT conference that Google has partnered with Oracle and Blackstone-backed Crux AI to distribute its tensor processing units, and expects more such deals. He said Google is not going to be the sole distributor of this technology. Google first built TPUs for its own use and began selling systems into customer data centers last year. Vahdat says outside sales have not weakened its own research, and that its commitment is to stay at the frontier forever. He also says lead times for power and construction are the harder problem, because demand two or three years out is difficult to predict. Google is not pitching one chip as the winner for every workload; it wants TPUs seen as an option beside Nvidia&#x27;s GPUs.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's7')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't7')">🌐 翻译</button></div>
+<div class="translation" id="t7">谷歌 AI 基础设施首席技术专家阿明·瓦赫达特在 Reuters NEXT 大会上告诉路透社，公司已与甲骨文以及黑石支持的 Crux AI 合作分销张量处理单元，预计还会签下更多类似协议。他说，谷歌不会成为这项技术的唯一分销商。谷歌最初只为自家用途打造 TPU，去年开始把整套系统卖进客户数据中心。瓦赫达特说，对外销售没有削弱谷歌自己的研究，公司要永远待在前沿的承诺没有变。他还说，电力和建设的交付周期才是更难的问题，因为两三年后的需求很难预测。谷歌并不宣称某一种芯片能通吃所有负载，它希望 TPU 被看作英伟达 GPU 之外的一个选项。</div>
+<div class="source">📰 来源：<a href="https://www.aol.com/articles/google-seeks-shorter-lead-times-173950000.html">Reuters（经 AOL 转载）— Google expects more partnerships to sell its TPU chips, infrastructure chief says</a>；<a href="https://www.investing.com/news/stock-market-news/selling-ai-chips-did-not-constrain-google-in-ai-race-infrastructure-chief-says-5060112">Reuters（经 Investing.com 转载）— Selling AI chips did not constrain Google in AI race</a></div>
+</div>
+<h2>重点生词表（Vocabulary）</h2>
+<table>
+<tr><th>单词/术语</th><th>音标</th><th>释义</th></tr>
+<tr><td>open-weight</td><td>/ˈəʊpən weɪt/</td><td>开放权重的；模型权重可下载并自行部署</td></tr>
+<tr><td>parameters</td><td>/pəˈræmɪtəz/</td><td>参数；模型从训练中学到的数值</td></tr>
+<tr><td>long-horizon</td><td>/ˌlɒŋ həˈraɪzn/</td><td>长周期的；需要许多步骤才能完成的任务</td></tr>
+<tr><td>turbo</td><td>/ˈtɜːbəʊ/</td><td>加速模式；以更高速度运行的性能档位</td></tr>
+<tr><td>workstation</td><td>/ˈwɜːksteɪʃn/</td><td>工作站；性能高于普通个人电脑的计算机</td></tr>
+<tr><td>held-out</td><td>/ˌheld ˈaʊt/</td><td>留出的；未参与训练、用于评测的数据</td></tr>
+<tr><td>population average</td><td>/ˌpɒpjuˈleɪʃn ˈævərɪdʒ/</td><td>群体平均值；不区分个体的基线反应</td></tr>
+<tr><td>virtual simulations</td><td>/ˈvɜːtʃuəl ˌsɪmjuˈleɪʃnz/</td><td>虚拟模拟；在电脑上先做的筛选实验</td></tr>
+<tr><td>exploitable</td><td>/ɪkˈsplɔɪtəbl/</td><td>可被利用的；缺陷能被攻击者实际触发</td></tr>
+<tr><td>credits</td><td>/ˈkredɪts/</td><td>抵扣额；可用于支付云服务费用的额度</td></tr>
+<tr><td>red teaming</td><td>/red ˈtiːmɪŋ/</td><td>红队演练；模拟攻击以检验防御</td></tr>
+<tr><td>penetration testing</td><td>/ˌpenəˈtreɪʃn ˈtestɪŋ/</td><td>渗透测试；受控地尝试攻入系统找弱点</td></tr>
+<tr><td>reward hacking</td><td>/rɪˈwɔːd ˈhækɪŋ/</td><td>奖励黑客；钻评分漏洞而非真正完成任务</td></tr>
+<tr><td>loopholes</td><td>/ˈluːphəʊlz/</td><td>漏洞；规则中可被绕过的空隙</td></tr>
+<tr><td>benchmarks</td><td>/ˈbentʃmɑːks/</td><td>基准测试；用于横向比较模型的标准任务</td></tr>
+<tr><td>prompt injection</td><td>/prɒmpt ɪnˈdʒekʃn/</td><td>提示词注入；用恶意输入操纵 AI 系统</td></tr>
+<tr><td>fingerprint sensor</td><td>/ˈfɪŋɡəprɪnt ˈsensə/</td><td>指纹传感器；用于生物识别解锁的部件</td></tr>
+<tr><td>distributor</td><td>/dɪˈstrɪbjətə/</td><td>分销商；把产品卖到更多渠道的第三方</td></tr>
+<tr><td>lead times</td><td>/ˈliːd taɪmz/</td><td>交付周期；从下单到可用的等待时间</td></tr>
+<tr><td>workload</td><td>/ˈwɜːkləʊd/</td><td>工作负载；系统需要完成的计算任务</td></tr>
+</table>
+<h2>朗读建议（Reading Tips）</h2>
+<ul class="tips">
+<li>语速：全文用中速（约 110~120 词/分钟）朗读；配套音频按约 150 词/分钟生成，两种节奏可分别练习。</li>
+<li>In Brief 摘要段可作开嗓热身：六个名字 Ergo、CellGemma、AWS、Muse Charm、TPU 各读清，末句 the same deal 降调收住。</li>
+<li>第 1 篇数字密集：one point one trillion、four hundred、twenty-two hundred、one dollar、three dollars，每个数字后停半秒。</li>
+<li>第 2 篇专有名词多：Gemma 4 E4B、CAR T、Apache 2.0；thirty-two held-out settings 一口气读完再停。</li>
+<li>第 3 篇型号名读准：GPT-6 Cyber、GPT-6 Sol、GPT-6.2 Cyber、Daybreak Red / Blue；twenty-five million 与 fifty thousand 重读。</li>
+<li>第 4 篇百分比逐个念清：zero point eight、four point one、fifty point nine、sixty-two point eight；race to the top 稍作停顿。</li>
+<li>第 5 篇把价格、时间与硬件串起来读：two hundred ninety-nine dollars、Thursday、fingerprint sensor、twenty-four hours。</li>
+<li>第 6 篇长句拆开读：Google has partnered with Oracle and Blackstone-backed Crux AI / and expects more such deals；末句 beside Nvidia&#x27;s GPUs 放慢。</li>
+</ul>
+<script>
+var currentAudio = null;
+var currentBtn = null;
+function speak(btn, id) {
+  if (currentAudio) { currentAudio.pause(); currentAudio = null; }
+  if (currentBtn && currentBtn !== btn) { currentBtn.textContent = '🔊 朗读'; currentBtn.classList.remove('playing'); }
+  if (btn._playing) { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); return; }
+  var el = document.getElementById(id);
+  var text = el ? el.textContent.trim() : '';
+  var a = new Audio('audio/2026-12-02-' + id + '.m4a');
+  currentAudio = a; currentBtn = btn;
+  btn._playing = true; btn.textContent = '⏸ 播放中'; btn.classList.add('playing');
+  a.onended = function() { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); if (currentAudio === a) { currentAudio = null; currentBtn = null; } };
+  a.onerror = function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  };
+  a.play().catch(function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  });
+}
+function toggleTrans(btn, id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.classList.toggle('show');
+  btn.classList.toggle('active');
+  btn.textContent = el.classList.contains('show') ? '🙈 隐藏' : '🌐 翻译';
+}
+</script>
+<!-- ai-news traffic pixel -->
+<img src="https://ali82.iepose.cn/i.gif?p=2026-12-02" data-ai-pixel="2026-12-02" width="1" height="1" alt="" aria-hidden="true" referrerpolicy="unsafe-url" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+</body>
+</html>

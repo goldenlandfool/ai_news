@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>December 7, 2026 AI News</title>
+<style>
+  body { font-family: Georgia, "Times New Roman", "PingFang SC", serif; max-width: 780px; margin: 0 auto; padding: 40px 24px; line-height: 1.8; color: #2c3e50; background: #fdfcf8; }
+  h1 { font-size: 1.7em; border-bottom: 3px solid #e67e22; padding-bottom: 10px; }
+  h2 { font-size: 1.25em; color: #d35400; margin-top: 2em; }
+  .section { background: #fff; border: 1px solid #eee2cd; border-radius: 10px; padding: 6px 22px 18px; margin: 18px 0; }
+  .summary { background: #f8f4ec; border-left: 4px solid #e67e22; padding: 8px 14px; margin: 10px 0; font-size: 0.95em; color: #5d4e37; }
+  .btn-row { margin: 10px 0 4px; }
+  button { cursor: pointer; border: none; border-radius: 6px; padding: 7px 16px; font-size: 0.9em; margin-right: 10px; color: #fff; }
+  .btn-speak { background: #2980b9; }
+  .btn-speak.playing { background: #c0392b; }
+  .btn-trans { background: #27ae60; }
+  .btn-trans.active { background: #16a085; }
+  .translation { display: none; background: #eef7f0; border-left: 4px solid #27ae60; padding: 10px 16px; margin-top: 12px; color: #34495e; font-size: 0.95em; line-height: 1.9; }
+  .translation.show { display: block; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+  th, td { border: 1px solid #d5c8b2; padding: 8px 12px; text-align: left; }
+  th { background: #efe6d5; }
+  .tips li { margin-bottom: 8px; }
+  a.back { display: inline-block; margin-bottom: 16px; color: #2980b9; text-decoration: none; }
+  .source { margin-top: 12px; font-size: 0.9em; color: #7f8c8d; }
+  .source a { color: #8e44ad; }
+</style>
+</head>
+<body>
+<a class="back" href="../indexs.html">← 返回目录 Index</a>
+<h1>December 7, 2026 AI News</h1>
+<div class="section">
+<h2>In Brief 今日新闻摘要</h2>
+<div class="summary">摘要：今日六条，主线是「AI 能大规模产出之后会发生什么」——DeepMind 放出近 2.8 万篇论文的机器校验版；Anthropic 因自家 AI 写代码太快而弃用 Git；一家估值一亿美元的氛围编程公司关停主产品；马斯克称其最大数据中心电力将在一个月内翻倍；一家 AI 检测公司负责人警告分数不等于证据；两家实验室把后量子迁移期限提前，监管方则在权衡限制。瓶颈已从「能不能产出」变成「怎么验收、怎么承载、谁允许做」。</div>
+<p id="s1">Six stories today, and the thread is what happens after AI can produce at scale. Google DeepMind published machine-checked versions of nearly twenty-eight thousand research papers. Anthropic replaced Git after its own AI wrote code faster than the tool could track. A vibe-coding startup worth one hundred million dollars shut its main product. Elon Musk said his company&#x27;s largest data center will roughly double its power in a month. The head of an AI-detection company warned that its scores are not proof. And two labs moved their post-quantum deadline forward as regulators weighed limits on the work. Output is no longer the bottleneck; checking, carrying, and permitting it is.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's1')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't1')">🌐 翻译</button></div>
+<div class="translation" id="t1">今天六条新闻，主线是「AI 能大规模产出之后会发生什么」。谷歌 DeepMind 发布了近 2.8 万篇论文的机器校验版本。Anthropic 在自家 AI 写代码快过工具所能追踪后，弃用了 Git。一家估值一亿美元的氛围编程公司关停了主产品。埃隆·马斯克说，他公司最大的数据中心电力将在一个月内大致翻倍。一家 AI 检测公司负责人警告，检测分数并不等于证据。两家实验室把后量子迁移期限提前，而监管方正在权衡限制。瓶颈已不再是「能不能产出」，而是怎么验收、怎么承载、谁允许做。</div>
+<div class="source">📰 来源：</div>
+</div>
+<div class="section">
+<h2>1. A Map of Machine-Checked Math</h2>
+<div class="summary">摘要：谷歌 DeepMind 发布「Formal Papers」——用 Lean 4 重写近 2.8 万篇数学与计算机科学论文，让计算机逐步核验。文件按年代分入 42 个仓库，共享库 PaperLib 含逾 8.5 万个支撑理论的 Lean 文件，几乎全部由 Gemini 4 翻译，九成以上论文出自 2020 年后。约 1100 篇标有「Refuted Key Results」，即形式化陈述不成立、系统给出修正。DeepMind 直言文件由 AI 自动生成、预计会有错误，这些标注指出的是缺口，而非原作者有误的结论。</div>
+<p id="s2">Google DeepMind published Formal Papers, a collection of Lean code that restates nearly twenty-eight thousand mathematics and computer science papers so a computer can check every step. The files sit in forty-two repositories sorted by period, and a shared library called PaperLib holds more than eighty-five thousand Lean files of supporting theory. Almost every entry names Gemini Four as the model that did the translation, and more than ninety percent of the papers date from twenty twenty or later. About eleven hundred papers carry a section titled Refuted Key Results, where the formalized statement failed and the system proposed a correction. DeepMind was unusually blunt: the files were generated autonomously, and mistakes should be expected. The notes flag gaps, not verdicts that the original authors were wrong.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's2')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't2')">🌐 翻译</button></div>
+<div class="translation" id="t2">谷歌 DeepMind 发布了「Formal Papers」——一批用 Lean 编写的代码，把近 2.8 万篇数学与计算机科学论文重新表述，好让计算机逐步核验。文件按年代分入 42 个仓库，一个名为 PaperLib 的共享库保存了逾 8.5 万个支撑理论的 Lean 文件。几乎每一条都注明翻译模型是 Gemini 4，九成以上论文出自 2020 年或之后。约 1100 篇带有一节名为「Refuted Key Results」，即形式化陈述未能成立、系统提出了修正。DeepMind 异常直白：这些文件由 AI 自动生成，应当预期会有错误。这些标注指出的是缺口，而不是断定原作者有误。</div>
+<div class="source">📰 来源：<a href="https://github.com/google-deepmind/formal-papers">GitHub — google-deepmind/formal-papers（官方仓库）</a>；<a href="https://dailyai.com/2026/12/deepmind-turns-nearly-28000-maths-papers-into-checkable-code">DailyAI — DeepMind turns nearly 28,000 maths papers into checkable code</a></div>
+</div>
+<div class="section">
+<h2>2. Anthropic Retires Git</h2>
+<div class="summary">摘要：Anthropic 称已把用了约二十年的版本控制系统 Git 换成自研工具 Scion。原因是量太大：5 月每天合并约 2500 次改动，到 9 月 9 日达 30401 次，Git 已跟不上。一个 7 人团队借助 Claude 用 5 个月建成 Scion 及配套工具并完成迁移——公司称过去这需要数年与更多工程师。Anthropic 预计未来 6 到 12 个月其他公司也会遇到同类问题。这件事展示了新瓶颈：为「人类节奏」打造的工具，在「机器节奏」下崩塌。</div>
+<p id="s3">Anthropic said it replaced Git, the version-control system developers have used for about twenty years, with a homegrown tool called Scion. The reason is volume. In May the company merged around twenty-five hundred changes into its software each day; by September ninth that figure reached thirty thousand four hundred one. Git could not keep up. A team of seven people, working with Claude, built Scion and related tools and finished the switch in five months, a job the company says would once have taken years and many more engineers. Anthropic expects similar problems to show up at other companies within the next six to twelve months. The episode shows a new bottleneck: tools built for human-paced work breaking under machine-paced work.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's3')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't3')">🌐 翻译</button></div>
+<div class="translation" id="t3">Anthropic 表示，它已把开发者用了约二十年的版本控制系统 Git，换成了自研工具 Scion。原因是体量。5 月，公司每天把约 2500 次改动合并进软件；到 9 月 9 日，这个数字达到 30401 次。Git 跟不上了。一个 7 人团队借助 Claude 建成了 Scion 及相关工具，并在 5 个月内完成切换——公司说，这样的工作过去要花数年、用多得多的工程师。Anthropic 预计，未来 6 到 12 个月其他公司也会出现类似问题。这件事展示了一种新的瓶颈：为「人类节奏」工作打造的工具，正在「机器节奏」下崩塌。</div>
+<div class="source">📰 来源：<a href="https://africa.businessinsider.com/news/anthropics-ai-coding-boom-pushed-it-to-replace-git/ekkq2gc">Business Insider — Anthropic's AI coding boom pushed it to replace Git</a>；<a href="https://meridian.news/p/6356110669530532656">Meridian — Anthropic Replaces Git With Homegrown System Scion</a></div>
+</div>
+<div class="section">
+<h2>3. Anything Calls It Quits</h2>
+<div class="summary">摘要：旧金山氛围编程公司 Anything 通知用户，将关停主力 AI 应用构建器：12 月 11 日停用编辑器，2027 年 1 月 4 日停止托管，平台上的应用全部下线。用户须在 3 月初前导出代码、数据库与密钥，公司推荐迁往对手 Replit。Anything 一年多前以一亿美元估值融资 1100 万美元，称上线两周年化营收达 200 万美元、拥有 150 万开发者。公司未说明关停原因及下一步，智能体平台 Skydive 同日结束服务。</div>
+<p id="s4">Anything, a San Francisco startup in the vibe-coding business, told users it will shut down its main AI app builder. The editor goes dark on December eleventh, and hosting stops on January fourth, twenty twenty-seven, taking every app on the platform with it. Users have until early March to export their code, databases, and keys, and the company recommends moving to Replit, a rival. Anything raised eleven million dollars at a one-hundred-million-dollar valuation just over a year ago and said its two-week launch had reached two million dollars in annualized revenue. It also said it had one and a half million builders. The company gave no reason for the decision and did not say what it will do next. Its agent platform, Skydive, closes on the same schedule.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's4')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't4')">🌐 翻译</button></div>
+<div class="translation" id="t4">旧金山氛围编程创业公司 Anything 通知用户，将关停其主力 AI 应用构建器。编辑器将于 12 月 11 日停用，托管服务于 2027 年 1 月 4 日停止，平台上的所有应用随之下线。用户须在 3 月初前导出自己的代码、数据库和密钥，公司建议迁往竞争对手 Replit。Anything 在一年多前以一亿美元估值融资 1100 万美元，并称上线两周年化营收就达到 200 万美元。它还说自己有 150 万名开发者。公司没有说明这一决定的原因，也没说下一步做什么。其智能体平台 Skydive 将在同一时间结束服务。</div>
+<div class="source">📰 来源：<a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">TechCrunch — Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</a>；<a href="https://www.chinaz.com/ainews/32720.shtml">站长之家 — 估值 1 亿美元的 Anything 关停应用构建与 Agent 平台</a></div>
+</div>
+<div class="section">
+<h2>4. Colossus Two, Twice the Power</h2>
+<div class="summary">摘要：马斯克 12 月 6 日在 X 上称，旗下 Colossus 2 数据中心的 IT 电力容量将在约 30 天内翻倍。他给出的当前数字是 1246 兆瓦，按此口径为全球最大 AI 数据中心，超过亚马逊新卡莱尔园区和 OpenAI 在阿比林的「星际之门」。若计划兑现，容量将达约 2.5 吉瓦。帖文未说明新增电力如何获得。这是本人账号发布的意图声明，并非已完成的里程碑，但它显示电力正成为算力竞赛的核心：训练更大模型的限制，越来越多是电力而非芯片。</div>
+<p id="s5">Elon Musk said on X that the information-technology power capacity of Colossus Two, his company&#x27;s data-center complex, will roughly double within about thirty days. He put the current figure at twelve hundred forty-six megawatts, the largest of any AI data center by that measure, ahead of Amazon&#x27;s new Carlisle campus and OpenAI&#x27;s Stargate site in Abilene. If the plan holds, capacity would reach about two and a half gigawatts. The post gave no detail on how the extra power would be secured. Musk made the claim on his own account, and it is a statement of intent, not a completed milestone. Even so, it shows how central electricity has become to the compute race: the limit on training ever-larger models is increasingly a question of power, not chips.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's5')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't5')">🌐 翻译</button></div>
+<div class="translation" id="t5">埃隆·马斯克在 X 上说，旗下公司数据中心集群 Colossus 2 的 IT 电力容量将在约 30 天内大致翻倍。他给出的当前数字是 1246 兆瓦，按这一口径为全球最大的 AI 数据中心，超过亚马逊新的卡莱尔园区和 OpenAI 在阿比林的「星际之门」站点。若计划兑现，容量将达约 2.5 吉瓦。这条帖文没有说明新增电力如何取得。马斯克是在本人账号上发布这一说法，它属于意图声明，并非已完成的里程碑。即便如此，它仍显示出电力在算力竞赛中变得多么核心：训练越来越大的模型，其限制越来越多是电力问题，而非芯片问题。</div>
+<div class="source">📰 来源：<a href="https://x.com/elonmusk">X 账号 @elonmusk — 12 月 6 日原始帖文（本人发布 Colossus 2 电力翻倍说法）</a>；<a href="https://news.qq.com/rain/a/20261207A04H3R00">腾讯新闻 — AI 早报：Colossus 2 电力容量约 30 天内翻倍</a></div>
+</div>
+<div class="section">
+<h2>5. A Detector, Not a Verdict</h2>
+<div class="summary">摘要：AI 写作检测器 Pangram 的 CEO Max Spero 在 X 上请用户别把产品当成「绝不出错」。他说完全不用 AI 写的文本会得 100% 人类分，但全 AI 写的文本未必得满分，最弱的是人机混写——人改过机器草稿的情形。此话是针对程序员 Eric S. Raymond 的回应：他的文章被部分标记后，称检测器是骗局；Spero 推测研究对话中的要点抬高了分数。争议之所以重要，是因为 Pangram 正成为默认检查：Substack 今夏接入，公司刚宣布 5000 万美元融资。分数是要审视的数据，不是判决。</div>
+<p id="s6">Max Spero, chief executive of Pangram, which sells an AI-writing detector, asked users on X not to pretend his product is infallible. He said text written with no AI help will score one hundred percent human, but fully AI-written text may not always score one hundred percent AI, and the weakest area is mixed writing, where a person edits a machine draft. His post answered programmer Eric S. Raymond, who called the detector a scam after a post of his was partly flagged. Spero suggested that bullet points from a research conversation may have skewed the score. The dispute matters because Pangram is becoming a default check: Substack added an integration this summer, and the company just announced fifty million dollars in funding. A score, Spero said, is data to examine, not a verdict.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's6')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't6')">🌐 翻译</button></div>
+<div class="translation" id="t6">Pangram 是一家售卖 AI 写作检测器的公司，其 CEO Max Spero 在 X 上请用户不要假装他的产品绝不出错。他说，完全不借助 AI 写出的文本会得 100% 人类分；但全由 AI 写出的文本未必总能得 100% AI 分，而最薄弱的领域是「混写」——也就是人改动过机器草稿的情况。他这条帖文是在回应程序员 Eric S. Raymond：Raymond 的一篇文章被部分标记后，他称该检测器是骗局。Spero 推测，一次研究对话中产生的要点可能抬高了分数。这场争议之所以重要，是因为 Pangram 正成为默认检查工具：Substack 今夏加入了集成，公司刚刚宣布 5000 万美元融资。Spero 说，分数是要审视的数据，而不是判决。</div>
+<div class="source">📰 来源：<a href="https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/">TechCrunch — Pangram CEO says we should 'not pretend' its AI detector is 'infallible'</a>；<a href="https://www.explainx.ai/blog/pangram-ceo-spero-ai-detector-not-infallible-mixed-text-eric-raymond-december-2026">ExplainX — Pangram CEO Says Its AI Detector Is Not Infallible</a></div>
+</div>
+<div class="section">
+<h2>6. The Deadline Moves Closer</h2>
+<div class="summary">摘要：OpenAI 与 Anthropic 在联合声明中称，研究人员测试未发布模型时，发现某些保护互联网的加密技术的底层数学存在弱点。他们说这些缺陷一直存在、不影响 NIST 后量子标准、不构成即时威胁。两家实验室把自身向后量子密码的迁移提前到 2027 年上半年，并限制对发现的访问。另据路透社报道，美国国家安全局正权衡对 AI 驱动的密码学研究设限，包括敏感研究需安全许可，谷歌、OpenAI 和 Anthropic 已应要求暂停此类研究。及早发现弱点有助于防守方，但限制也可能拖慢安全所依赖的核验。</div>
+<p id="s7">OpenAI and Anthropic said in a joint statement that researchers testing unreleased models had found weaknesses in the underlying math of some encryption that protects the internet. They said the flaws have always existed, do not affect NIST&#x27;s post-quantum standard, and pose no immediate threat. Both labs pulled their own migration to post-quantum cryptography forward to the first half of twenty twenty-seven and said they would restrict access to the findings. Separately, Reuters reported that the US National Security Agency is weighing limits on AI-driven cryptography research, including security clearances for sensitive work, and that Google, OpenAI, and Anthropic have paused such research at the agency&#x27;s request. Finding weaknesses early helps defenders, but restrictions may slow the verification that security depends on.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's7')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't7')">🌐 翻译</button></div>
+<div class="translation" id="t7">OpenAI 与 Anthropic 在一份联合声明中说，研究人员在测试未发布模型时，发现某些保护互联网的加密技术的底层数学存在弱点。他们说，这些缺陷一直存在，不影响 NIST 的后量子标准，也不构成即时威胁。两家实验室把自身向后量子密码的迁移提前到 2027 年上半年，并表示会限制对相关发现的访问。另据路透社报道，美国国家安全局正在权衡对 AI 驱动的密码学研究设置限制，包括敏感研究需要安全许可；谷歌、OpenAI 和 Anthropic 已应该机构要求暂停了此类研究。及早发现弱点有助于防守方，但限制也可能拖慢安全所依赖的核验。</div>
+<div class="source">📰 来源：<a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">TechCrunch — OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'</a>；<a href="https://www.thepaper.cn/newsDetail_forward_34643633">澎湃新闻 — 美国安局被曝要求暂停 AI 密码学研究</a></div>
+</div>
+<h2>重点生词表（Vocabulary）</h2>
+<table><tr><th>单词/术语</th><th>音标</th><th>释义</th></tr>
+<tr><td>at scale</td><td>/æt skeɪl/</td><td>大规模地；以很大规模产出或运行</td></tr>
+<tr><td>machine-checked</td><td>/məˈʃiːn tʃekt/</td><td>机器校验的；由计算机逐步核验的</td></tr>
+<tr><td>thread</td><td>/θred/</td><td>主线；贯穿全文的共同线索</td></tr>
+<tr><td>bottleneck</td><td>/ˈbɒtlnek/</td><td>瓶颈；限制整体产出的最慢环节</td></tr>
+<tr><td>restate</td><td>/ˌriːˈsteɪt/</td><td>重新表述；换一种方式陈述</td></tr>
+<tr><td>supporting theory</td><td>/səˈpɔːtɪŋ ˈθiəri/</td><td>支撑理论；为形式化证明提供基础的结果</td></tr>
+<tr><td>autonomously</td><td>/ɔːˈtɒnəməsli/</td><td>自主地；无需人工逐步干预地</td></tr>
+<tr><td>flag</td><td>/flæɡ/</td><td>标出；把可疑之处标记出来供检查</td></tr>
+<tr><td>version-control</td><td>/ˈvɜːʒn kənˈtrəʊl/</td><td>版本控制；记录和管理代码改动的系统</td></tr>
+<tr><td>homegrown</td><td>/ˈhəʊmɡrəʊn/</td><td>自研的；公司内部自行开发的</td></tr>
+<tr><td>vibe-coding</td><td>/ˈvaɪb ˌkəʊdɪŋ/</td><td>氛围编程；用自然语言描述让 AI 生成应用</td></tr>
+<tr><td>annualized revenue</td><td>/ˈænjuəlaɪzd ˈrevənjuː/</td><td>年化营收；把短期收入折算成全年口径</td></tr>
+<tr><td>megawatt</td><td>/ˈmeɡəwɒt/</td><td>兆瓦；功率单位，一百万瓦</td></tr>
+<tr><td>gigawatt</td><td>/ˈɡɪɡəwɒt/</td><td>吉瓦；功率单位，十亿瓦</td></tr>
+<tr><td>statement of intent</td><td>/ˈsteɪtmənt əv ɪnˈtent/</td><td>意图声明；表明打算而非已完成的事实</td></tr>
+<tr><td>infallible</td><td>/ɪnˈfæləbl/</td><td>绝不出错的；不会犯错误的</td></tr>
+<tr><td>mixed writing</td><td>/mɪkst ˈraɪtɪŋ/</td><td>人机混写；机器草稿经人工改写的文本</td></tr>
+<tr><td>skew</td><td>/skjuː/</td><td>使偏斜；使结果偏离真实情况</td></tr>
+<tr><td>underlying</td><td>/ˌʌndəˈlaɪɪŋ/</td><td>底层的；构成基础的</td></tr>
+<tr><td>security clearance</td><td>/sɪˈkjʊərəti ˈklɪərəns/</td><td>安全许可；接触敏感信息的官方授权</td></tr>
+</table>
+<h2>朗读建议（Reading Tips）</h2><ul class="tips">
+<li>语速：全文用中速（约 110~120 词/分钟）朗读；配套音频按约 150 词/分钟生成，两种节奏可分别练习。</li>
+<li>In Brief 摘要段可作开嗓热身：scale、bottleneck 读重，末句 checking, carrying, and permitting it is 用降调收住。</li>
+<li>第 1 篇数字多：twenty-eight thousand、forty-two、eighty-five thousand、eleven hundred 要读清；Refuted Key Results 按词组稍作停顿。</li>
+<li>第 2 篇读出递进：twenty-five hundred 到 thirty thousand four hundred one 重音落在后一个数字；homegrown、bottleneck 咬字清楚。</li>
+<li>第 3 篇日期串起来念：December eleventh、January fourth、twenty twenty-seven；annualized revenue 按音节慢读。</li>
+<li>第 4 篇数字重读：twelve hundred forty-six megawatts、two and a half gigawatts；statement of intent 后停半秒再接 not a completed milestone。</li>
+<li>第 5 篇术语读准：infallible、mixed writing、skewed；结尾 A score ... is data to examine, not a verdict 放慢收束。</li>
+<li>第 6 篇按声明语气平读：no immediate threat、first half of twenty twenty-seven、security clearances；末句 restrictions may slow the verification 提高一点语调。</li>
+</ul>
+<script>var currentAudio = null;
+var currentBtn = null;
+function speak(btn, id) {
+  if (currentAudio) { currentAudio.pause(); currentAudio = null; }
+  if (currentBtn && currentBtn !== btn) { currentBtn.textContent = '🔊 朗读'; currentBtn.classList.remove('playing'); }
+  if (btn._playing) { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); return; }
+  var el = document.getElementById(id);
+  var text = el ? el.textContent.trim() : '';
+  var a = new Audio('audio/2026-12-07-' + id + '.m4a');
+  currentAudio = a; currentBtn = btn;
+  btn._playing = true; btn.textContent = '⏸ 播放中'; btn.classList.add('playing');
+  a.onended = function() { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); if (currentAudio === a) { currentAudio = null; currentBtn = null; } };
+  a.onerror = function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  };
+  a.play().catch(function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  });
+}
+function toggleTrans(btn, id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.classList.toggle('show');
+  btn.classList.toggle('active');
+  btn.textContent = el.classList.contains('show') ? '🙈 隐藏' : '🌐 翻译';
+}</script>
+<!-- ai-news traffic pixel -->
+<img src="https://ali82.iepose.cn/i.gif?p=2026-12-07" data-ai-pixel="2026-12-07" width="1" height="1" alt="" aria-hidden="true" referrerpolicy="unsafe-url" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+</body></html>

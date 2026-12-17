@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>December 17, 2026 AI News</title>
+<style>
+  body { font-family: Georgia, "Times New Roman", "PingFang SC", serif; max-width: 780px; margin: 0 auto; padding: 40px 24px; line-height: 1.8; color: #2c3e50; background: #fdfcf8; }
+  h1 { font-size: 1.7em; border-bottom: 3px solid #e67e22; padding-bottom: 10px; }
+  h2 { font-size: 1.25em; color: #d35400; margin-top: 2em; }
+  .section { background: #fff; border: 1px solid #eee2cd; border-radius: 10px; padding: 6px 22px 18px; margin: 18px 0; }
+  .summary { background: #f8f4ec; border-left: 4px solid #e67e22; padding: 8px 14px; margin: 10px 0; font-size: 0.95em; color: #5d4e37; }
+  .btn-row { margin: 10px 0 4px; }
+  button { cursor: pointer; border: none; border-radius: 6px; padding: 7px 16px; font-size: 0.9em; margin-right: 10px; color: #fff; }
+  .btn-speak { background: #2980b9; }
+  .btn-speak.playing { background: #c0392b; }
+  .btn-trans { background: #27ae60; }
+  .btn-trans.active { background: #16a085; }
+  .translation { display: none; background: #eef7f0; border-left: 4px solid #27ae60; padding: 10px 16px; margin-top: 12px; color: #34495e; font-size: 0.95em; line-height: 1.9; }
+  .translation.show { display: block; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+  th, td { border: 1px solid #d5c8b2; padding: 8px 12px; text-align: left; }
+  th { background: #efe6d5; }
+  .tips li { margin-bottom: 8px; }
+  a.back { display: inline-block; margin-bottom: 16px; color: #2980b9; text-decoration: none; }
+  .source { margin-top: 12px; font-size: 0.9em; color: #7f8c8d; }
+  .source a { color: #8e44ad; }
+</style>
+</head>
+<body>
+<a class="back" href="../indexs.html">← 返回目录 Index</a>
+<h1>December 17, 2026 AI News</h1>
+<div class="section">
+<h2>In Brief 今日新闻摘要</h2>
+<div class="summary">摘要：今日六条，主线是「AI 公司被要求同时证明系统能做到什么、以及由谁判定它何时安全」：Google 向少数受审伙伴开放网络安全模型 Titanium；OpenAI 与 Anthropic 前研究员提交宣誓证词称安全标准被竞争压力放宽；安全初创 Cyera 融资十亿美元监管智能体；Meta 发布一条提示生成多场景视频的 Muse Video 2；Google 同意付十亿美元让学校关掉搜索里的 AI；OpenAI 把研究自我改进团队的旧名改掉。</div>
+<p id="s1">Six stories today show how AI companies are asked to prove both what their systems can do and who decides when they are safe. Google opened Titanium, a cybersecurity model, to vetted partners, saying five research teams found over a hundred zero-day flaws with it in two days. Former OpenAI and Anthropic researchers filed sworn statements claiming safety rules were loosened under competitive pressure. Cyera, a security startup, raised a billion dollars to watch over AI agents. Meta released a video model that builds multi-scene clips from one prompt. Google agreed to pay a billion dollars and let schools switch off AI in Search. OpenAI renamed a team studying self-improving systems.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's1')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't1')">🌐 翻译</button></div>
+<div class="translation" id="t1">今天六条新闻，合起来看，是 AI 公司被要求同时证明两件事：系统究竟能做到什么，以及由谁来判定它何时是安全的。Google 向一小批经过审核的合作伙伴开放了网络安全模型 Titanium，称五个研究团队在两天内用它发现了一百多个零日漏洞。OpenAI 与 Anthropic 的前研究员提交了宣誓证词，声称安全规则在竞争压力下被放宽。安全初创公司 Cyera 融资十亿美元，用于监管 AI 智能体。Meta 发布了 Muse Video 2，这个视频模型能用一条提示生成并编辑多场景片段。Google 同意支付十亿美元，并让学校可以关掉搜索里的 AI。OpenAI 则为研究自我改进系统的团队改了名字。</div>
+<div class="source">📰 来源：<span><a href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/">TechCrunch — Google launches Titanium</a>；<a href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/">TechCrunch — Former researchers allege safety standards were bent</a></span></div>
+</div>
+<div class="section">
+<h2>1. A Model Built to Break Things</h2>
+<div class="summary">摘要：摘要：Google 发布首个专为网络安全打造的前沿模型 Titanium，仅向少数合作伙伴开放。它覆盖漏洞发现与利用、渗透测试、补丁修复、恶意软件逆向、安全运营辅助与 AI 红队七类工作；Google 称五家研究机构 48 小时内用它发现一百多个零日漏洞，且在多项基准上胜过 OpenAI 与 Anthropic 的同类模型。访问通过 Fairwind 计划新设的 Beacon 层级，仅限精选政府、红队与基础设施运营方；定价为每百万输入词元 6 美元、输出 30 美元。</div>
+<p id="s2">Google has launched Titanium, its first frontier model built specifically for cybersecurity, and released it to a small group of partners. It covers seven kinds of security work, including finding and exploiting vulnerabilities, penetration testing, patching bugs, reverse engineering malware, and red teaming AI systems. Google says five research groups used it to uncover more than a hundred unknown flaws, known as zero days, in critical internet systems within forty-eight hours. It also says the model beats rival cyber models from OpenAI and Anthropic on several benchmarks. Access runs through a new tier of Google's Fairwind program called Beacon, for selected governments, red teams, and infrastructure operators. Pricing is six dollars per million input tokens and thirty dollars per million output tokens.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's2')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't2')">🌐 翻译</button></div>
+<div class="translation" id="t2">Google 发布了 Titanium，这是它首个专为网络安全打造的前沿模型，只向一小批合作伙伴组织开放。公司称该模型处于领先水平，覆盖七类安全工作：从发现并利用漏洞，到渗透测试、修补缺陷、逆向分析恶意软件、辅助安全运营，以及对其他 AI 系统做红队测试。Google 说，五名安全研究人员和研究团队在四十八小时内，用 Titanium 在互联网关键系统中发现了一百多个此前未知、被称为「零日」的漏洞。公司还称，该模型在多项基准上胜过 OpenAI 和 Anthropic 的同类网络安全模型。访问渠道被限制在 Google Fairwind 计划新设的 Beacon 层级，只对精选的政府、红队和基础设施运营方开放。定价为每百万输入词元六美元、每百万输出词元三十美元。</div>
+<div class="source">📰 来源：<span><a href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/">TechCrunch — Google launches Titanium, its first dedicated frontier cyber model</a>；<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Google — Gemini Titanium for frontier cyber defense</a></span></div>
+</div>
+<div class="section">
+<h2>2. Who Decides What Is Safe</h2>
+<div class="summary">摘要：摘要：据 TechCrunch，OpenAI 与 Anthropic 的前研究员本周提交宣誓证词，指控两家公司为保持领先而放宽安全标准。证词是在四州总检察长提起的诉讼中提交的，原告要求在外部专家能核实安全之前停止前沿 AI 开发。前 Anthropic 研究员 Mrinank Sharma 称，公司在 2025 年 5 月发布 Claude Opus 4 前约一周修改了安全政策，把部分复杂内部人威胁从需防御清单中移除；前 OpenAI 安全员工 Jasmine Wang 称发布团队可自行批准安全论证；Tomek Korbak 称安全人员常被要求在决定做出后为其背书。OpenAI 未置评，Anthropic 指此前声明认同需要强监督但不同意该诉讼。</div>
+<p id="s3">Former researchers at Anthropic and OpenAI filed sworn statements this week alleging that both companies loosened safety standards to stay ahead of rivals. They were part of a lawsuit by four state attorneys general seeking to halt frontier AI development until outside experts can verify safety. Mrinank Sharma, who left Anthropic earlier this year, says the company revised its security policy about a week before launching Claude Opus 4 in May 2025, dropping sophisticated insider threats from its list of dangers. Jasmine Wang, a former OpenAI safety employee, says launch teams were allowed to approve their own safety cases. Tomek Korbak says safety staff were often asked to justify decisions after they were made. OpenAI did not comment. Anthropic said strong oversight is needed while disagreeing with the lawsuit.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's3')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't3')">🌐 翻译</button></div>
+<div class="translation" id="t3">Anthropic 和 OpenAI 的前研究员本周提交了宣誓证词，指控两家公司为领先对手而放宽了安全标准。这些证词是在四州总检察长提起的诉讼中提交的，原告要求在外部专家能够核实安全之前停止前沿 AI 开发。今年早些时候离开 Anthropic 的 Mrinank Sharma 说，公司在 2025 年 5 月发布 Claude Opus 4 前约一周修改了安全政策，把某些复杂的内部人威胁从必须防范的危险清单中删去。前 OpenAI 安全员工 Jasmine Wang 说，模型发布团队获准自行批准自己的安全论证。另一位前研究员 Tomek Korbak 说，安全人员常常被要求在决定已经做出之后，再为其提供理由。OpenAI 在发稿前未作回应。Anthropic 则指向此前一份声明，其中认同需要强有力的监督，但不同意这起诉讼。</div>
+<div class="source">📰 来源：<span><a href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/">TechCrunch — Former AI researchers allege OpenAI and Anthropic bent safety standards</a></span></div>
+</div>
+<div class="section">
+<h2>3. Paying to Watch the Agents</h2>
+<div class="summary">摘要：摘要：安全初创公司 Cyera 本周宣布融资十亿美元，估值达二百亿美元，较今年 6 月的 120 亿美元大幅上升。本轮由 Cyberstarts 领投，高盛、Accel、红杉与黑石参投。公司 2021 年成立、总部在纽约，其企业平台 Omni 实时判断智能体是否被允许对某份数据采取行动；新功能 Agent Guardian 让企业可查看智能体活动并做运行时控制。资金将用于全球扩张。交易反映出一种日益增强的判断：随着智能体承担更多工作，监督它们的能力本身正在成为一个市场。</div>
+<p id="s4">Cyera, a cybersecurity startup that sells a platform for monitoring and approving what AI agents do, announced this week that it has raised one billion dollars, valuing the company at twenty billion, up from twelve billion in June. The round was led by Cyberstarts, with Goldman Sachs, Accel, Sequoia, and Blackstone taking part. Based in New York, the company sells a platform called Omni that decides in real time whether an agent should be allowed to act on a given piece of data. A newer feature, Agent Guardian, gives companies visibility into agent activity and runtime control. Cyera says it will use the money to expand globally. The deal reflects a growing belief that supervising agents becomes a market of its own.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's4')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't4')">🌐 翻译</button></div>
+<div class="translation" id="t4">网络安全初创公司 Cyera 销售一个用于监控并批准 AI 智能体行为的平台。它本周宣布已融资十亿美元，公司估值达到二百亿美元，高于今年 6 月的 120 亿美元。本轮融资由 Cyberstarts 领投，高盛、Accel、红杉和黑石参与。Cyera 成立于 2021 年，总部位于纽约，其企业平台名为 Omni，可实时决定某个智能体是否被允许对特定数据采取行动。较新的功能 Agent Guardian 让企业能够查看智能体活动，并进行运行时控制。公司表示将用这笔资金做全球扩张。这笔交易反映出一种越来越强的看法：随着智能体承担更多工作，监督它们的能力本身正在成为一个独立市场。</div>
+<div class="source">📰 来源：<span><a href="https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/">TechCrunch — Cyera, a cybersecurity startup focused on agent safety, raises $1B</a></span></div>
+</div>
+<div class="section">
+<h2>4. One Prompt, Many Scenes</h2>
+<div class="summary">摘要：摘要：Meta 发布 Muse Video 2 与 Muse Image 2，升级其 Muse 创作工具背后的模型。公司称 Muse Video 2 能把一条请求变成视频：为多个场景分别生成片段再拼接。单个片段最长 30 秒，配有与画面同步的音频；用户可延长片段，新画面会延续原有的运动、光照和声音，也可用图片或视频作参考保持角色与风格一致，或选中某一帧在该时刻做修改。模型正陆续上线 Instagram、Edits、WhatsApp 和 Messenger，开发者可通过 Meta Model API 使用。所有生成图像和视频都带隐形 Content Seal 水印。</div>
+<p id="s5">Meta released Muse Video 2 and Muse Image 2, an upgrade to the models behind its Muse creative tool. Muse Video 2 can turn a single request into a video by generating clips for several scenes and joining them together. Individual clips can run up to thirty seconds and carry audio synchronized with what happens on screen. Users can extend a clip, with new footage carrying forward the original motion, lighting, and sound. They can give the model an image or video as a reference to keep the same characters and style, or pick a single frame and ask for a change at that moment. The models are rolling out across Instagram, Edits, WhatsApp, and Messenger, and developers can use them through the Meta Model API. Generated media carries an invisible Content Seal watermark.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's5')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't5')">🌐 翻译</button></div>
+<div class="translation" id="t5">Meta 发布了 Muse Video 2 和 Muse Image 2，这是其 Muse 创作工具背后模型的升级版。公司称，Muse Video 2 能把一条请求变成一段视频：先为多个场景分别生成片段，再把它们拼在一起。单个片段最长可达三十秒，并带有与画面上发生的事同步的音频。用户可以延长某个片段，新生成的画面会延续原有的运动、光照和声音。他们还可以给模型一张图片或一段视频作为参考，以保持相同的角色和风格，或者选中单独一帧，要求在那个时刻做修改。这些模型正陆续在 Instagram、Edits、WhatsApp 和 Messenger 上线，开发者也可以通过 Meta Model API 使用它们。每一张生成的图片和每一段视频都带有隐形的 Content Seal 水印。</div>
+<div class="source">📰 来源：<span><a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/">Meta — Tell Your Story With New Muse Image and Video Features</a>；<a href="https://www.theverge.com/ai-artificial-intelligence/1057864/meta-says-its-new-muse-video-2-model-can-generate-and-edit-multiple-clips-from-one-prompt">The Verge — Muse Video 2 generates and edits multiple clips from one prompt</a></span></div>
+</div>
+<div class="section">
+<h2>5. An Off Switch for Schools</h2>
+<div class="summary">摘要：摘要：Google 与美国联邦贸易委员会达成和解，同意支付十亿美元，并让学校和家长更能控制产品中的 AI。据路透社，这是儿童在线隐私法 COPPA 史上最大和解，超过此前与 TikTok 的四亿美元和解。未来数月，K-12 学校管理员可选择不含 AI Overviews、AI Mode 或 Google Lens 的搜索版本，只保留网页、图片、视频、新闻和图书标签；家长也能控制孩子能否使用 AI 功能。监管机构曾指控 Google 在未经家长同意下向 13 岁以下用户推出 Gemini。Google 此前称 AI 与搜索深度整合、无法拆分，但在学校和家长反对后改变了立场。</div>
+<p id="s6">Google agreed to pay one billion dollars and give schools and parents more control over AI in its products, under a settlement with the United States Federal Trade Commission. Reuters described it as the largest settlement ever under the children's online privacy law known as COPPA, surpassing a previous four hundred million dollar deal with TikTok. In the months ahead, K through twelve school administrators can choose a version of Google Search without AI Overviews, AI Mode, or Google Lens, leaving only tabs for web, images, videos, news, and books. Parents get similar controls for their children. The regulator had accused Google of rolling out Gemini to users under thirteen without parental consent. Google had argued that AI and Search were deeply integrated and could not be separated, but changed course after pushback.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's6')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't6')">🌐 翻译</button></div>
+<div class="translation" id="t6">根据与美国联邦贸易委员会达成的一项和解，Google 同意支付十亿美元，并让学校和家长对其产品中的 AI 拥有更多控制权。路透社称，这是被称为 COPPA 的儿童在线隐私法史上金额最大的和解，超过了此前与 TikTok 的四亿美元协议。在接下来的几个月里，从幼儿园到十二年级的学校管理员将能够选择一个不含 AI Overviews、AI Mode 或 Google Lens 的 Google 搜索版本，只保留网页、图片、视频、新闻和图书几个标签。家长也将获得类似控制权，决定孩子能否使用 AI 功能。监管机构此前指控 Google 在未经家长同意的情况下，向十三岁以下用户推出 Gemini。Google 曾主张 AI 与搜索深度整合、无法分开，但在学校和家长反对后改变了立场。</div>
+<div class="source">📰 来源：<span><a href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/">TechCrunch — Google will let schools switch off AI in Search after $1B FTC settlement</a>；<a href="https://blog.google/products-and-platforms/products/education/ai-products-controls/">Google — More control over AI products for schools and families</a></span></div>
+</div>
+<div class="section">
+<h2>6. Renaming the Self-Improving Team</h2>
+<div class="summary">摘要：摘要：据本周一篇长文末尾的脚注，OpenAI 悄悄改了一个研究团队的名字。原名为 RSI（递归式自我改进，recursive self-improvement）的团队现改称 Research Intelligence（研究智能）。公司写道，旧名可能让人误以为它想让 AI 系统在无人指导或监督下自行构建后继模型。OpenAI 也表示，它并不追求所谓的「完全递归自我改进」，即系统自行设计、训练并使用后续几代模型、而无需人类评估结果。OpenAI 战略未来负责人 Dean Ball 在 X（@DeanBall）上写道，这一立场很重要，改名更贴合团队目标；AI 监督组织 The Midas Project 创始人 Tyler Johnston 也在 X 上表示，担心新措辞让人觉得这件事根本没在发生。</div>
+<p id="s7">OpenAI quietly renamed one of its research teams, according to a footnote in a long essay published this week. The group formerly known as RSI, short for recursive self improvement, is now called Research Intelligence. The company wrote that the old name could mislead people into thinking it wants AI systems to build their own successors without human guidance or supervision. OpenAI said it is not pursuing full recursive self improvement, in which systems design, train, and use later models without people evaluating the results. Dean Ball, OpenAI's head of strategic futures, wrote on X that the position matters and the rename better matches the team's goals. Tyler Johnston, founder of the watchdog group The Midas Project, wrote on X that he worries the new wording makes it sound as if the work is not happening.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's7')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't7')">🌐 翻译</button></div>
+<div class="translation" id="t7">根据 OpenAI 本周发布的一篇长文末尾的脚注，该公司悄悄更改了一个研究团队的名字。这个此前被称为 RSI——即 recursive self improvement（递归式自我改进）的团队，现在改名叫 Research Intelligence（研究智能）。公司写到，旧名字可能误导人们，以为它想让 AI 系统在无人指导或监督的情况下，自行构建自己的后继模型。OpenAI 还表示，它并不追求其所谓的「完全递归自我改进」，也就是让系统自行设计、训练并使用后续几代模型，而不需要人类来评估成果。OpenAI 战略未来负责人 Dean Ball 在 X 上（@DeanBall）写道，这一立场很重要，改名更符合团队的目标。AI 监督组织 The Midas Project 的创始人 Tyler Johnston 也在 X 上写道，他担心新的措辞会让人觉得这项工作根本没有在进行。</div>
+<div class="source">📰 来源：<span>腾讯新闻／DoNews — <a href="https://news.qq.com/rain/a/20261216A0BBOT00">OpenAI 把 RSI 团队更名为研究智能团队</a>；X 帖文来源：@DeanBall、@TylerJohnston（经腾讯新闻整理引用）</span></div>
+</div>
+<h2>重点生词表（Vocabulary）</h2>
+<table>
+<tr><th>Word / Phrase</th><th>Pronunciation</th><th>Meaning</th></tr>
+<tr><td>vetted</td><td>/ˈvetɪd/</td><td>经过审查挑选的；审核过的</td></tr>
+<tr><td>cybersecurity</td><td>/ˌsaɪbərˈsekjʊrəti/</td><td>网络安全</td></tr>
+<tr><td>vulnerability</td><td>/ˌvʌlnərəˈbɪləti/</td><td>漏洞；易受攻击之处</td></tr>
+<tr><td>exploit</td><td>/ɪkˈsplɔɪt/</td><td>利用（漏洞）；开发利用</td></tr>
+<tr><td>penetration</td><td>/ˌpenəˈtreɪʃn/</td><td>渗透（penetration testing 即渗透测试）</td></tr>
+<tr><td>benchmark</td><td>/ˈbentʃmɑːrk/</td><td>基准；评测标准</td></tr>
+<tr><td>infrastructure</td><td>/ˈɪnfrəstrʌktʃər/ </td><td>基础设施</td></tr>
+<tr><td>sworn</td><td>/swɔːrn/</td><td>宣誓的（sworn statement 即宣誓证词）</td></tr>
+<tr><td>lawsuit</td><td>/ˈlɔːsuːt/</td><td>诉讼；官司</td></tr>
+<tr><td>attorney</td><td>/əˈtɜːrni/</td><td>律师（attorney general 即总检察长）</td></tr>
+<tr><td>loosen</td><td>/ˈluːsn/</td><td>放宽；放松（标准）</td></tr>
+<tr><td>insider</td><td>/ˌɪnˈsaɪdər/ </td><td>内部人员；知情人</td></tr>
+<tr><td>approve</td><td>/əˈpruːv/</td><td>批准；核准</td></tr>
+<tr><td>visibility</td><td>/ˌvɪzəˈbɪləti/</td><td>可见性；可查看程度</td></tr>
+<tr><td>runtime</td><td>/ˈrʌntaɪm/</td><td>运行时；运行阶段</td></tr>
+<tr><td>synchronize</td><td>/ˈsɪŋkrənaɪz/</td><td>使同步（synchronized 同步的）</td></tr>
+<tr><td>watermark</td><td>/ˈwɔːtərmɑːrk/</td><td>水印</td></tr>
+<tr><td>settlement</td><td>/ˈsetlmənt/</td><td>和解；协议</td></tr>
+<tr><td>consent</td><td>/kənˈsent/</td><td>同意；准许</td></tr>
+<tr><td>recursive</td><td>/rɪˈkɜːrsɪv/</td><td>递归的；循环自我的</td></tr>
+</table>
+<h2>朗读建议（Reading Tips）</h2>
+<ul class="tips">
+<li>In Brief 摘要段可作开嗓热身：在 zero-day flaws、safety rules 与 switch off AI 后各停半秒，把六条依次读开。</li>
+<li>第 1 篇按产品发布语气读：state of the art、seven kinds of security work、zero days 重读；末句输出价格两个数放慢读清。</li>
+<li>第 2 篇是法律与安全的严肃报道：sworn statements、attorneys general、safety cases 咬字清楚；两个人名 Mrinank Sharma 与 Jasmine Wang 提前顺一遍。</li>
+<li>第 3 篇数字密集：one billion、twenty billion、twelve billion 一个数一个数读；末句 a market of its own 降调收住。</li>
+<li>第 4 篇按产品演示语气读：multi-scene clips、synchronized、single frame 重读；Content Seal watermark 稍顿后收尾。</li>
+<li>第 5 篇按政策报道语气平读：Federal Trade Commission、COPPA、parental consent 逐字读清；末句 changed course after pushback 降调结束。</li>
+<li>第 6 篇术语多：recursive self improvement、full recursive self improvement 咬字清楚；两个 X 账号 @DeanBall 与 @TylerJohnston 可读作 at Dean Ball 与 at Tyler Johnston。</li>
+</ul>
+<script>var currentAudio = null;
+var currentBtn = null;
+function speak(btn, id) {
+  if (currentAudio) { currentAudio.pause(); currentAudio = null; }
+  if (currentBtn && currentBtn !== btn) { currentBtn.textContent = '🔊 朗读'; currentBtn.classList.remove('playing'); }
+  if (btn._playing) { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); return; }
+  var el = document.getElementById(id);
+  var text = el ? el.textContent.trim() : '';
+  var a = new Audio('audio/2026-12-17-' + id + '.m4a');
+  currentAudio = a; currentBtn = btn;
+  btn._playing = true; btn.textContent = '⏸ 播放中'; btn.classList.add('playing');
+  a.onended = function() { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); if (currentAudio === a) { currentAudio = null; currentBtn = null; } };
+  a.onerror = function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  };
+  a.play().catch(function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  });
+}
+function toggleTrans(btn, id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.classList.toggle('show');
+  btn.classList.toggle('active');
+  btn.textContent = el.classList.contains('show') ? '🙈 隐藏' : '🌐 翻译';
+}
+</script>
+<!-- ai-news traffic pixel -->
+<img src="https://ali82.iepose.cn/i.gif?p=2026-12-17" data-ai-pixel="2026-12-17" width="1" height="1" alt="" aria-hidden="true" referrerpolicy="unsafe-url" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+</body></html>

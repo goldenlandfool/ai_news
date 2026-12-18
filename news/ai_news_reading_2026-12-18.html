@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>December 18, 2026 AI News</title>
+<style>
+  body { font-family: Georgia, "Times New Roman", "PingFang SC", serif; max-width: 780px; margin: 0 auto; padding: 40px 24px; line-height: 1.8; color: #2c3e50; background: #fdfcf8; }
+  h1 { font-size: 1.7em; border-bottom: 3px solid #e67e22; padding-bottom: 10px; }
+  h2 { font-size: 1.25em; color: #d35400; margin-top: 2em; }
+  .section { background: #fff; border: 1px solid #eee2cd; border-radius: 10px; padding: 6px 22px 18px; margin: 18px 0; }
+  .summary { background: #f8f4ec; border-left: 4px solid #e67e22; padding: 8px 14px; margin: 10px 0; font-size: 0.95em; color: #5d4e37; }
+  .btn-row { margin: 10px 0 4px; }
+  button { cursor: pointer; border: none; border-radius: 6px; padding: 7px 16px; font-size: 0.9em; margin-right: 10px; color: #fff; }
+  .btn-speak { background: #2980b9; }
+  .btn-speak.playing { background: #c0392b; }
+  .btn-trans { background: #27ae60; }
+  .btn-trans.active { background: #16a085; }
+  .translation { display: none; background: #eef7f0; border-left: 4px solid #27ae60; padding: 10px 16px; margin-top: 12px; color: #34495e; font-size: 0.95em; line-height: 1.9; }
+  .translation.show { display: block; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+  th, td { border: 1px solid #d5c8b2; padding: 8px 12px; text-align: left; }
+  th { background: #efe6d5; }
+  .tips li { margin-bottom: 8px; }
+  a.back { display: inline-block; margin-bottom: 16px; color: #2980b9; text-decoration: none; }
+  .source { margin-top: 12px; font-size: 0.9em; color: #7f8c8d; }
+  .source a { color: #8e44ad; }
+</style>
+</head>
+<body>
+<a class="back" href="../indexs.html">← 返回目录 Index</a>
+<h1>December 18, 2026 AI News</h1>
+<div class="section">
+<h2>In Brief 今日新闻摘要</h2>
+<div class="summary">摘要：今日六条，主线是「AI 能力向物理世界与真实工作流扩张，账单也随之显现」：Anthropic 与 Arm 扩展统一接口，让智能体操控传感器与机器人；Google 发布可同时看、听、说的全双工语音模型；Anthropic 洽谈约 170 亿美元融资购买英伟达芯片；Mistral 开源两个预览模型，最小的单张显卡即可运行；Claude Code 新增 /ship 命令，自动提交、开 PR 并跟进七天；维基媒体称 AI 数据中心令其硬件成本涨了约两倍。</div>
+<p id="s1">Six stories today trace AI moving into the physical world and into real workflows, while the cost of that shift starts to show. Anthropic and Arm expanded a standard that lets agents operate sensors and robots through one interface. Google released two real-time voice models, including one that can see, listen, and speak at once. Anthropic is in talks to raise about seventeen billion dollars to buy Nvidia chips. Mistral opened previews of two models, one small enough to run on a single GPU. An Anthropic engineer demonstrated a Claude Code command that submits changes, opens a pull request, and follows it for days. And Wikipedia says AI data centers have sharply raised its hardware costs.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's1')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't1')">🌐 翻译</button></div>
+<div class="translation" id="t1">今天六条新闻，合起来看，是 AI 能力正在向物理世界和真实工作流扩张，而这一转变的成本也开始显现。Anthropic 与 Arm 扩展了一套统一接口标准，让智能体可以操控传感器和机器人。Google 发布了两款实时语音模型，其中一款能够同时看、听、说。Anthropic 正洽谈融资约一百七十亿美元，用于购买英伟达芯片。Mistral 开放了两个预览模型的权重，其中较小的一个只需单张显卡就能运行。Anthropic 一名工程师演示了 Claude Code 的新命令，可自动提交改动、创建拉取请求并持续跟进。维基媒体则表示，AI 数据中心大幅推高了它的硬件成本。</div>
+<div class="source">📰 来源：<span><a href="https://www.anthropic.com/news/model-hardware-standard-arm">Anthropic — Advancing the Model Hardware Standard with Arm</a>；<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Google — Gemini Live 1 and Gemini Live Duplex 1</a></span></div>
+</div>
+<div class="section">
+<h2>1. A Standard for Physical Work</h2>
+<div class="summary">摘要：Anthropic 与芯片设计公司 Arm 宣布共同推进「模型硬件标准」（Model Hardware Standard），让 AI 智能体通过单一接口操作实体设备，每台设备保留各自的安全限制。Arm 贡献了 Device Connect 技术，把标准从单台设备扩展到智能体可跨网络发现与控制的设备集群；在工厂车间，这意味着可协调不同厂商的机器人和摄像头。该标准也能运行在温度传感器内部的低功耗芯片上，无需单独的计算机中转。英飞凌、恩智浦、优傲机器人、AWS 和甲骨文等伙伴正在集成它。标准仍处于研究预览阶段，两家公司称正准备开源版本。</div>
+<p id="s2">Anthropic and chip designer Arm said they are jointly advancing the Model Hardware Standard, a specification that lets AI agents operate physical devices through a single interface. Each device keeps its own safety limits. Arm contributed its Device Connect technology, which helped extend the standard from single machines to fleets that an authorized agent can find and control across a network. On a factory floor, that could mean coordinating robots and cameras from different makers. The standard can also run on low-power chips, such as the one inside a temperature sensor, so an agent can read it without a separate computer. Infineon, NXP, Universal Robots, AWS, and Oracle are among partners integrating it. The standard is still in research preview, and the companies say they are preparing an open-source release.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's2')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't2')">🌐 翻译</button></div>
+<div class="translation" id="t2">Anthropic 与芯片设计公司 Arm 表示，双方正在共同推进「模型硬件标准」（Model Hardware Standard）。这是一套规范，让 AI 智能体通过单一接口操作实体设备，而每台设备都保留各自的安全限制。Arm 贡献了自家的 Device Connect 技术，帮助该标准从单台设备扩展到设备集群——获得授权的智能体可以跨网络发现并控制这些设备。在工厂车间里，这可能意味着协调不同厂商的机器人和摄像头。该标准还能运行在低功耗芯片上，例如温度传感器内部的芯片，这样智能体无需借助单独的计算机就能读取数据。英飞凌、恩智浦、优傲机器人、AWS 和甲骨文等企业都在集成它。该标准仍处于研究预览阶段，两家公司表示正在准备开源版本。</div>
+<div class="source">📰 来源：<span><a href="https://www.anthropic.com/news/model-hardware-standard-arm">Anthropic — Advancing the Model Hardware Standard with Arm</a>；<a href="https://www.cfen.com.cn/cjkx/202612/t20261217_920570.html">中国财经报 — 巨头联手，推进物理 AI 标准（援引两家公司公告）</a></span></div>
+</div>
+<div class="section">
+<h2>2. Listening While It Talks</h2>
+<div class="summary">摘要：Google 发布 Gemini Live 1 与 Gemini Live Duplex 1 两款实时音视频对话模型。前者面向全球规模运行的语音智能体，支持七十多种语言、两千多种声音；后者是 Google 首个全双工模型，能同时看、听、说，会给出简短的倾听回应，甚至在中途插话纠正错误。Google 称 Duplex 1 在一项行业语音到语音指数上排名第一，并在处理打断和背景语音的基准上取得 88.4%；Live 1 把一项语音基准的任务完成率从 79.2% 提升到 88.0%。两款模型都带隐形 SynthID 水印，并已在 Google AI Studio 提供。</div>
+<p id="s3">Google released Gemini Live 1 and Gemini Live Duplex 1, two models for real-time audio and video conversation. The first is built for voice agents running at global scale, across more than seventy languages and two thousand voices. The second is Google's first full-duplex model: it can see, listen, and speak at the same time, pausing to give short listening cues and even interjecting to correct a mistake mid-sentence. Google says Duplex 1 ranks first on an industry speech-to-speech index, and scored 88.4 percent on a benchmark for handling interruptions and background speech. Live 1 raised task completion on a voice benchmark to 88.0 percent, up from 79.2 percent. Both carry an invisible SynthID watermark, and both are available in Google AI Studio.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's3')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't3')">🌐 翻译</button></div>
+<div class="translation" id="t3">Google 发布了 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音视频对话模型。第一款为全球规模运行的语音智能体打造，支持七十多种语言、两千多种声音。第二款是 Google 首个全双工模型：它能同时看、听、说，会短暂停顿给出倾听的回应，甚至会在话说到一半时插话纠正错误。Google 称，Duplex 1 在一项行业语音到语音指数上排名第一，并在衡量如何处理打断和背景语音的基准上取得 88.4% 的成绩。Live 1 则把一项语音基准的任务完成率从 79.2% 提升到 88.0%。两款模型都带有隐形的 SynthID 水印，并且都已在 Google AI Studio 上提供。</div>
+<div class="source">📰 来源：<span><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Google — Pushing the frontier of natural conversations with Gemini Live 1 and Duplex 1</a>；<a href="https://www.wxy.email/archives/7ed1a275.html">时光笔记 AI 早报 — Google 发布 Gemini Live 1 与全双工模型（整理引用）</a></span></div>
+</div>
+<div class="section">
+<h2>3. The Seventeen-Billion-Dollar Chip Bill</h2>
+<div class="summary">摘要：据路透社，Anthropic 正就融资约一百七十亿美元用于购买英伟达芯片进行早期谈判，阿波罗全球管理、黑石和高盛在商讨这笔交易。若达成，这将是英伟达今年早些时候与多家大型资产管理机构设立的五千亿美元融资平台落地的首笔交易；在某些交易中，英伟达可提供最高 25% 的剩余价值支持。谈判尚处早期，金额和结构仍可能变化，预计明年定案。Anthropic 此前已通过外部融资采购芯片：10 月，贷款方同意为其提供约六百三十亿美元，用于购买博通处理器和网络设备。该公司披露的未来支出承诺已接近九千亿美元，其中大部分与算力相关。</div>
+<p id="s4">Anthropic is in early talks to raise about seventeen billion dollars to buy Nvidia chips, according to Reuters, with Apollo Global Management, Blackstone, and Goldman Sachs discussing the deal. If it closes, it would be the first transaction under a five-hundred-billion-dollar financing platform that Nvidia set up earlier this year with several large asset managers. Nvidia could provide residual-value support of up to twenty-five percent in some deals. The talks are at an early stage, and the amount and structure may still change, with a decision expected next year. Anthropic has already used outside financing to buy chips: in October, lenders agreed to about sixty-three billion dollars for Broadcom processors and networking gear. The company has disclosed future spending commitments near nine hundred billion dollars, much of it for computing.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's4')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't4')">🌐 翻译</button></div>
+<div class="translation" id="t4">据路透社报道，Anthropic 正进行早期谈判，计划融资约一百七十亿美元购买英伟达芯片，阿波罗全球管理公司、黑石集团和高盛集团正在商讨这笔交易。如果交易达成，这将是英伟达今年早些时候与多家大型资产管理机构共同设立的五千亿美元融资平台落地的首笔交易。在某些交易中，英伟达可提供最高百分之二十五的剩余价值支持。谈判仍处于早期阶段，金额和结构都可能变化，预计明年才能定案。Anthropic 此前已通过外部融资采购芯片：今年 10 月，贷款方同意为其提供约六百三十亿美元，用于购买博通处理器和网络设备。该公司披露的未来支出承诺已接近九千亿美元，其中大部分与算力有关。</div>
+<div class="source">📰 来源：<span><a href="https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-source-says-6721006">Channel NewsAsia — Anthropic in talks on $17 billion financing to buy Nvidia chips (Reuters)</a>；<a href="https://m.thepaper.cn/newsDetail_forward_34718741">澎湃新闻 — Anthropic 拟融 170 亿美元买英伟达芯片（整理引用）</a></span></div>
+</div>
+<div class="section">
+<h2>4. One GPU Is Enough</h2>
+<div class="summary">摘要：Mistral 开放了两款开源权重预览模型 Mistral 5 Nano 与 Mistral 5 Flash，两者都与英伟达 Nemotron 团队联合预训练。Nano 总参数九百五十亿，但激活参数仅约七十亿，因此单张 Hopper 显卡即可运行。Flash 更大，总参数四千二百二十亿、激活约二百四十亿，主打多步骤编程和智能体任务，支持一百万词元的上下文窗口。两款模型已上架 Hugging Face，也可通过 Mistral API 和 OpenRouter 调用。这次发布给闭源模型厂商带来压力：能力强的模型正变得更小、运行更便宜，开源与专有系统之间的差距持续缩小。</div>
+<p id="s5">Mistral released open-weight previews of two models, Mistral 5 Nano and Mistral 5 Flash, both pretrained with Nvidia's Nemotron team. Nano has ninety-five billion total parameters but activates only about seven billion, so it can run on a single Hopper GPU. Flash is larger, at four hundred twenty-two billion parameters with about twenty-four billion active, and is aimed at multi-step coding and agent tasks. It supports a context window of one million tokens. Both models are on Hugging Face and can be reached through the Mistral API and OpenRouter. The release keeps the pressure on closed-model providers: capable models are getting smaller and cheaper to run, while the gap between open and proprietary systems keeps narrowing.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's5')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't5')">🌐 翻译</button></div>
+<div class="translation" id="t5">Mistral 发布了 Mistral 5 Nano 和 Mistral 5 Flash 两款开源权重预览模型，两者都与英伟达 Nemotron 团队联合预训练。Nano 的总参数量为九百五十亿，但每次只激活约七十亿，因此单张 Hopper 显卡就能运行。Flash 规模更大，总参数四千二百二十亿、激活约二百四十亿，主要面向多步骤编程和智能体任务，并支持一百万词元的上下文窗口。两款模型都已上架 Hugging Face，也可以通过 Mistral API 和 OpenRouter 调用。这次发布给闭源模型厂商持续带来压力：能力强的模型正变得更小、运行成本更低，而开源系统与专有系统之间的差距也在不断缩小。</div>
+<div class="source">📰 来源：<span><a href="https://mistral.ai/news/mistral-5/">Mistral — Introducing Mistral 5 Nano and Flash</a>；<a href="https://blog.morijiu.cn/posts/f3d8b238.html">Mo_Rijiu AI 新闻早报 — Mistral 5 开源预览（整理引用）</a></span></div>
+</div>
+<div class="section">
+<h2>5. Ship It, Then Follow It</h2>
+<div class="summary">摘要：Anthropic 开发者关系团队演示了 Claude Code 的新命令 /ship。编码完成后，开发者输入该命令，Claude 就会提交改动、创建拉取请求并进行审查。此后最长七天内，智能体会持续跟进：修复失败的检查、解决冲突、回复审阅者，而人类只需按下合并。该演示来自 Anthropic 开发者关系工程师 Ado Kukic 在 X 上的帖子（@adocomplete）。它显示出编码智能体的销售方式正在转变：价值不再只是写代码，而是把一项任务带过审查与维护环节。Anthropic 尚未说明该命令何时全面开放。</div>
+<p id="s6">Anthropic's developer relations team demonstrated a new Claude Code command called slash ship. After a coding session, a developer types the command and Claude commits the changes, opens a pull request, and reviews it. For up to seven days after that, the agent keeps following the work: fixing failed checks, resolving conflicts, and replying to reviewers, leaving the human to press merge. The demonstration came from Ado Kukic, an Anthropic developer relations engineer, in a post on X. It points to a shift in how coding agents are sold: the value is no longer just writing code, but carrying a task through review and maintenance. Anthropic has not said when the command will be generally available.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's6')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't6')">🌐 翻译</button></div>
+<div class="translation" id="t6">Anthropic 的开发者关系团队演示了 Claude Code 的一个新命令 /ship。编码工作完成后，开发者输入这个命令，Claude 就会提交改动、创建一个拉取请求并对它进行审查。在之后最长七天里，这个智能体会持续跟进这项工作：修复失败的检查、解决冲突、回复审阅者，而人类只需要按下合并按钮。这项演示来自 Anthropic 开发者关系工程师 Ado Kukic 在 X 上发布的一条帖子（@adocomplete）。它显示，编码智能体的推销方式正在发生变化：价值不再只是写代码，而是把一项任务一路带过审查和维护环节。Anthropic 尚未说明这个命令何时会全面开放。</div>
+<div class="source">📰 来源：<span><a href="https://x.com/adocomplete/status/2133275980990914957">X — @adocomplete：Claude Code /ship 命令演示</a>；<a href="https://www.wxy.email/archives/7ed1a275.html">时光笔记 AI 早报 — Claude Code 推出 /ship 命令（整理引用）</a></span></div>
+</div>
+<div class="section">
+<h2>6. The Wikipedia Bill</h2>
+<div class="summary">摘要：运营维基百科的维基媒体基金会表示，本财年硬件支出大幅上升。该机构计划花费约一千三百万美元采购硬件，而近几年这一数字约为四百万至五百万美元。它把涨价归因于 AI 数据中心的需求，后者推高了维基百科维持网站运行所需组件的价格。这笔更高的账单，是 AI 建设浪潮波及那些与训练模型毫不相干的机构的一个具体例子。维基媒体表示，额外成本正在挤压它的核心工作——为全球读者托管和维护免费的知识。该基金会尚未说明是否会削减其他项目来填补这一缺口。</div>
+<p id="s7">The Wikimedia Foundation, which runs Wikipedia, says its hardware spending has jumped this fiscal year. The organization plans to spend about thirteen million dollars on hardware, up from roughly four to five million dollars in recent years. It attributes the rise to demand from AI data centers, which has pushed up the price of components that the foundation needs to keep its sites running. The higher bill is a concrete example of how the AI build-out spills into institutions that have nothing to do with training models. Wikimedia says the extra cost competes with its core work of hosting and maintaining free knowledge for readers around the world. The foundation has not said whether it will cut other programs to cover the gap.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's7')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't7')">🌐 翻译</button></div>
+<div class="translation" id="t7">运营维基百科的维基媒体基金会表示，本财年的硬件支出大幅上升。该机构计划花费约一千三百万美元采购硬件，而近几年这个数字大约为四百万到五百万美元。它把涨价归因于 AI 数据中心的需求——后者推高了维基百科维持网站运行所需组件的价格。这笔更高的账单，是 AI 建设浪潮波及那些与训练模型毫无关系的机构的一个具体例子。维基媒体表示，这笔额外成本正在挤压它的核心工作：为世界各地读者托管和维护免费的知识。该基金会尚未说明是否会削减其他项目来填补这一缺口。</div>
+<div class="source">📰 来源：<span><a href="https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/">Ars Technica — Wikipedia publisher hardware costs tripled as AI data centers drive up prices</a></span></div>
+</div>
+<h2>重点生词表（Vocabulary）</h2>
+<table>
+<tr><th>Word / Phrase</th><th>Pronunciation</th><th>Meaning</th></tr>
+<tr><td>interface</td><td>/ˈɪntərfeɪs/</td><td>接口；界面</td></tr>
+<tr><td>specification</td><td>/ˌspesɪfɪˈkeɪʃn/</td><td>规范；标准说明</td></tr>
+<tr><td>authorize</td><td>/ˈɔːθəraɪz/</td><td>授权（authorized 获授权的）</td></tr>
+<tr><td>coordinate</td><td>/kəʊˈɔːrdɪneɪt/</td><td>协调；协同</td></tr>
+<tr><td>sensor</td><td>/ˈsensər/</td><td>传感器</td></tr>
+<tr><td>preview</td><td>/ˈpriːvjuː/</td><td>预览；试用版</td></tr>
+<tr><td>full-duplex</td><td>/ˌfʊl ˈdjuːpleks/</td><td>全双工的（可同时收发）</td></tr>
+<tr><td>interject</td><td>/ˌɪntərˈdʒekt/</td><td>插话；突然插入</td></tr>
+<tr><td>benchmark</td><td>/ˈbentʃmɑːrk/</td><td>基准；评测标准</td></tr>
+<tr><td>watermark</td><td>/ˈwɔːtərmɑːrk/</td><td>水印</td></tr>
+<tr><td>real-time</td><td>/ˌriːəl ˈtaɪm/</td><td>实时的（real-time audio 实时音频）</td></tr>
+<tr><td>financing</td><td>/ˈfaɪnænsɪŋ/</td><td>融资；筹款</td></tr>
+<tr><td>commitment</td><td>/kəˈmɪtmənt/</td><td>承诺；（支出）承诺额</td></tr>
+<tr><td>pretrain</td><td>/ˌpriːˈtreɪn/</td><td>预训练（pretrained 经过预训练的）</td></tr>
+<tr><td>parameter</td><td>/pəˈræmɪtər/</td><td>参数</td></tr>
+<tr><td>activate</td><td>/ˈæktɪveɪt/</td><td>激活（activated 被激活的）</td></tr>
+<tr><td>context</td><td>/ˈkɒntekst/</td><td>上下文（context window 上下文窗口）</td></tr>
+<tr><td>commit</td><td>/kəˈmɪt/</td><td>提交（代码）</td></tr>
+<tr><td>conflict</td><td>/ˈkɒnflɪkt/</td><td>冲突（代码合并冲突）</td></tr>
+<tr><td>attribute</td><td>/əˈtrɪbjuːt/</td><td>归因于；把……归于</td></tr>
+</table>
+<h2>朗读建议（Reading Tips）</h2>
+<ul class="tips">
+<li>In Brief 摘要段可作开嗓热身：在 one interface、voice models 与 hardware costs 后各停半秒，把六条依次读开。</li>
+<li>第 1 篇按技术说明语气读：Model Hardware Standard、single interface、safety limits 咬字清楚；末句 research preview、open-source release 稍顿后收尾。</li>
+<li>第 2 篇数字密集：seventy languages、two thousand voices、88.4 percent、88.0 percent 一个数一个数读清；full-duplex、SynthID watermark 提前顺一遍。</li>
+<li>第 3 篇是融资报道：seventeen billion、five-hundred-billion、sixty-three billion、nine hundred billion 放慢读；residual-value support 咬字清楚。</li>
+<li>第 4 篇按产品发布语气读：open-weight、parameters、context window 重读；两个模型名 Nano 与 Flash 读清楚，末句 gap keeps narrowing 降调收住。</li>
+<li>第 5 篇带 X 来源：slash ship、pull request、press merge 逐字读清；账号 @adocomplete 可读作 at Ado Kukic，或按帖文署名读出。</li>
+<li>第 6 篇按财经报道语气平读：thirteen million、four to five million 两个数对比读；末句 cover the gap 降调结束。</li>
+</ul>
+<script>var currentAudio = null;
+var currentBtn = null;
+function speak(btn, id) {
+  if (currentAudio) { currentAudio.pause(); currentAudio = null; }
+  if (currentBtn && currentBtn !== btn) { currentBtn.textContent = '🔊 朗读'; currentBtn.classList.remove('playing'); }
+  if (btn._playing) { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); return; }
+  var el = document.getElementById(id);
+  var text = el ? el.textContent.trim() : '';
+  var a = new Audio('audio/2026-12-18-' + id + '.m4a');
+  currentAudio = a; currentBtn = btn;
+  btn._playing = true; btn.textContent = '⏸ 播放中'; btn.classList.add('playing');
+  a.onended = function() { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); if (currentAudio === a) { currentAudio = null; currentBtn = null; } };
+  a.onerror = function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  };
+  a.play().catch(function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  });
+}
+function toggleTrans(btn, id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.classList.toggle('show');
+  btn.classList.toggle('active');
+  btn.textContent = el.classList.contains('show') ? '🙈 隐藏' : '🌐 翻译';
+}
+</script>
+<!-- ai-news traffic pixel -->
+<img src="https://ali82.iepose.cn/i.gif?p=2026-12-18" data-ai-pixel="2026-12-18" width="1" height="1" alt="" aria-hidden="true" referrerpolicy="unsafe-url" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+</body></html>

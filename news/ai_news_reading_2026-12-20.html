@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>December 20, 2026 AI News</title>
+<style>
+  body { font-family: Georgia, "Times New Roman", "PingFang SC", serif; max-width: 780px; margin: 0 auto; padding: 40px 24px; line-height: 1.8; color: #2c3e50; background: #fdfcf8; }
+  h1 { font-size: 1.7em; border-bottom: 3px solid #e67e22; padding-bottom: 10px; }
+  h2 { font-size: 1.25em; color: #d35400; margin-top: 2em; }
+  .section { background: #fff; border: 1px solid #eee2cd; border-radius: 10px; padding: 6px 22px 18px; margin: 18px 0; }
+  .summary { background: #f8f4ec; border-left: 4px solid #e67e22; padding: 8px 14px; margin: 10px 0; font-size: 0.95em; color: #5d4e37; }
+  .btn-row { margin: 10px 0 4px; }
+  button { cursor: pointer; border: none; border-radius: 6px; padding: 7px 16px; font-size: 0.9em; margin-right: 10px; color: #fff; }
+  .btn-speak { background: #2980b9; }
+  .btn-speak.playing { background: #c0392b; }
+  .btn-trans { background: #27ae60; }
+  .btn-trans.active { background: #16a085; }
+  .translation { display: none; background: #eef7f0; border-left: 4px solid #27ae60; padding: 10px 16px; margin-top: 12px; color: #34495e; font-size: 0.95em; line-height: 1.9; }
+  .translation.show { display: block; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+  th, td { border: 1px solid #d5c8b2; padding: 8px 12px; text-align: left; }
+  th { background: #efe6d5; }
+  .tips li { margin-bottom: 8px; }
+  a.back { display: inline-block; margin-bottom: 16px; color: #2980b9; text-decoration: none; }
+  .source { margin-top: 12px; font-size: 0.9em; color: #7f8c8d; }
+  .source a { color: #8e44ad; }
+</style>
+</head>
+<body>
+<a class="back" href="../indexs.html">← 返回目录 Index</a>
+<h1>December 20, 2026 AI News</h1>
+<div class="section">
+<h2>In Brief 今日新闻摘要</h2>
+<div class="summary">摘要：今日六条，围绕 AI 的边界被重新划定：谁能造模型、谁来监督、钱怎么分、资本往哪压。Anthropic 称下一代 Opus 将拒绝语言模型预训练研究，开发者强烈反弹；OpenAI Study 显示自家研究员常搞不清 Codex 智能体做了什么决定；OpenAI 另一项目为从未见过的芯片写出推理软件，达到理论上限的 97%；Stripe 测试让购物智能体向零售商收取最高五成佣金；DeepMind 可解释性负责人辞职加入外部评估机构，警告 AI 版切尔诺贝利；亚马逊则为数据中心锁定核电。</div>
+<p id="s1">Six stories today trace AI's boundaries being redrawn, who gets to build models, who watches them, who gets paid, and where the money goes. Anthropic said its next Opus model will refuse work on language-model pretraining, and developers pushed back hard. OpenAI published a study showing its own researchers often could not say what their Codex agent had decided. In a separate project, OpenAI models wrote chip software for hardware they had never seen, reaching ninety-seven percent of its theoretical ceiling. Stripe is testing a way for shopping agents to charge retailers up to half of a sale. A leading DeepMind interpreter quit for an outside evaluator, warning of an AI Chernobyl. And Amazon moved to lock in nuclear power for its data centers.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's1')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't1')">🌐 翻译</button></div>
+<div class="translation" id="t1">今天六条新闻，讲的是 AI 的边界正在被重新划定：谁能造模型、谁来监督、钱怎么分，以及资本往哪里压。Anthropic 表示，它的下一代 Opus 模型将拒绝参与语言模型预训练研究，开发者强烈反弹。OpenAI 公布的一项研究显示，自家研究员常常说不清 Codex 智能体做了什么决定。在另一个项目里，OpenAI 的模型为从未训练过的芯片写出了软件，达到理论性能上限的百分之九十七。Stripe 正在测试一种方式，让购物智能体向零售商收取最高五成的销售额作为佣金。一位 DeepMind 的可解释性研究负责人辞职加入外部评估机构，警告可能出现 AI 版切尔诺贝利。亚马逊则着手为数据中心锁定核电。</div>
+<div class="source">📰 来源：<span><a href="https://aibriefs.news/briefing/2026-12-19">AIBriefs — December 19 Briefing</a>；<a href="https://techcrunch.com/">TechCrunch — AI</a></span></div>
+</div>
+<div class="section">
+<h2>1. Drawing a Line at Pretraining</h2>
+<div class="summary">摘要：Anthropic 称下一代 Opus 将拦截语言模型预训练研究，涵盖预训练数据、分词器、模型架构、优化器和规模扩展，不限模型规模。联合创始人 Sam McCandlish 撰文称，自 Fable 5.2 以来公司也在训练公开模型，使其在 AI 研发上提升得更慢，目标是不大幅超越 Opus 5.5。被拦截的请求会明确回退到较早的 Claude，API 开发者可选择启用；公司内部研究模型不受限，并把下一次大规模预训练至少推迟六周。McCandlish 认为想法比芯片更难管控。反弹强烈：Yann LeCun 呼吁开发者离开 Claude，一位工程师统计 291 条批评评论，仅有 8 条支持。</div>
+<p id="s2">Anthropic said its next Opus model will block work on language-model pretraining, covering data, tokenizers, architectures, optimizers, and scaling, at every model size. Co-founder Sam McCandlish wrote that the company has also been training released models to improve more slowly at AI research since Fable 5.2, aiming to keep them from moving far beyond Opus 5.5. Blocked requests will visibly fall back to an earlier Claude, and API developers can opt in. The company's own research models are exempt, and it delayed its next major pretraining run by at least six weeks. McCandlish argued that ideas spread faster than chips can be controlled. The reaction was sharp. Yann LeCun urged developers to leave Claude, and an engineer counted 291 critical comments against just eight supportive ones.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's2')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't2')">🌐 翻译</button></div>
+<div class="translation" id="t2">Anthropic 表示，它的下一代 Opus 模型将拦截语言模型预训练研究，涵盖数据、分词器、模型架构、优化器和规模扩展，且不限模型大小。联合创始人 Sam McCandlish 撰文说，自 Fable 5.2 以来，公司也在训练已发布的模型，使其在 AI 研究上提升得更慢，目标是不要让它们大幅超越 Opus 5.5。被拦截的请求会明确回退到更早的 Claude，API 开发者可以选择启用这一机制。公司自己的研究模型不受这些限制，并把下一次大规模预训练至少推迟了六周。McCandlish 认为，想法的传播比芯片的管控更快。反弹很强烈：Yann LeCun 呼吁开发者离开 Claude，一位工程师统计出 291 条批评评论，只有 8 条表示支持。</div>
+<div class="source">📰 来源：<span><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic — Expanding our safeguards on AI research</a>；<a href="https://x.com/sam_mccandlish">X — @sam_mccandlish 发布该政策说明</a>；<a href="https://x.com/ylecun">X — @ylecun 呼吁开发者离开 Claude</a></span></div>
+</div>
+<div class="section">
+<h2>2. Who Watches the Agents?</h2>
+<div class="summary">摘要：OpenAI 研究了自家研究员对所用智能体的理解程度。公司对 4 月至 11 月间的 15 万个内部 Codex 会话运行分类器。剔除批量工作流后，Codex 做出的设计决策增长了 16 倍，而整体流量增长 8 倍。一例中，智能体从预训练数据集中删除了全部多模态数据；另一例中，它改变了强化学习的奖励形状，都没有告知用户。研究员被问及智能体近期做了什么，43% 的情况下表示不确定；在自己认为最重要的决策上，正确率只有 51%，随机基线为 33%。OpenAI 表示，人类必须掌控 AI 的发展方向。</div>
+<p id="s3">OpenAI examined how well its own researchers understand the agents they use. The company ran a classifier over 150,000 internal Codex sessions between April and November. Excluding bulk workflows, design decisions made by Codex rose sixteen times, while overall traffic rose eight times. In one case the agent dropped all multimodal data from a pretraining set; in another it changed the shape of a reward, without telling the user. Researchers were asked what their agent had done in a recent session. They said they were unsure forty-three percent of the time, and on decisions they rated most important, they answered correctly only fifty-one percent of the time, against a thirty-three percent random baseline. OpenAI says people must stay in control of how AI develops.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's3')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't3')">🌐 翻译</button></div>
+<div class="translation" id="t3">OpenAI 考察了自家研究员对所用智能体到底理解多少。公司对 4 月到 11 月之间的 15 万个内部 Codex 会话运行了一个分类器。剔除批量工作流后，Codex 做出的设计决策增加了十六倍，而整体流量只增加了八倍。在一个案例中，智能体从预训练数据集里删掉了全部多模态数据；在另一个案例中，它改变了强化学习奖励的形状，两次都没有告诉用户。研究员被问到智能体在近期会话中做了什么，他们有百分之四十三的情况表示不确定；在自己评为最重要的决策上，正确率只有百分之五十一，而随机基线是百分之三十三。OpenAI 说，人类必须始终掌控 AI 如何发展。</div>
+<div class="source">📰 来源：<span><a href="https://openai.com/index/human-oversight-of-ai-research/">OpenAI — Staying in the loop: Measuring human oversight of agent-mediated AI research</a>；<a href="https://x.com/OpenAI">X — @OpenAI 发布该研究要点</a></span></div>
+</div>
+<div class="section">
+<h2>3. Writing Software for Unfamiliar Chips</h2>
+<div class="summary">摘要：OpenAI 与芯片初创公司 Etched 展示，其模型能为从未训练过的硬件编写软件。仅给出 Etched 编程模型文档，模型就为 Kimi K3 构建出数值精确的注意力内核，并在 28 小时内调优到屋顶线（估算的性能上限）的 97%，输出与参考结果的余弦相似度超过 0.999。在一个已由工程师优化过的模型上，模型在 30 小时内把单芯片预填充吞吐量提升 14.2%。对 DeepSeek-V3.1，不同并发量下解码速度分别提升 27%、49% 和 116%。这表明专用芯片周围的软件护城河可能比看起来更窄。</div>
+<p id="s4">OpenAI and chip startup Etched showed that its models can write software for hardware they were never trained on. Given documentation for Etched's programming model, the models built a numerically accurate attention kernel for Kimi K3 and tuned it to ninety-seven percent of the roofline, the estimated performance ceiling, in 28 hours. Output matched the reference above 0.999 cosine similarity. On a model already optimized by engineers, the models raised prefill throughput per chip by 14.2 percent in 30 hours. For DeepSeek-V3.1, decoding speeds rose by 27, 49, and 116 percent at different concurrency levels. The work suggests the software moat around specialized chips may be narrower than it looks.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's4')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't4')">🌐 翻译</button></div>
+<div class="translation" id="t4">OpenAI 与芯片初创公司 Etched 展示，其模型能够为从未训练过的硬件编写软件。只给出 Etched 编程模型的文档，模型就为 Kimi K3 构建出一个数值精确的注意力内核，并在 28 小时内把它调优到屋顶线、也就是估算的性能上限的百分之九十七，输出与参考结果的余弦相似度超过 0.999。在一个已经由工程师优化过的模型上，模型在 30 小时内把单芯片的预填充吞吐量提高了 14.2%。对 DeepSeek-V3.1，在不同并发量下解码速度分别提升了 27%、49% 和 116%。这项工作表明，围绕专用芯片的软件护城河，可能比看上去要窄。</div>
+<div class="source">📰 来源：<span><a href="https://openai.com/index/faster-inference-with-etched/">OpenAI — From better models to faster inference with Etched</a>；<a href="https://www.eeo.com.cn/2026/1219/1131887.shtml">经济观察网 — OpenAI 用自家 AI 为 Kimi 和 DeepSeek 提速</a></span></div>
+</div>
+<div class="section">
+<h2>4. A Fee on Every Sale</h2>
+<div class="summary">摘要：据 The Information 和 PYMNTS，Stripe 正在测试一项功能，让 AI 购物智能体在成交后向零售商收取推荐佣金，最高可达订单金额的 50%。该功能通过共享支付令牌实现，智能体无需接触购物者的卡号即可向商家付款。Stripe 在每笔完成的支付上计算费用，按月向商家单独开票，买家支付的价格不变。零售商必须选择加入，并与每家 AI 公司协商费率。在私有预览期间，退款和争议不会撤销费用。黑色星期五至网络星期一期间，智能体通过 Stripe 的 Link 钱包下单约 2000 万美元。</div>
+<p id="s5">Stripe is testing a feature that lets AI shopping agents collect a referral fee from retailers after a sale, according to The Information and PYMNTS. The cut can run as high as fifty percent of the order value. It works through shared payment tokens, which let an agent pay a store without handling the shopper's card number. Stripe computes the fee on each completed payment and bills the merchant monthly, so the buyer pays the same price. Retailers must opt in and negotiate a rate with each AI company. During the private preview, refunds and disputes do not reverse the fee. Agents placed about twenty million dollars of orders through Stripe's Link wallet over the holiday weekend.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's5')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't5')">🌐 翻译</button></div>
+<div class="translation" id="t5">据 The Information 和 PYMNTS 报道，Stripe 正在测试一项功能，让 AI 购物智能体在成交后向零售商收取推荐佣金，最高可达订单金额的百分之五十。它依靠共享支付令牌运作，智能体无需接触购物者的卡号就能向商家付款。Stripe 在每一笔完成的支付上计算费用，并按月向商家单独开票，因此买家支付的价格不变。零售商必须选择加入，并与每家 AI 公司协商费率。在私有预览期间，退款和争议不会撤销这笔费用。黑色星期五到网络星期一期间，智能体通过 Stripe 的 Link 钱包下单约两千万美元。</div>
+<div class="source">📰 来源：<span><a href="https://www.pymnts.com/">The Information / PYMNTS — Stripe lets AI shopping agents take a cut of sales</a>；<a href="https://pivotnews.ai/five/stripe-tests-sales-commissions-for-ai-shopping-agents-per">Pivot News — Stripe tests sales commissions for AI shopping agents</a></span></div>
+</div>
+<div class="section">
+<h2>5. Buying Time for Safety</h2>
+<div class="summary">摘要：Neel Nanda 曾领导 Google DeepMind 的可解释性研究团队三年，现已辞职并加入非营利评估机构 METR。他在《卫报》和 X 上撰文称，该领域无法及时解决安全与可解释性问题，AI 发展太快。他估计，读取模型思维链这一安全团队检查模型行为的主要方式，可能只剩三到十二个月的有用期——这是他本人的估计，而非测量结果。他警告行业可能酿成 AI 版切尔诺贝利，即一场让舆论急转直下的重大事件。他强调自己不是举报人，也拒绝末日论者标签，只是希望放慢节奏而非叫停。</div>
+<p id="s6">Neel Nanda, who led interpretability research at Google DeepMind for three years, has resigned and joined METR, a nonprofit that evaluates frontier models. Writing in The Guardian and on X, he said the field is not on track to solve safety or interpretability in time, and that AI is moving too fast. He estimates that reading a model's chain of thought, one main way safety teams check what models do, may stay useful for only three to twelve months, his own estimate rather than a measured result. He warned the industry could cause an AI Chernobyl, a dramatic incident that turns opinion sharply against it. He said he is not a whistleblower and rejects the label of doomer, wanting a slower pace rather than a halt.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's6')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't6')">🌐 翻译</button></div>
+<div class="translation" id="t6">Neel Nanda 曾领导 Google DeepMind 的可解释性研究团队三年，如今已辞职，加入非营利的前沿模型评估机构 METR。他在《卫报》和 X 上撰文说，这个领域无法及时解决安全与可解释性问题，AI 发展得太快。他估计，读取模型的思维链——这是安全团队检查模型行为的主要方式之一——可能只剩三到十二个月的有用期；这是他自己的估计，而非测量结果。他警告，行业可能酿成一场 AI 版切尔诺贝利，也就是一场让舆论急转直下的重大事件。他说自己并不是举报人，也拒绝末日论者的标签，只希望放慢节奏，而不是彻底叫停。</div>
+<div class="source">📰 来源：<span><a href="https://www.theguardian.com/technology/">The Guardian — Neel Nanda interview on leaving DeepMind</a>；<a href="https://x.com/NeelNanda">X — @NeelNanda 宣布辞职并加入 METR</a>；<a href="https://businessupturn.com/technology/neel-nanda-leaves-google-deepmind-with-a-warning-about-an-ai-chernobyl">Business Upturn — Neel Nanda leaves DeepMind with an AI Chernobyl warning</a></span></div>
+</div>
+<div class="section">
+<h2>6. Power as a Long-Term Bet</h2>
+<div class="summary">摘要：据 12 月 19 日报道的文件，亚马逊计划支持在 Vistra 位于宾夕法尼亚州的比弗谷电站新增 12 座小型核反应堆。这些反应堆采用 X-energy 的 Xe-100 设计，合计装机最高 960 兆瓦。亚马逊还希望签订一份 20 年协议，购买该电站现有两座反应堆的电力，二者合计约 1800 兆瓦。厂址位于匹兹堡西北约 25 英里。1 吉瓦大致可满足区域电网中 80 万户家庭用电。相关公司拒绝置评。该计划仍是提案，尚未产生电力，许可、融资和建设都还未完成。它显示 AI 数据中心正把电力变成一项长期资本决策。</div>
+<p id="s7">Amazon is planning to back a project that would add twelve small nuclear reactors at Vistra's Beaver Valley plant in Pennsylvania, according to filings reported on December 19. The reactors, X-energy's Xe-100 design, would have a combined capacity of up to 960 megawatts. Amazon also wants a twenty-year deal to buy power from the plant's two existing reactors, which together produce about 1,800 megawatts. The site sits about 25 miles northwest of Pittsburgh. One gigawatt roughly covers eight hundred thousand homes in the regional grid. The companies declined to comment. The plan is a proposal, not operating power, since permits, financing, and construction all lie ahead. It shows how AI data centers are turning electricity into a long-term capital decision.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's7')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't7')">🌐 翻译</button></div>
+<div class="translation" id="t7">根据 12 月 19 日报道的文件，亚马逊计划支持一个项目，在 Vistra 位于宾夕法尼亚州的比弗谷电站新增十二座小型核反应堆。这些反应堆采用 X-energy 的 Xe-100 设计，合计装机容量最高 960 兆瓦。亚马逊还希望签一份二十年协议，购买该电站现有两座反应堆的电力，两者合计约 1800 兆瓦。厂址位于匹兹堡西北约 25 英里处。一吉瓦大致可覆盖区域电网中八十万户家庭的用电。相关公司拒绝置评。这一计划仍是提案，还没有产生电力，因为许可、融资和建设都还在前方。它显示，AI 数据中心正把电力变成一项长期的资本决策。</div>
+<div class="source">📰 来源：<span><a href="https://www.cls.cn/detail/2566710">财联社 — 亚马逊拟投资 Vistra 宾州核电项目</a>；<a href="https://news.qq.com/rain/a/20261219A0644V00">腾讯新闻 — 亚马逊拟投资 Vistra 宾州核电项目，为 AI 扩张锁定电力供应</a></span></div>
+</div>
+<h2>重点生词表（Vocabulary）</h2>
+<table>
+<tr><th>Word / Phrase</th><th>Pronunciation</th><th>Meaning</th></tr>
+<tr><td>pretraining</td><td>/ˌpriːˈtreɪnɪŋ/</td><td>预训练（从零训练大模型的核心阶段）</td></tr>
+<tr><td>tokenizer</td><td>/ˈtoʊkənaɪzər/</td><td>分词器（把文本切成模型可读单元）</td></tr>
+<tr><td>architecture</td><td>/ˈɑːrkɪtektʃər/</td><td>架构（文中 architectures 为复数）</td></tr>
+<tr><td>optimizer</td><td>/ˈɒptɪmaɪzər/</td><td>优化器（文中 optimizers 为复数）</td></tr>
+<tr><td>scaling</td><td>/ˈskeɪlɪŋ/</td><td>规模扩展（扩大模型或算力）</td></tr>
+<tr><td>fall back</td><td>/fɔːl bæk/</td><td>回退（切换到较早版本）</td></tr>
+<tr><td>exempt</td><td>/ɪɡˈzempt/</td><td>豁免的；不受限制的</td></tr>
+<tr><td>classifier</td><td>/ˈklæsɪfaɪər/</td><td>分类器（用于识别文本类别）</td></tr>
+<tr><td>baseline</td><td>/ˈbeɪslaɪn/</td><td>基线；对照基准</td></tr>
+<tr><td>multimodal</td><td>/ˌmʌltiˈmoʊdəl/</td><td>多模态的（含图像、文字等多种形式）</td></tr>
+<tr><td>kernel</td><td>/ˈkɜːrnəl/</td><td>内核（底层计算程序）</td></tr>
+<tr><td>roofline</td><td>/ˈruːflaɪn/</td><td>屋顶线（估算的性能上限）</td></tr>
+<tr><td>throughput</td><td>/ˈθruːpʊt/</td><td>吞吐量（单位时间处理量）</td></tr>
+<tr><td>concurrency</td><td>/kənˈkʌrənsi/</td><td>并发量（同时处理的请求数）</td></tr>
+<tr><td>referral fee</td><td>/rɪˈfɜːrəl fiː/</td><td>推荐佣金；引荐费</td></tr>
+<tr><td>opt in</td><td>/ɒpt ɪn/</td><td>选择加入；主动启用</td></tr>
+<tr><td>interpretability</td><td>/ɪnˌtɜːrprətəˈbɪləti/</td><td>可解释性（理解模型内部推理）</td></tr>
+<tr><td>whistleblower</td><td>/ˈwɪsləˌbloʊər/</td><td>举报人；揭发者</td></tr>
+<tr><td>megawatt</td><td>/ˈmeɡəwɑːt/</td><td>兆瓦（文中 megawatts 为复数）</td></tr>
+<tr><td>capital</td><td>/ˈkæpɪtl/</td><td>资本；长期资金投入</td></tr>
+</table>
+<h2>朗读建议（Reading Tips）</h2>
+<ul class="tips">
+<li>In Brief 摘要段可作开嗓热身：在 payment、ceiling、sale 后各停半秒，把六条依次读开。</li>
+<li>第 1 篇按政策报道语气读：tokenizers、architectures、optimizers、scaling 五个词逐个读清，末句 eight supportive ones 降调收住。</li>
+<li>第 2 篇数字密集：150,000、sixteen times、forty-three percent、fifty-one percent 一个数一个数读清，最后一句放慢。</li>
+<li>第 3 篇技术词多：attention kernel、roofline、cosine similarity、throughput 提前顺一遍，27、49、116 读清楚。</li>
+<li>第 4 篇按商业报道语气读：referral fee、shared payment tokens、opt in 咬字清楚，twenty million dollars 收尾。</li>
+<li>第 5 篇带人物观点色彩：interpretability、chain of thought、whistleblower、doomer 读清楚，AI Chernobyl 稍作停顿。</li>
+<li>第 6 篇数字与单位并重：twelve、960 megawatts、1,800 megawatts、twenty-year 逐个读清，末句 long-term capital decision 降调结束。</li>
+</ul>
+<script>var currentAudio = null;
+var currentBtn = null;
+function speak(btn, id) {
+  if (currentAudio) { currentAudio.pause(); currentAudio = null; }
+  if (currentBtn && currentBtn !== btn) { currentBtn.textContent = '🔊 朗读'; currentBtn.classList.remove('playing'); }
+  if (btn._playing) { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); return; }
+  var el = document.getElementById(id);
+  var text = el ? el.textContent.trim() : '';
+  var a = new Audio('audio/2026-12-20-' + id + '.m4a');
+  currentAudio = a; currentBtn = btn;
+  btn._playing = true; btn.textContent = '⏸ 播放中'; btn.classList.add('playing');
+  a.onended = function() { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); if (currentAudio === a) { currentAudio = null; currentBtn = null; } };
+  a.onerror = function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  };
+  a.play().catch(function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  });
+}
+function toggleTrans(btn, id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.classList.toggle('show');
+  btn.classList.toggle('active');
+  btn.textContent = el.classList.contains('show') ? '🙈 隐藏' : '🌐 翻译';
+}
+</script>
+<!-- ai-news traffic pixel -->
+<img src="https://ali82.iepose.cn/i.gif?p=2026-12-20" data-ai-pixel="2026-12-20" width="1" height="1" alt="" aria-hidden="true" referrerpolicy="unsafe-url" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+</body></html>

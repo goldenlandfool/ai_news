@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>December 22, 2026 AI News</title>
+<style>
+  body { font-family: Georgia, "Times New Roman", "PingFang SC", serif; max-width: 780px; margin: 0 auto; padding: 40px 24px; line-height: 1.8; color: #2c3e50; background: #fdfcf8; }
+  h1 { font-size: 1.7em; border-bottom: 3px solid #e67e22; padding-bottom: 10px; }
+  h2 { font-size: 1.25em; color: #d35400; margin-top: 2em; }
+  .section { background: #fff; border: 1px solid #eee2cd; border-radius: 10px; padding: 6px 22px 18px; margin: 18px 0; }
+  .summary { background: #f8f4ec; border-left: 4px solid #e67e22; padding: 8px 14px; margin: 10px 0; font-size: 0.95em; color: #5d4e37; }
+  .btn-row { margin: 10px 0 4px; }
+  button { cursor: pointer; border: none; border-radius: 6px; padding: 7px 16px; font-size: 0.9em; margin-right: 10px; color: #fff; }
+  .btn-speak { background: #2980b9; }
+  .btn-speak.playing { background: #c0392b; }
+  .btn-trans { background: #27ae60; }
+  .btn-trans.active { background: #16a085; }
+  .translation { display: none; background: #eef7f0; border-left: 4px solid #27ae60; padding: 10px 16px; margin-top: 12px; color: #34495e; font-size: 0.95em; line-height: 1.9; }
+  .translation.show { display: block; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+  th, td { border: 1px solid #d5c8b2; padding: 8px 12px; text-align: left; }
+  th { background: #efe6d5; }
+  .tips li { margin-bottom: 8px; }
+  a.back { display: inline-block; margin-bottom: 16px; color: #2980b9; text-decoration: none; }
+  .source { margin-top: 12px; font-size: 0.9em; color: #7f8c8d; }
+  .source a { color: #8e44ad; }
+</style>
+</head>
+<body>
+<a class="back" href="../indexs.html">← 返回目录 Index</a>
+<h1>December 22, 2026 AI News</h1>
+<div class="section">
+<h2>In Brief 今日新闻摘要</h2>
+<div class="summary">摘要：摘要：今日六条，主线是 AI 正在走出聊天框、进入真实系统——芯片、三维模型、购物车、安全团队和平台本身都在被重新安排。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，价格不变，智能体编程分数超过 GPT-6.3 Astra；OpenAI 推出 Voyager 计划，展示了一个从零设计 64 位处理器核心的模型；Meta 让两个个人智能体彼此对话；亚马逊首次允许第三方助手推荐自家商品；OpenAI 发布面向防御方的网络安全模型；欧盟开始审查英伟达约 130 亿美元收购 Hugging Face 的交易。</div>
+<p id="s1">Six stories today, and the theme is that AI is moving out of the chat box into real systems: chips, three-dimensional models, shopping carts, security teams, and the platforms themselves. Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same price as before, beating GPT-6.3 Astra on agent coding. OpenAI opened a partner program called Voyager and showed a model that designed a sixty-four-bit processor core from scratch. Meta let two personal agents talk to each other. Amazon let a rival assistant recommend its products. OpenAI shipped a security model for defenders. And the European Union began reviewing Nvidia's twelve-billion-dollar purchase of Hugging Face.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's1')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't1')">🌐 翻译</button></div>
+<div class="translation" id="t1">今天六条新闻，主线是 AI 正在走出聊天框、进入真实系统：芯片、三维模型、购物车、安全团队，以及平台本身，都在这一周被重新安排。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，价格与上一代持平，智能体编程分数已超过 GPT-6.3 Astra。OpenAI 推出名为 Voyager 的合作计划，并展示了一个从零设计出64 位处理器核心的模型。Meta 让两个个人智能体彼此对话。亚马逊首次允许第三方助手推荐自家商品。OpenAI 发布面向防御方的网络安全模型。欧盟则开始审查英伟达约 130 亿美元收购 Hugging Face 的交易。</div>
+<div class="source">📰 来源：<span><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic — Introducing Claude Opus 5.6 and Claude Sonnet 5.6</a>；<a href="https://openai.com/index/voyager/">OpenAI — Introducing OpenAI Voyager</a></span></div>
+</div>
+<div class="section">
+<h2>1. Same Price, Bigger Claims</h2>
+<div class="summary">摘要：Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，词元定价与上一代持平；FrontierCode 2.0 Main 智能体编程测试中 Opus 5.6 得 57.6%，超过 Opus 5.5 的 47.3% 与 GPT-6.3 Astra 的 44.1%，Sonnet 5.6 得 52.1% 并成为免费版默认模型；新增 Claude 3D Builds 三维建模能力，官方演示其设计出可作电动机的电路板；公司称曾推迟发布以加强防护，并同步更新 Claude 宪法。</div>
+<p id="s2">Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, keeping per-token prices unchanged from the previous generation. In the FrontierCode 2.0 Main test, which measures agentic software engineering, Opus 5.6 scored fifty-seven point six percent, against forty-seven point three for Opus 5.5 and forty-four point one for OpenAI's GPT-6.3 Astra. Sonnet 5.6 reached fifty-two point one and is now the default model on the free Claude plan. Anthropic said Opus 5.6 reads source material more carefully and checks its own work, and that it delayed the launch to add safeguards. New features include Claude 3D Builds, which creates and edits three-dimensional models from plain instructions, and a demonstration in which the model designed a circuit board that had to work as an electric motor. The company also published an updated constitution for Claude, noting that the model is now more capable and more autonomous.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's2')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't2')">🌐 翻译</button></div>
+<div class="translation" id="t2">Anthropic 发布了 Claude Opus 5.6 与 Claude Sonnet 5.6，词元定价与上一代保持一致。在衡量智能体软件工程能力的 FrontierCode 2.0 Main 测试中，Opus 5.6 得分 57.6%，Opus 5.5 为 47.3%，OpenAI 的 GPT-6.3 Astra 为 44.1%。Sonnet 5.6 得 52.1%，并成为免费版 Claude 的默认模型。Anthropic 表示，Opus 5.6 会更认真地阅读原始材料，也会检查自己的产出；公司还为加强安全防护而推迟了本次发布。新功能包括 Claude 3D Builds，可依据自然语言创建和修改三维模型；官方还演示了该模型设计出一块必须能充当电动机的电路板。公司同时发布了 Claude 宪法的更新版本，其中指出模型如今能力更强、自主性也更高。</div>
+<div class="source">📰 来源：<span><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic — Introducing Claude Opus 5.6 and Claude Sonnet 5.6</a>；<a href="https://www.anthropic.com/news/updating-claudes-constitution">Anthropic — Updating Claude's constitution</a>；<a href="https://www.cls.cn/detail/2568302">财联社 — Anthropic 推出 Claude Opus 5.6 和 Sonnet 5.6</a></span></div>
+</div>
+<div class="section">
+<h2>2. A Model That Designs Chips</h2>
+<div class="summary">摘要：OpenAI 推出合作计划 Voyager，向经筛选的企业与科研机构开放尚未公开发布的前沿模型，首款为 GPT-Ada，定价一事一议；仅给一份书面规格，模型即从零设计出高性能 64 位 RISC-V 乱序处理器核心，最高推理强度下 90% 的设计满足三项标准，合格设计平均估算吞吐达参考核的 5.0 倍，GPT-6.3 Astra 为 2.1 倍，该核心在仿真中可启动 Linux；同一模型改写 GPU 内核，使同等流量的硬件账单从 1 亿美元降至最低 2800 万美元，SemiAnalysis 已验证；合作方包括 AMD、Shopify、Epic Games 与马自达。</div>
+<p id="s3">OpenAI introduced Voyager, a program that gives selected companies and research institutions access to frontier models before the public sees them, with pricing set case by case. Its first model is GPT-Ada. Given only a written specification, the model designed a high-performance sixty-four-bit RISC-V processor core from scratch, and ninety percent of those designs met all three of the company's criteria. The passing designs averaged five times the estimated throughput of a reference core, against two point one times for GPT-6.3 Astra, and the core boots Linux in simulation. The same model rewrote GPU kernels, cutting a hundred-million-dollar hardware bill to twenty-eight million dollars for the same traffic, a result SemiAnalysis has validated. Early partners include AMD, Shopify, Epic Games and Mazda. Sam Altman wrote on X that this is a very, very capable new model.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's3')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't3')">🌐 翻译</button></div>
+<div class="translation" id="t3">OpenAI 推出 Voyager 计划，让经筛选的企业与科研机构提前接触尚未公开发布的前沿模型，定价由各方逐案商定。首个开放的模型是 GPT-Ada。仅给一份书面规格，它就从零设计出高性能 64 位 RISC-V 处理器核心，且 90% 的设计满足公司设定的全部三项标准。合格设计的平均估算吞吐量达到参考核的 5.0 倍，而 GPT-6.3 Astra 为 2.1 倍；该核心在仿真环境中可以启动 Linux。同一模型改写 GPU 内核，使同等流量所需的硬件账单从 1 亿美元降至 2800 万美元，该结果已由SemiAnalysis 验证。首批合作方包括 AMD、Shopify、Epic Games 和马自达。Sam Altman 在 X 上写道，这是一个非常、非常能干的全新模型。</div>
+<div class="source">📰 来源：<span><a href="https://openai.com/index/voyager/">OpenAI — Introducing OpenAI Voyager</a>；<a href="https://gdpx.semianalysis.com/">SemiAnalysis — GDPx benchmark</a>；<a href="https://x.com/sama">X — @sama 谈 GPT-Ada（据 OpenAI 官方公布）</a></span></div>
+</div>
+<div class="section">
+<h2>3. A Model for the Defenders</h2>
+<div class="summary">摘要：OpenAI 发布面向安全防御方的 GPT-6.2 Cyber，并放宽现有模型的部分限制，使安全专业人员能真正用于防御工作；在官方 ExploitBench Plus 评测中，该模型成功率达 82.7%，高于 GPT-6.3 Astra 的 71.2%、谷歌 Gemini Titanium 的 63.5% 和 Anthropic Claude Mythos 5.2 的 36.5%；首批面向 Daybreak Red 计划中通过资质审核的团队开放，也可经 Amazon Bedrock 使用；9 月承诺的 10 亿美元补贴使用情况未披露；另将推出面向密码学研究人员的试点。</div>
+<p id="s4">OpenAI also shipped GPT-6.2 Cyber, a model for security defenders, and at the same time loosened some of the restrictions that had kept its existing models from being useful to them. In OpenAI's own evaluation on ExploitBench Plus, the new model scored eighty-two point seven percent, ahead of GPT-6.3 Astra at seventy-one point two, Google's Gemini Titanium at sixty-three point five, and Anthropic's Claude Mythos 5.2 at thirty-six point five. It is available first to vetted teams in the Daybreak Red program and through Amazon Bedrock. OpenAI pledged one billion dollars in subsidised access in September and did not say how much has been used. It will also run a pilot for cryptography researchers, after new restrictions on that field drew pushback.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's4')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't4')">🌐 翻译</button></div>
+<div class="translation" id="t4">OpenAI 还发布了面向安全防御方的 GPT-6.2 Cyber，并同时放宽了现有模型上的部分限制——这些限制此前让安全专业人员难以真正把模型用起来。在 OpenAI 自己的 ExploitBench Plus 评测中，新模型成功率达 82.7%，高于 GPT-6.3 Astra 的 71.2%、谷歌 Gemini Titanium 的 63.5% 和 Anthropic Claude Mythos 5.2 的 36.5%。该模型首先向 Daybreak Red 计划中通过资质审核的团队开放，也可经 Amazon Bedrock 使用。OpenAI 今年 9 月承诺提供 10 亿美元补贴访问，但未说明已使用多少。公司还将面向密码学研究人员启动一个试点，此前该领域的新限制曾引发反弹。</div>
+<div class="source">📰 来源：<span><a href="https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/">TechCrunch — OpenAI is loosening restrictions on its models for cybersecurity pros</a>；<a href="https://openai.com/index/introducing-gpt-6-2-cyber/">OpenAI — Introducing GPT-6.2 Cyber and expanding Daybreak access</a></span></div>
+</div>
+<div class="section">
+<h2>4. Two Agents, One Dinner</h2>
+<div class="summary">摘要：Meta 推出 Muse Network，让用户的个人智能体直接与亲友、同事的 Muse 沟通代为协调；官方示例中两个智能体各自查看主人日历后把聚餐定在周四，对方无需知道你周三为何没空；双方通过加密通道直接通信，用户可按联系人设定各自可分享的内容，并实时查看智能体之间的完整对话、超出规则的回复需本人批准；同步推出共享空间功能，可多人共同编辑行程表或演出日历；Meta 首席 AI 官 Alexandr Wang 在 X 上宣布共享空间，WhatsApp 接入将随后跟进。</div>
+<p id="s5">Meta introduced Muse Network, which lets one person's personal agent talk directly to the agent of a partner, family member, friend or colleague. In Meta's example, two assistants compare calendars and settle on Thursday for dinner, and the friend's agent never learns why Wednesday was blocked. Each person keeps their own preferences and context, and the two agents talk over an encrypted channel. Users choose per contact what their agent may share, and can watch the whole agent-to-agent conversation in real time, stepping in to approve anything beyond the agreed rules. Meta launched shared spaces at the same time, so a trip plan or concert calendar can be edited by several people. Chief AI officer Alexandr Wang announced the shared spaces feature on X. Support in WhatsApp is coming.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's5')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't5')">🌐 翻译</button></div>
+<div class="translation" id="t5">Meta 推出 Muse Network，让一个用户的个人智能体直接与伴侣、家人、挚友或同事的智能体对话。官方示例中，两个助手各自查看主人的日历，把聚餐时间定在周四，而对方的智能体始终不知道你周三为什么没空。每个人保留自己的偏好与上下文，两个智能体之间通过加密通道通信。用户可以按联系人分别设定自己的智能体能分享什么，并能实时查看智能体之间的完整对话，超出约定规则的内容需本人批准后再发出。Meta 同时推出共享空间，让多人一起编辑行程表或演出日历。Meta 首席AI 官 Alexandr Wang 在 X 上宣布了共享空间功能。接入 WhatsApp 的时间将随后公布。</div>
+<div class="source">📰 来源：<span><a href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/">Meta — Muse Network: Connect Your Muses and Get More Done Together</a>；<a href="https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/">Engadget — Meta launches Muse Network, letting users' personal AI agents work together</a>；<a href="https://x.com/AlexandrWang">X — @AlexandrWang 宣布共享空间（据媒体报道）</a></span></div>
+</div>
+<div class="section">
+<h2>5. Amazon Opens the Shop</h2>
+<div class="summary">摘要：亚马逊首次允许第三方 AI 助手接入其购物服务：Instinct 借 Alexa for Shopping 与亚马逊购物协议，经 iMessage 与 RCS 在美国为用户推荐商品，无需亚马逊账号即可浏览，结账仍回到亚马逊完成；亚马逊此前数月封堵包括 Meta Muse 在内的外部智能体，并于去年 11 月起诉 Perplexity；Instinct 今年 9 月融资估值达 100 亿美元，创始人 Noah Shinn 在 X 上称约两成用户已让该助手帮忙购物。</div>
+<p id="s6">Amazon for the first time let an outside AI assistant recommend its products. Instinct, a personal assistant that reached a ten-billion-dollar valuation in September, can now draw recommendations from Amazon's Alexa for Shopping through the company's shopping protocol for models, delivered over iMessage and RCS in the United States. Users need no Amazon account to browse, and checkout still happens on Amazon. Amazon has spent months blocking rival agents, including Meta's Muse, and sued Perplexity last November. Chief executive Andy Jassy has said agents sometimes give wrong prices and limited personalisation. About twenty percent of Instinct's users already ask it for shopping help, its founder Noah Shinn wrote on X.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's6')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't6')">🌐 翻译</button></div>
+<div class="translation" id="t6">亚马逊首次允许外部 AI 助手推荐自家商品。Instinct 是一款个人助手，今年 9 月融资估值达到 100 亿美元；现在它可以通过亚马逊的模型购物协议调用 Alexa for Shopping 的推荐能力，在美国的 iMessage 与 RCS 中为用户呈现商品，无需亚马逊账号即可浏览，最终结账仍要回到亚马逊完成。亚马逊此前数月一直封堵外部智能体，包括 Meta 的 Muse，并于去年 11 月起诉了Perplexity。首席执行官安迪·贾西曾说，智能体有时会给出错误价格、个性化程度也有限。Instinct 创始人 Noah Shinn 在 X 上写道，Instinct 已有约两成用户会请它帮忙购物。</div>
+<div class="source">📰 来源：<span><a href="https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping">Amazon Newsroom — Amazon and Instinct partner to make agentic shopping easier</a>；<a href="https://www.cls.cn/detail/2568276">财联社 — 亚马逊对第三方 AI 助手松口，允许 Instinct 帮用户选购商品</a></span></div>
+</div>
+<div class="section">
+<h2>6. Who Owns the Model Hub</h2>
+<div class="summary">摘要：欧盟委员会宣布统一审查英伟达约 129.3 亿美元收购 Hugging Face 的交易；该交易未达常规申报门槛，本应由德国、爱尔兰、意大利分别审查，英伟达于 11 月 26 日主动申请移交布鲁塞尔统一审查，未获批准前不得交割；Hugging Face 约有 1800 万开发者、300 万个模型与 50 万个数据集，英伟达企业 AI 产品副总裁 Justin Boitano 表示收购后将保持平台开放中立，不限制用户使用其他厂商芯片算力，部署模型也不要求使用英伟达计算资源；交易于 9 月 3 日宣布，预计 2027 年上半年完成。</div>
+<p id="s7">The European Commission said it will review Nvidia's twelve-point-nine-billion-dollar offer to buy Hugging Face, the open platform where about eighteen million developers share models and datasets. The deal sat below the usual threshold that would require a filing in Brussels, but Nvidia asked on November twenty-sixth to have it handled centrally, so Germany, Ireland and Italy no longer review it separately. Nvidia cannot close the purchase until the Commission approves it. Justin Boitano, Nvidia's vice president for enterprise AI products, said the platform will stay open and neutral, that users will not be pushed onto Nvidia's own chips, and that deploying models will not require Nvidia computing resources. The transaction was announced on September third and is expected to close in the first half of next year.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's7')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't7')">🌐 翻译</button></div>
+<div class="translation" id="t7">欧盟委员会表示，将审查英伟达以约 129.3 亿美元收购 Hugging Face 的要约。Hugging Face 是一个开放平台，约有 1800 万名开发者在上面分享模型与数据集。这笔交易原本未达到必须在布鲁塞尔申报的常规门槛，但英伟达已于 11 月 26 日主动申请移交欧盟统一审查，因此德国、爱尔兰和意大利不再各自审查。在欧盟委员会批准之前，英伟达不得完成交割。英伟达企业 AI 产品副总裁 Justin Boitano 表示，收购后平台将保持开放与中立，不会把用户推向英伟达自家的芯片，部署模型也不要求使用英伟达的计算资源。该交易于 9 月 3 日宣布，预计在明年上半年完成。</div>
+<div class="source">📰 来源：<span><a href="https://www.163.com/dy/article/LEN4JDF10519C6T9.html">The Wall Street Journal (via 中新经纬) — 欧盟将审查英伟达 130 亿美元收购 Hugging Face 交易</a>；<a href="https://www.tmtpost.com/agent/ai-article?id=24824">钛媒体 — 英伟达为何主动把 Hugging Face 交给欧盟审查</a></span></div>
+</div>
+<h2>重点生词表（Vocabulary）</h2>
+<table>
+<tr><th>Word / Phrase</th><th>Pronunciation</th><th>Meaning</th></tr>
+<tr><td>agentic</td><td>/eɪˈdʒentɪk/</td><td>智能体式的；能自主完成多步任务的</td></tr>
+<tr><td>restrictions</td><td>/rɪˈstrɪkʃənz/</td><td>限制（文中 loosened some of the restrictions 指放宽限制）</td></tr>
+<tr><td>safeguards</td><td>/ˈseɪfɡɑːrdz/</td><td>安全防护措施（文中 safeguards 指安全防护）</td></tr>
+<tr><td>constitution</td><td>/ˌkɒnstɪˈtjuːʃən/</td><td>宪法；此处指 Claude 的行为准则文件</td></tr>
+<tr><td>autonomous</td><td>/ɔːˈtɒnəməs/</td><td>自主的；能自行决策的</td></tr>
+<tr><td>specification</td><td>/ˌspesɪfɪˈkeɪʃən/</td><td>规格说明；书面技术要求</td></tr>
+<tr><td>reference core</td><td>/ˈrefrəns kɔːr/</td><td>参考核；作为对照的基准设计</td></tr>
+<tr><td>throughput</td><td>/ˈθruːpʊt/</td><td>吞吐量；单位时间完成的指令数</td></tr>
+<tr><td>kernel</td><td>/ˈkɜːrnəl/</td><td>内核（底层计算程序）</td></tr>
+<tr><td>subsidised</td><td>/ˈsʌbsɪdaɪzd/</td><td>受补贴的（文中 subsidised access 指补贴访问）</td></tr>
+<tr><td>vetted</td><td>/ˈvetɪd/</td><td>经过资质审核的</td></tr>
+<tr><td>pilot</td><td>/ˈpaɪlət/</td><td>试点；小范围试行项目</td></tr>
+<tr><td>encrypted</td><td>/ɪnˈkreɪptɪd/</td><td>加密的</td></tr>
+<tr><td>approve</td><td>/əˈpruːv/</td><td>批准（文中 approve 为动词）</td></tr>
+<tr><td>protocol</td><td>/ˈproʊtəkɔːl/</td><td>协议；此处指模型购物协议</td></tr>
+<tr><td>checkout</td><td>/ˈtʃekaʊt/</td><td>结账；完成下单付款</td></tr>
+<tr><td>personalisation</td><td>/pəˌsənəlaɪˈzeɪʃən/</td><td>个性化</td></tr>
+<tr><td>threshold</td><td>/ˈθreʃhoʊld/</td><td>门槛；申报门槛</td></tr>
+<tr><td>neutral</td><td>/ˈnuːtrəl/</td><td>中立的；不偏向任何一方</td></tr>
+<tr><td>deploying</td><td>/dɪˈplɔɪɪŋ/</td><td>部署（文中 deploying models 为复数形式）</td></tr>
+</table>
+<h2>朗读建议（Reading Tips）</h2>
+<ul class="tips">
+<li>In Brief 摘要段可作开嗓热身：六个分句读成六小段，chips、shopping carts、platforms 三个实词咬清楚。</li>
+<li>第 1 篇数字密集：fifty-seven point six percent、forty-four point one、fifty-two point one 逐个读准，frontierCode 一口气带过。</li>
+<li>第 2 篇句子偏长：sixty-four-bit RISC-V processor core from scratch 连成一气，ninety percent 处稍作停顿再接 all three criteria。</li>
+<li>第 3 篇按产品发布语气读：eighty-two point seven、seventy-one point two 读清楚，Daybreak Red、ExploitBench Plus 保持连贯。</li>
+<li>第 4 篇像讲一个小场景：两个智能体商量周四那顿饭，语气放轻，encrypted channel 与 real time 连读。</li>
+<li>第 5 篇含美式购物词汇：checkout、personalisation 按美音读，iMessage 与 RCS 逐字母读出。</li>
+<li>第 6 篇像读监管公告：twelve-point-nine-billion-dollar、November twenty-sixth、September third 三处数字放慢，结尾 neutral 与 resources 收住。</li>
+</ul>
+<script>var currentAudio = null;
+var currentBtn = null;
+function speak(btn, id) {
+  if (currentAudio) { currentAudio.pause(); currentAudio = null; }
+  if (currentBtn && currentBtn !== btn) { currentBtn.textContent = '🔊 朗读'; currentBtn.classList.remove('playing'); }
+  if (btn._playing) { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); return; }
+  var el = document.getElementById(id);
+  var text = el ? el.textContent.trim() : '';
+  var a = new Audio('audio/2026-12-22-' + id + '.m4a');
+  currentAudio = a; currentBtn = btn;
+  btn._playing = true; btn.textContent = '⏸ 播放中'; btn.classList.add('playing');
+  a.onended = function() { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); if (currentAudio === a) { currentAudio = null; currentBtn = null; } };
+  a.onerror = function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  };
+  a.play().catch(function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  });
+}
+function toggleTrans(btn, id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.classList.toggle('show');
+  btn.classList.toggle('active');
+  btn.textContent = el.classList.contains('show') ? '🙈 隐藏' : '🌐 翻译';
+}
+</script>
+<!-- ai-news traffic pixel -->
+<img src="https://ali82.iepose.cn/i.gif?p=2026-12-22" data-ai-pixel="2026-12-22" width="1" height="1" alt="" aria-hidden="true" referrerpolicy="unsafe-url" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+</body></html>

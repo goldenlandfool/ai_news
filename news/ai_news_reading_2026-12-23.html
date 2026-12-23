@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>December 23, 2026 AI News</title>
+<style>
+  body { font-family: Georgia, "Times New Roman", "PingFang SC", serif; max-width: 780px; margin: 0 auto; padding: 40px 24px; line-height: 1.8; color: #2c3e50; background: #fdfcf8; }
+  h1 { font-size: 1.7em; border-bottom: 3px solid #e67e22; padding-bottom: 10px; }
+  h2 { font-size: 1.25em; color: #d35400; margin-top: 2em; }
+  .section { background: #fff; border: 1px solid #eee2cd; border-radius: 10px; padding: 6px 22px 18px; margin: 18px 0; }
+  .summary { background: #f8f4ec; border-left: 4px solid #e67e22; padding: 8px 14px; margin: 10px 0; font-size: 0.95em; color: #5d4e37; }
+  .btn-row { margin: 10px 0 4px; }
+  button { cursor: pointer; border: none; border-radius: 6px; padding: 7px 16px; font-size: 0.9em; margin-right: 10px; color: #fff; }
+  .btn-speak { background: #2980b9; }
+  .btn-speak.playing { background: #c0392b; }
+  .btn-trans { background: #27ae60; }
+  .btn-trans.active { background: #16a085; }
+  .translation { display: none; background: #eef7f0; border-left: 4px solid #27ae60; padding: 10px 16px; margin-top: 12px; color: #34495e; font-size: 0.95em; line-height: 1.9; }
+  .translation.show { display: block; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+  th, td { border: 1px solid #d5c8b2; padding: 8px 12px; text-align: left; }
+  th { background: #efe6d5; }
+  .tips li { margin-bottom: 8px; }
+  a.back { display: inline-block; margin-bottom: 16px; color: #2980b9; text-decoration: none; }
+  .source { margin-top: 12px; font-size: 0.9em; color: #7f8c8d; }
+  .source a { color: #8e44ad; }
+</style>
+</head>
+<body>
+<a class="back" href="../indexs.html">← 返回目录 Index</a>
+<h1>December 23, 2026 AI News</h1>
+<div class="section">
+<h2>In Brief 今日新闻摘要</h2>
+<div class="summary">摘要：摘要：今日六条，主线是 AI 开始带着账单进场。Google DeepMind 公布安全监督智能体，在智能体动手前设一道关卡；微软 CEO 撰文称每发布一个更强的模型，企业就要多花钱才能维持同样的安全；Google 删掉一篇承认 AI 搜索让人更少点击原文的博客；OpenAI 给金融服务版 ChatGPT 换上 GPT-6.3 Astra，单任务成本降约七成；月之暗面发布 Kimi K3.2 Flash，输出价降近九成；Friend 的 AI 挂坠开始跑腿，月费 999 美元。</div>
+<p id="s1">Six stories today, and the theme is that AI arrives with a bill attached. Google DeepMind published a security oversight agent that checks what agents are about to do, letting four times fewer attacks through than a purely AI monitor. Microsoft's chief executive wrote that every stronger model makes companies pay more to stay as safe as the day before. Google deleted a post admitting AI search sends far fewer people to the sites it quotes. OpenAI cut the cost of a banking task by seventy percent, Moonshot cut output prices by almost ninety percent, and an errands pendant costs nine hundred ninety-nine dollars a month.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's1')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't1')">🌐 翻译</button></div>
+<div class="translation" id="t1">今天六条新闻，主线是 AI 开始带着账单进场。Google DeepMind 公布安全监督智能体，在智能体动手之前设一道关卡；微软首席执行官撰文称，每发布一个更强的模型，企业就得多花钱才能维持与前一天相同的安全水平。Google 删掉一篇承认 AI 搜索让人更少点击原文的博客。OpenAI 把 GPT-6.3 Astra 装进金融服务版 ChatGPT，单个投行任务的成本下降约七成；月之暗面发布 Kimi K3.2 Flash，输出价格降了近九成；Friend 的 AI 挂坠开始替人跑腿，月费 999 美元。</div>
+<div class="source">📰 来源：<span><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind — Bringing real-time security oversight to AI agents</a>；<a href="https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites">The Verge — Google admits AI search is making ‘far fewer people’ visit websites</a>；<a href="https://openai.com/index/chatgpt-financial-services-updates/">OpenAI — ChatGPT for Financial Services</a></span></div>
+</div>
+<div class="section">
+<h2>1. A Guard That Reads Actions</h2>
+<div class="summary">摘要：Google DeepMind 公布内置安全监督智能体的早期评估与技术白皮书：它在智能体执行动作前实时审查，固定规则处理常规任务，Open Source Insights 检查软件包里有没有已知恶意代码，只有语义模糊的调用才交给 AI 裁决，常规操作静默放行、威胁直接拦截、高风险动作暂停等批准；Gray Swan AI 第三方测评中，基于 Gemini 3.8 Flash 的智能体提示注入成功率从 0.999% 降到 0.445%，比纯 AI 监控低四倍，谷歌内部约 99% 的实时动作无中断通过；已保护数千万次内部开发者操作，正面向个人在 Antigravity 自动模式与 Gemini 应用中推出。</div>
+<p id="s2">Google DeepMind published an early assessment and a technical white paper for its built-in security oversight agent, which checks what an autonomous agent is about to do before it acts. Fixed rules settle routine work, Google's Open Source Insights checks packages for known malicious code, and an AI judge is consulted only when a case is ambiguous. Routine work passes silently, threats are blocked, and risky moves pause for approval. In Gray Swan AI testing on an agent running Gemini 3.8 Flash, prompt injection attacks fell to zero point four four five percent, from zero point nine nine nine percent with existing safeguards alone, while about ninety-nine percent of live internal actions passed without interruption. Google says it already protects tens of millions of internal developer actions, and is now rolling out to users in Google Antigravity's Auto mode and the Gemini app.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's2')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't2')">🌐 翻译</button></div>
+<div class="translation" id="t2">Google DeepMind 公布了内置安全监督智能体的早期评估和技术白皮书。这是一道在自主智能体动手之前先做检查的防线：固定规则处理常规工作，Google 的 Open Source Insights 负责检查软件包里有没有已知的恶意代码，只有真正说不清的情况才会交给 AI 裁决。常规操作静默放行，被判定为威胁的动作直接拦截，而像把数据发往陌生网站这类高风险动作会暂停下来等待批准。在 Gray Swan AI 的第三方测评中，基于 Gemini 3.8 Flash 的智能体，提示注入攻击的成功率从 0.999% 降到 0.445%；而在谷歌内部的实时工作流里，约 99% 的动作没有被打断。谷歌称，这道防线已经保护了数千万次内部开发者的操作，目前正通过 Google Antigravity 的自动模式和 Gemini 应用触达个人用户。</div>
+<div class="source">📰 来源：<span><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind — Bringing real-time security oversight to AI agents</a>；<a href="https://deepmind.google/documents/63/SecurityOversightAgent.pdf">Google DeepMind — 技术白皮书（A Stateful Neuro-Symbolic Security Oversight Agent）</a>；<a href="https://x.com/GoogleDeepMind">X — @GoogleDeepMind 公布安全监督智能体评估</a></span></div>
+</div>
+<div class="section">
+<h2>2. A Permanent Tax on Security</h2>
+<div class="summary">摘要：微软 CEO 纳德拉在个人博客撰文，批评前沿实验室制造网络安全危机后再靠卖解决方案牟利；他接住摩根大通 CEO 戴蒙「向纵火犯买灭火器」的说法，追问我们破坏的是否比建设的更多；他要求实验室把力气放在「设计即验证」上，而不是在二进制程序里找漏洞，警告每发布一个更强的模型，企业就要多付钱才能维持同样的安全水平，他称之为落在全球经济上的「永久性税负」；他建议把网络防御按算力成本而不是高毛利词元计价，并要求包括微软在内的模型托管方阻断源自自家设施的攻击。</div>
+<p id="s3">Microsoft's chief executive Satya Nadella used his personal blog to argue that frontier laboratories create the cybersecurity crisis and then sell the cure. Picking up Jamie Dimon's line about buying an extinguisher from an arsonist, Nadella asked whether we are breaking more than we build. He wants laboratories to spend more effort on verification by design, software that is verifiable by construction, rather than hunting for exploits in binary code. He warns that every stronger model forces companies to pay more just to stay as safe as the day before, a permanent tax, and suggests pricing cyber defense at the cost of compute rather than at high-margin token rates. He also asks model hosts, including Microsoft itself, to detect and block attacks originating from their own infrastructure.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's3')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't3')">🌐 翻译</button></div>
+<div class="translation" id="t3">微软首席执行官萨提亚·纳德拉在个人博客发文，批评前沿实验室一手制造网络安全危机，另一手靠出售解决方案获利。他接住了摩根大通首席执行官戴蒙那句「向纵火犯买灭火器」的说法，并追问：我们破坏的东西是不是比建设的更多。他希望实验室把更多力气放在「设计即验证」上，也就是从架构上就让软件可被验证，而不是在二进制代码里寻找可利用的漏洞。他警告，每发布一个更强的模型，企业就得多付钱才能维持与前一天相同的安全水平，他称之为落在全球经济上的「永久性税负」；他建议把网络防御的定价从高毛利的词元模式改为按算力成本计价，并要求包括微软本人在内的模型托管方联合起来，检测并阻断源自自家设施的攻击。</div>
+<div class="source">📰 来源：<span><a href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/">TechCrunch — Microsoft CEO blasts AI labs for creating a cybersecurity crises — then cashing in on it</a>；<a href="https://safeai.watch/latest/2026-12-20-satya-nadella-says-ai-has-lowered-the-floor-for-cyberattacks">safeai.watch — Satya Nadella: The Asymmetry of Fire（原文《The asymmetry of fire and new physics of cyber》）</a>；<a href="https://finance.sina.com.cn/stock/zqgd/2026-12-22/doc-inkeyiae0975057.shtml.md">新浪财经 — 微软 CEO 纳德拉批 AI 实验室制造网安危机再从中牟利</a></span></div>
+</div>
+<div class="section">
+<h2>3. Google Deletes Its Own Admission</h2>
+<div class="summary">摘要：谷歌从自家云博客删掉一篇文章并就「编辑失误」道歉：该文 12 月 15 日由两名谷歌云工程师发布，承认 AI 答案引擎让「点击跳转来源的人大大减少」，称维持二十五年的站点与爬虫之间的约定正在瓦解，搜索不再交出十条蓝色链接，还写道页面若无法被爬虫解析就「只是根本没有被提及」；谷歌称文章面向特定客户、表述过于宽泛、未反映搜索部门官方指引，故予删除并道歉；官方未公布任何下降百分比，与谷歌搜索负责人称自然点击「大致稳定」的口径形成落差。</div>
+<p id="s4">Google removed a blog post from its own cloud blog after it admitted that AI answer engines send far fewer people to the websites they quote. The article, written by two Google Cloud engineers on the fifteenth of December, described the twenty-five-year bargain between sites and crawlers as breaking down, said search no longer hands out ten blue links, and warned that a page a crawler cannot parse simply disappears. Google blamed an editorial lapse, saying the text was framed too broadly and did not reflect official guidance from the search team, and apologised. The admission sits awkwardly beside months of public denials, and beside Google's search chief saying organic clicks have stayed relatively stable. No figures on the size of the drop have been published.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's4')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't4')">🌐 翻译</button></div>
+<div class="translation" id="t4">谷歌从自家云博客删掉了一篇文章，原因是文章承认 AI 答案引擎让「点击跳转来源的人大大减少」。这篇 12 月 15 日由两名谷歌云工程师撰写的文章说，维持了二十五年的站点与爬虫之间的约定正在瓦解，搜索不再交出十条蓝色链接；文章还警告，如果爬虫解析不了你的页面，内容就「只是根本没有被提及」，不会有排名下降的提示。谷歌称这篇文章由云网络团队为特定客户需求撰写，表述过于宽泛、没有反映搜索部门的官方指引，因此将其删除并为这次编辑失误道歉。这一承认与谷歌此前数月的公开否认，以及其搜索负责人关于自然点击「大致稳定」的说法形成了明显落差。官方至今没有公布下降幅度的任何具体数字。</div>
+<div class="source">📰 来源：<span><a href="https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites">The Verge — Google admits AI search is making ‘far fewer people’ visit websites</a>；<a href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/">TechCrunch — Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines</a>；<a href="https://www.ithome.com/1/045/431.htm">IT之家 — 发文称 AI 搜索让点击原文的人大幅减少，谷歌删文致歉</a></span></div>
+</div>
+<div class="section">
+<h2>4. AI Gets a Finance Desk</h2>
+<div class="summary">摘要：OpenAI 为金融服务版 ChatGPT 换上 GPT-6.3 Astra 并重建金融搜索索引：索引先阅读并总结财报文件再供检索，埋在脚注里的细节更容易找到；在 56 项内部投行任务上，Astra 平均得分 50.9%、单任务成本 12.95 美元，Claude Fable 5.2 为 46.8% 与 43.26 美元、Gemini 4 Neon 为 46.1%，成本低约七成；新增用日常语言就能筛选公司的筛选器、邮件版贷款条款清单并排对比、财报电话会音文同步，数据源新增 LSEG 一致预期与 Grata Intelligence 私营公司数据。</div>
+<p id="s5">OpenAI upgraded ChatGPT for Financial Services with GPT-6.3 Astra and rebuilt its financial search index, which reads and summarizes filings before you search, so buried footnote details are easier to find. On fifty-six internal banking tasks, Astra averaged fifty point nine percent against Claude Fable 5.2 at forty-six point eight and Gemini 4 Neon at forty-six point one, while costing twelve dollars and ninety-five cents per task against forty-three dollars and twenty-six cents for Fable 5.2, about seventy percent less. New tools include a company screener driven by plain language, side-by-side comparison of loan terms sent by email, and audio and text sync for earnings calls. LSEG consensus estimates and Grata Intelligence join the data set.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's5')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't5')">🌐 翻译</button></div>
+<div class="translation" id="t5">OpenAI 为金融服务版 ChatGPT 换上 GPT-6.3 Astra，并重建了金融搜索索引：新的索引会先阅读并总结财报文件，再让你检索，因此埋在脚注里的细节更容易被找到。在 56 项内部投行任务上，Astra 平均得分50.9%，Claude Fable 5.2 为 46.8%，Gemini 4 Neon 为 46.1%；单任务成本方面，Astra 为 12.95 美元，Fable 5.2 为 43.26 美元，低约七成。新增工具包括用日常语言就能筛选公司的筛选器、把邮件发来的贷款条款清单并排对比，以及财报电话会的音文同步。数据源方面新增了 LSEG 一致预期数据和 Grata Intelligence 的私营公司信息。</div>
+<div class="source">📰 来源：<span><a href="https://openai.com/index/chatgpt-financial-services-updates/">OpenAI — ChatGPT for Financial Services</a>；<a href="https://wallstreetcn.com/articles/3788709">华尔街见闻 — OpenAI 金融版 ChatGPT 全新升级：成本骤降 70%</a></span></div>
+</div>
+<div class="section">
+<h2>5. Nine Times Cheaper Output</h2>
+<div class="summary">摘要：月之暗面发布 Kimi 体系首款 Flash 模型 Kimi K3.2 Flash：支持 100 万 token 上下文、原生输入图片与视频，API 每百万 token 输入 2 元、输出 8 元、命中缓存输入 0.04 元（为输入价的 2%），输出价比 Kimi K3.1 Pro 低约 88%、比 7 月的 Kimi K3 低约 92%，与 DeepSeek V4.1 Flash 高峰价持平；纯解码速度约每秒 240 个 token，在智能体竞技场指数居开源模型第一，并已完成对国产芯片的适配；官方列出三项局限：回答偏长、最高档位容易过度思考、会读取任务范围之外的文件。</div>
+<p id="s6">Moonshot released Kimi K3.2 Flash, the first Flash model in its family. It handles a context of one million tokens, accepts images and video natively, and prices input at two yuan per million tokens and output at eight yuan, with cached input at four fen, two percent of the input rate. That output price is about eighty-eight percent below Kimi K3.1 Pro and about ninety-two percent below Kimi K3, and it matches DeepSeek's V4.1 Flash at peak hours. Decoding runs at two hundred and forty tokens per second, it ranks first among open models on an agent arena index, and it has been adapted to domestic chips. It lists three limits: answers run long, the strongest setting overthinks, and it sometimes reads files outside the task.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's6')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't6')">🌐 翻译</button></div>
+<div class="translation" id="t6">月之暗面发布 Kimi 家族的首款 Flash 模型 Kimi K3.2 Flash。它支持 100 万 token 上下文，原生接受图片和视频输入，API 定价为每百万 token 输入 2 元、输出 8 元，命中缓存的输入 0.04 元，只有输入价的 2%。这个输出价比 Kimi K3.1 Pro 低约 88%，比 7 月发布的 Kimi K3 低约 92%，与 DeepSeek V4.1 Flash 高峰时段的定价处在同一条线上。纯解码速度约每秒 240 个 token，在智能体竞技场指数上居开源模型第一，并已完成对国产芯片的适配。它同时列出三项局限：回答容易过长、最高档位容易过度思考，以及模型有时会读取任务范围之外的文件。</div>
+<div class="source">📰 来源：<span><a href="https://www.kimi.ai/blog/kimi-k3-2-flash">月之暗面官方博客 — Kimi K3.2 Flash</a>；<a href="https://www.theverge.com/ai-artificial-intelligence/1060860/chinas-moonshot-ai-releases-an-affordable-kimi-k3-model">The Verge — China’s Moonshot AI releases an ‘affordable’ Kimi K3 model</a>；<a href="https://www.163.com/dy/article/LEP54K7K05198CJN.html">财联社 — 月之暗面 Kimi K3.2 Flash 发布，输出价降近九成</a></span></div>
+</div>
+<div class="section">
+<h2>6. Errands for a Thousand Dollars</h2>
+<div class="summary">摘要：TechCrunch 报道，AI 挂坠厂商 Friend 为其设备新增网页浏览与购物能力，让挂坠可以替用户跑腿办事，同时整体转向高端订阅制，每月 999 美元，一年近 1.2 万美元，约为 ChatGPT Plus 月费的 50 倍；创始人 Avi Schiffmann 表示活跃用户的推理成本每月在 500 到 900 美元之间，现有客户可免费获得三个月；一款原本只听、只答的陪伴硬件，如今成了能接触浏览记录、账户与支付信息的代理设备。</div>
+<p id="s7">TechCrunch reports that Friend, maker of the AI pendant that talks and listens, has added web browsing and shopping so the device can run errands for the user, and has moved the whole product to a premium subscription of nine hundred ninety-nine dollars a month, close to twelve thousand dollars a year, about fifty times the price of ChatGPT Plus. Founder Avi Schiffmann says inference for active users costs between five hundred and nine hundred dollars a month, and existing customers get three months free. A companion device that only listened and answered is now an agent with access to browsing history, accounts and payments.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's7')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't7')">🌐 翻译</button></div>
+<div class="translation" id="t7">据 TechCrunch 报道，AI 挂坠厂商 Friend 为这款会说话、能听声的设备加上了网页浏览与购物能力，让挂坠可以替用户跑腿办事，同时把整个产品转向高端订阅制：每月 999 美元，一年接近 1.2 万美元，约为 ChatGPT Plus 月费的 50 倍。创始人 Avi Schiffmann 表示，活跃用户的推理成本每月在 500 到 900 美元之间，现有客户可免费获得三个月。这个转变很显眼：一款原本只负责听和答的陪伴硬件，如今成了能接触到浏览记录、账户与支付信息的代理设备。</div>
+<div class="source">📰 来源：<span><a href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/">TechCrunch — Friend’s AI pendant now does errands — for a whopping $999 a month</a></span></div>
+</div>
+<h2>重点生词表（Vocabulary）</h2>
+<table>
+<tr><th>Word / Phrase</th><th>Pronunciation</th><th>Meaning</th></tr>
+<tr><td>oversight</td><td>/ˈoʊvərsaɪt/</td><td>监督；本篇指动手前的那道安全监督</td></tr>
+<tr><td>prompt injection</td><td>/prɒmpt ɪnˈdʒekʃən/</td><td>提示注入；把恶意指令藏在智能体读到的内容里</td></tr>
+<tr><td>ambiguous</td><td>/æmˈbɪɡjuəs/</td><td>含糊不清的；本篇指需要 AI 裁决的模糊情形</td></tr>
+<tr><td>safeguards</td><td>/ˈseɪfɡɑːrdz/</td><td>安全防护措施</td></tr>
+<tr><td>verification by design</td><td>/ˌverɪfɪˈkeɪʃən baɪ dɪˈzaɪn/</td><td>设计即验证；从架构层面就内置可验证性</td></tr>
+<tr><td>exploits</td><td>/ɪkˈsplɔɪts/</td><td>可利用的漏洞（动词 exploit 的名词形式）</td></tr>
+<tr><td>permanent tax</td><td>/ˈpɜːrmənent tæks/</td><td>永久性税负；本篇指 AI 进步带来的持续成本</td></tr>
+<tr><td>bargain</td><td>/ˈbɑːrɡɪn/</td><td>约定；本篇指网站与爬虫之间的长期契约</td></tr>
+<tr><td>crawler</td><td>/ˈkrɔːlər/</td><td>爬虫；抓取网页的程序</td></tr>
+<tr><td>consensus estimates</td><td>/kənˈsensəs ˈestɪməts/</td><td>一致预期数据；分析师对业绩的共同预测</td></tr>
+<tr><td>screener</td><td>/ˈskriːnər/</td><td>筛选器；按条件筛出候选公司的工具</td></tr>
+<tr><td>summarizes</td><td>/ˈsʌməraɪzɪz/</td><td>总结；概括</td></tr>
+<tr><td>footnote</td><td>/ˈfʊtnəʊt/</td><td>脚注；财报等文件末尾的补充说明</td></tr>
+<tr><td>decoding</td><td>/dɪˈkoʊdɪŋ/</td><td>解码；模型逐个生成词元的过程</td></tr>
+<tr><td>arena index</td><td>/əˈriːnə ˈɪndeks/</td><td>竞技场指数；用真人盲测给模型打分的榜单</td></tr>
+<tr><td>overthinks</td><td>/ˌoʊvərˈθɪŋks/</td><td>想太多；本篇指最高推理档位的过度思考</td></tr>
+<tr><td>inference</td><td>/ˈɪnfərəns/</td><td>推理（成本）；模型实际运行的算力开销</td></tr>
+<tr><td>subscription</td><td>/səbˈskrɪpʃən/</td><td>订阅制</td></tr>
+<tr><td>premium</td><td>/ˈpriːmiəm/</td><td>高端的；定价偏高的</td></tr>
+<tr><td>errands</td><td>/ˈerəndz/</td><td>差事；跑腿要办的事</td></tr>
+</table>
+<h2>朗读建议（Reading Tips）</h2>
+<ul class="tips">
+<li>In Brief 摘要段可作开嗓热身：六个分句读成六小段，bill attached 与 far fewer 两处实词咬清楚。</li>
+<li>第 1 篇数字较密：zero point four four five percent 与 zero point nine nine nine percent 逐位读准，Gray Swan 连读不拆。</li>
+<li>第 2 篇句子偏长：verification by design 与 high-margin token rates 各作一个意群停顿，extinguisher 重音落在中间。</li>
+<li>第 3 篇像读一则公告：twenty-five-year 与 ten blue links 放慢，editorial lapse 重读。</li>
+<li>第 4 篇数字密集：fifty point nine percent、twelve dollars and ninety-five cents、forty-three dollars and twenty-six cents 三处读清楚，fifty-six 连读。</li>
+<li>第 5 篇含中文金额：two yuan、eight yuan、four fen 按中文习惯读，其余部分保持英文语流。</li>
+<li>第 6 篇像读产品新闻：nine hundred ninety-nine dollars 与 five hundred and nine hundred dollars 逐位读出，ending 收住。</li>
+</ul>
+<script>var currentAudio = null;
+var currentBtn = null;
+function speak(btn, id) {
+  if (currentAudio) { currentAudio.pause(); currentAudio = null; }
+  if (currentBtn && currentBtn !== btn) { currentBtn.textContent = '🔊 朗读'; currentBtn.classList.remove('playing'); }
+  if (btn._playing) { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); return; }
+  var el = document.getElementById(id);
+  var text = el ? el.textContent.trim() : '';
+  var a = new Audio('audio/2026-12-23-' + id + '.m4a');
+  currentAudio = a; currentBtn = btn;
+  btn._playing = true; btn.textContent = '⏸ 播放中'; btn.classList.add('playing');
+  a.onended = function() { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); if (currentAudio === a) { currentAudio = null; currentBtn = null; } };
+  a.onerror = function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  };
+  a.play().catch(function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  });
+}
+function toggleTrans(btn, id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.classList.toggle('show');
+  btn.classList.toggle('active');
+  btn.textContent = el.classList.contains('show') ? '🙈 隐藏' : '🌐 翻译';
+}
+</script>
+<!-- ai-news traffic pixel -->
+<img src="https://ali82.iepose.cn/i.gif?p=2026-12-23" data-ai-pixel="2026-12-23" width="1" height="1" alt="" aria-hidden="true" referrerpolicy="unsafe-url" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+</body></html>

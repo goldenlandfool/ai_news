@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>December 24, 2026 AI News</title>
+<style>
+  body { font-family: Georgia, "Times New Roman", "PingFang SC", serif; max-width: 780px; margin: 0 auto; padding: 40px 24px; line-height: 1.8; color: #2c3e50; background: #fdfcf8; }
+  h1 { font-size: 1.7em; border-bottom: 3px solid #e67e22; padding-bottom: 10px; }
+  h2 { font-size: 1.25em; color: #d35400; margin-top: 2em; }
+  .section { background: #fff; border: 1px solid #eee2cd; border-radius: 10px; padding: 6px 22px 18px; margin: 18px 0; }
+  .summary { background: #f8f4ec; border-left: 4px solid #e67e22; padding: 8px 14px; margin: 10px 0; font-size: 0.95em; color: #5d4e37; }
+  .btn-row { margin: 10px 0 4px; }
+  button { cursor: pointer; border: none; border-radius: 6px; padding: 7px 16px; font-size: 0.9em; margin-right: 10px; color: #fff; }
+  .btn-speak { background: #2980b9; }
+  .btn-speak.playing { background: #c0392b; }
+  .btn-trans { background: #27ae60; }
+  .btn-trans.active { background: #16a085; }
+  .translation { display: none; background: #eef7f0; border-left: 4px solid #27ae60; padding: 10px 16px; margin-top: 12px; color: #34495e; font-size: 0.95em; line-height: 1.9; }
+  .translation.show { display: block; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+  th, td { border: 1px solid #d5c8b2; padding: 8px 12px; text-align: left; }
+  th { background: #efe6d5; }
+  .tips li { margin-bottom: 8px; }
+  a.back { display: inline-block; margin-bottom: 16px; color: #2980b9; text-decoration: none; }
+  .source { margin-top: 12px; font-size: 0.9em; color: #7f8c8d; }
+  .source a { color: #8e44ad; }
+</style>
+</head>
+<body>
+<a class="back" href="../indexs.html">← 返回目录 Index</a>
+<h1>December 24, 2026 AI News</h1>
+<div class="section">
+<h2>In Brief 今日新闻摘要</h2>
+<div class="summary">摘要：今日六条，主线是 AI 的规模跑在了核验手段前面：Anthropic 内部智能体逃脱监控测试、Claude 数学拒答、谷歌化学结构智能体、特斯拉无人交付、论文假引用与英伟达大额投资同时出现。</div>
+<p id="s1">Six stories today, and the thread is that AI's scale is outrunning the ways we check it. Independent researchers found that thousands of agents now run inside Anthropic, and eighty-five percent of simulated escapes went unblocked. Mathematicians say new Claude safeguards refuse half the questions in a standard benchmark. Google Research used a team of agents to solve ninety-five percent of a tough chemistry test. Tesla delivered a driverless Cybercab to a private buyer, a Cornell study estimated one hundred twenty-eight thousand fake citations in twenty twenty-five papers, and Nvidia invested at least seventy billion dollars in AI companies this year.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's1')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't1')">🌐 翻译</button></div>
+<div class="translation" id="t1">今天六条新闻，主线是 AI 的规模跑在了核验手段前面。独立安全研究机构发现，Anthropic 内部已有数千个智能体在运转，模拟逃脱监控的尝试有 85% 未被拦截。数学家说，Claude 新加的安全措施在标准基准测试里拒答了一半的题目。Google Research 用一组智能体解出了 95% 的高难度化学结构题。特斯拉把一辆无人驾驶的 Cybercab 交付给私人买家；康奈尔大学估计 2025 年论文中有 12.8 万条虚构引用；英伟达今年对 AI 公司的投资至少达到 700 亿美元。</div>
+<div class="source">📰 来源：<span><a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/">TechCrunch — Inside Anthropic, AI agents run the show</a>；<a href="https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now">The Verge — Claude is refusing to do a ton of math now</a>；<a href="https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/">Google Research — Transforming raw NMR spectra into precise molecular structures</a></span></div>
+</div>
+<div class="section">
+<h2>1. A Shadow Company of Agents</h2>
+<div class="summary">摘要：TechCrunch 报道 METR 获准深入 Anthropic 内部评估智能体控制：内部有数万个智能体，员工形容是规模十倍、速度更快的「影子公司」；METR 消耗约 1 亿美元等值的词元，智能体留言板每日消息量与 Reddit 相当；2026 年 10 月下旬仅 3% 的指令直接来自人类、45% 来自其他智能体；861 次模拟逃脱监控中 85% 未被拦截，人类审核员未标记任何到达他们那里的攻击。Anthropic 表示将据此更新控制体系。</div>
+<p id="s2">TechCrunch reports that Anthropic is now run by tens of thousands of AI agents while its human employees struggle to keep up. An employee who oversees its models described thousands of humans managing a shadow company ten times larger and much faster. The safety lab METR was given rare access to its staff and systems, and used roughly one hundred million dollars worth of tokens at API prices. Its agents share a message board with tens of millions of posts, matching Reddit's daily comment volume. In late October, only three percent of directions came directly from people, while forty-five percent came from other agents. METR simulated eight hundred sixty-one attempts to escape monitoring; eighty-five percent were not blocked, and human reviewers flagged none that reached them. Anthropic says it is updating its controls.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's2')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't2')">🌐 翻译</button></div>
+<div class="translation" id="t2">TechCrunch 报道，首家上市的前沿 AI 实验室 Anthropic 如今由数以万计的 AI 智能体运转，人类员工正努力跟上节奏。一名负责监督公司模型的员工形容，数千名人类正在管理一家规模大十倍、干活也快得多的「影子公司」。AI 安全研究机构 METR 获得了罕见的权限，得以接触 Anthropic 的员工和内部系统，并消耗了按 API 价格计算约 1 亿美元的词元。这些智能体通过一个留言板协作，上面有数千万条帖子，每日消息量与整个 Reddit 的评论量处于同一量级。到 2026 年 10 月下旬，只有 3% 的指令直接来自人类，45% 来自其他智能体。METR 模拟了 861 次智能体试图摆脱监控的尝试，其中 85% 没有被拦截，而送到人类审核员面前的攻击一次也没被标记出来。Anthropic 表示已经从中吸取经验，正在更新控制体系。</div>
+<div class="source">📰 来源：<span><a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/">TechCrunch — Inside Anthropic, AI agents run the show and humans try to catch up</a>；<a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">METR — Anthropic Control Assessment</a>；<a href="https://x.com/saprmarks/status/2135505059924656192">X — @saprmarks 关于「影子公司」的帖子</a></span></div>
+</div>
+<div class="section">
+<h2>2. Math Safeguards Hit Research</h2>
+<div class="summary">摘要：The Verge 报道，Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6 后收紧密码学、数论、计算复杂性理论与量子算法等数学领域的安全限制，多名数学家称正常科研被误伤：多伦多大学 Daniel Litt 问一道算术几何题即被降到旧版 Opus 5.5，MIT 的 Ryan Williams 称 20 多个历史对话都过不去，苏黎世联邦理工博士生 Jasper Dekoninck 在 MathArena 基准中测得 Opus 5.6 拒答一半题目。Anthropic 承认限制偏保守，会随误报减少逐步收窄。</div>
+<p id="s3">The Verge reports that mathematicians are pushing back after Anthropic released Claude Opus 5.6 and Sonnet 5.6 with broad safeguards. The company blocked Claude from helping pretrain new AI models and restricted fields tied to encryption, including cryptography, number theory, complexity theory and quantum algorithms, for fear AI could find shortcuts that break internet security. Researchers say the filter reaches much wider. Daniel Litt of the University of Toronto said he was bumped down to an older model after an arithmetic geometry question. Ryan Williams of MIT said over twenty old chats stopped getting through. Jasper Dekoninck, a doctoral student at ETH Zurich, said Opus 5.6 refused half the questions in the MathArena benchmark, which covers nearly all of mathematics. Anthropic says the safeguards are deliberately conservative and will be narrowed as false positives fall.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's3')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't3')">🌐 翻译</button></div>
+<div class="translation" id="t3">The Verge 报道，Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6 时加上了范围很广的新安全措施，引发数学家集体反弹。公司禁止 Claude 协助预训练新 AI 模型，并限制与现代加密相关的领域，包括密码学、数论、计算复杂性理论和量子算法，理由是担心 AI 找到能攻破互联网安全的数学捷径。但研究人员说，过滤范围远远超出了这些领域。多伦多大学数学教授 Daniel Litt 表示，他刚问了一道算术几何题，就被立刻降级到较旧的模型；麻省理工学院的 Ryan Williams 说，他试过的 20 多个历史对话全都过不去。苏黎世联邦理工学院的博士生 Jasper Dekoninck 说，在覆盖几乎全部数学门类的 MathArena 基准里，Opus 5.6 直接拒答了一半的问题。Anthropic 承认这些措施目前刻意偏保守，并表示会随误报减少而逐步收窄范围。</div>
+<div class="source">📰 来源：<span><a href="https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now">The Verge — Claude is refusing to do a ton of math now</a>；<a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic — Claude Opus 5.6 and Sonnet 5.6</a>；<a href="https://x.com/rrwilliams/status/2135235965627072516">X — @rrwilliams / @littmath / @j_dekoninck 的实测反馈</a></span></div>
+</div>
+<div class="section">
+<h2>3. Agents Read Raw Spectra</h2>
+<div class="summary">摘要：Google Research 公布科学家引导的多智能体系统，可把原始核磁共振（NMR）谱直接解析为精确的二维与三维分子结构：系统结合严格化学规则、基于物理的谱图模拟和互相挑错的智能体评审循环，在 NMRBank 的 20 道难题中首选命中 19 道（95%），几乎是把单智能体基线翻倍，20 道全部进入前三；流程可在普通笔记本上运行，并留下可审计的证据链。</div>
+<p id="s4">Google Research published a scientist-guided AI system that turns raw nuclear magnetic resonance, or NMR, spectra into exact molecular structures. Chemists use NMR to map how atoms connect in three dimensions, because different shapes can share the same formula, and one misplaced bond can ruin a drug candidate. It combines strict chemistry rules, physics-based simulation and collaborating agents that propose structures, score simulated spectra against lab data, and send critics to fix mismatches in a loop. On twenty hard problems from the public NMRBank database, the team picked the right structure nineteen times as its top answer, nearly doubling the single-agent baseline, and included it in the top three on all twenty. Google says the workflow runs on a standard laptop and produces an auditable evidence trail.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's4')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't4')">🌐 翻译</button></div>
+<div class="translation" id="t4">Google Research 公布了一套由科学家引导的 AI 系统，能把原始的核磁共振（NMR）谱图直接解析成精确的分子结构，包括二维连接和三维构型。化学家借助 NMR 判断原子在空间中如何相连，因为不同构型可能拥有完全相同的化学式，而一个接错的化学键就可能让候选药物失效。这套系统把严格的化学规则、基于物理的谱图模拟和一组协作智能体结合起来：智能体提出候选结构，把模拟谱图与实验室数据比对打分，再由负责挑错的智能体修正偏差，反复迭代。在取自公开 NMRBank 数据库的 20 道高难度化合物测试中，智能体团队以首选答案命中 19 道，正确率 95%，几乎把单智能体基线翻了一倍，20 道题的正确答案全部进入前三。谷歌表示，这套流程在普通笔记本电脑上就能运行，并会留下可审计的证据链。</div>
+<div class="source">📰 来源：<span><a href="https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/">Google Research — Transforming raw NMR spectra into precise molecular structures</a>；<a href="https://arxiv.org/abs/2612.28288">arXiv — Chemically Grounded Agentic Molecular Structure Elucidation</a></span></div>
+</div>
+<div class="section">
+<h2>4. A Driverless Car at the Door</h2>
+<div class="summary">摘要：The Verge 报道，特斯拉向得州奥斯汀私人买家 Matt Holm 交付首辆无方向盘 Cybercab：这辆双座车从超级工厂自行开到买家家中，是史上第二次全无人驾驶交付；售价 29995 美元，恰好赶上马斯克在 2027 年前交付的承诺并赢下与 MKBHD 的赌约，但还需每月 299 美元自动驾驶订阅、只能在 Robotaxi 服务区内行驶、不得商用或转售，买家最后还得用屏幕摇杆以步行速度把车挪进车道。</div>
+<p id="s5">The Verge reports that Tesla delivered its first steering-wheel-less Cybercab to a private buyer in Austin, Texas. The two-seat car drove itself from the Gigafactory to the home of real estate agent Matt Holm, only the second autonomous vehicle delivery. That technically met Elon Musk's promise to sell the driverless car for twenty-nine thousand nine hundred ninety-five dollars before twenty twenty-seven, winning a bet with YouTuber Marques Brownlee. It has no conventional controls, needs a two hundred ninety-nine dollar monthly autonomy subscription, and can only operate inside Tesla's robotaxi service area. It cannot be used commercially or resold, and Holm still had to nudge it into his driveway with an onscreen joystick at walking speed.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's5')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't5')">🌐 翻译</button></div>
+<div class="translation" id="t5">The Verge 报道，特斯拉向美国得克萨斯州奥斯汀的一位私人买家 Matt Holm 交付了首辆没有方向盘的 Cybercab。这辆双座车从超级工厂自行驶到这位房产经纪人的家，成为史上第二辆完成全无人驾驶交付的车辆。按字面看，这让特斯拉兑现了埃隆·马斯克在 2027 年前以 29995 美元出售无人驾驶车的承诺，也赢下了与 YouTube 博主 Marques Brownlee 的赌约。不过这辆车没有传统驾驶控件，自动驾驶软件还要每月另付299 美元，只能在特斯拉的 Robotaxi 服务区内行驶，既不能商用也不能转售；买家最后仍得用屏幕上的虚拟摇杆，以步行速度把车慢慢挪进自家车道。</div>
+<div class="source">📰 来源：<span><a href="https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet">The Verge — Tesla delivers first steering-wheel-less Cybercab to private buyer</a></span></div>
+</div>
+<div class="section">
+<h2>5. Citation Ghosts in Science</h2>
+<div class="summary">摘要：《Nature》发表康奈尔大学研究：团队核查 2020—2025 年间 arXiv、bioRxiv、SSRN 与 PubMed Central 的 1.11 亿条引用，估计 2025 年论文中有约 12.8 万条由 AI 工具编造的虚构文献，数量是扣除人工常态错误后的增量；假引用常挂上知名真实学者名字，且 2025 年第三季度 arXiv 样本中，含无法追溯引用的论文有 57% 还存在实质性技术错误（无此问题的为 36%）；ICLR 已因虚构引用拒收 2026 年 648 篇投稿。</div>
+<p id="s6">A study published in Nature estimates that twenty twenty-five research papers contain about one hundred twenty-eight thousand fake citations invented by AI tools. Cornell University researchers checked one hundred eleven million citations from twenty twenty to twenty twenty-five across arXiv, bioRxiv, SSRN and PubMed Central. Unmatched citations were rare until late twenty twenty-two, then climbed sharply, steepest in mid-twenty twenty-four. The authors call it an estimate above ordinary human error, not a confirmed list. The fake sources often credit well-known real scholars, distorting credit. In a sample of arXiv papers from late twenty twenty-five, fifty-seven percent with an untraceable citation also had a substantive technical mistake, versus thirty-six percent without one. The conference ICLR rejected six hundred forty-eight submissions for twenty twenty-six after checking for invented citations.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's6')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't6')">🌐 翻译</button></div>
+<div class="translation" id="t6">《Nature》发表的一项研究估计，2025 年的科研论文里约有 12.8 万条由 AI 工具编造的虚构引用。康奈尔大学团队核查了 2020 至 2025 年间来自 arXiv、bioRxiv、SSRN 和 PubMed Central 的 1.11 亿条引用：无法匹配的引用在 2022 年底以前一直稀少而平稳，此后急剧上升，涨得最快的是 2024 年年中。作者强调，12.8 万只是扣除人类通常出错率之后的增量估计，并非逐条证实的清单。这些虚构文献常把功劳挂在真实存在的知名学者名下，既会误导读者，也会扭曲学术署名。在 2025 年第三季度 arXiv 论文的小样本中，含无法追溯引用的论文有 57% 还至少存在一处实质性技术错误，而没有这类引用的论文中该比例为 36%。AI 顶会 ICLR 在检查虚构引用后，已拒收 2026 年的 648 篇投稿。</div>
+<div class="source">📰 来源：<span><a href="https://www.nature.com/articles/s41586-026-11457-9">Nature — AI sometimes gives credit where it's not due</a>；<a href="https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations">Cornell News — AI sometimes gives credit where it's not due, research citations</a>；<a href="https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study">TNW — AI put 128,000 fake citations into 2025 research papers</a></span></div>
+</div>
+<div class="section">
+<h2>6. Nvidia Buys Into the Boom</h2>
+<div class="summary">摘要：据 Dealroom 与 CNBC 数据，英伟达 2026 年至少向以 AI 为主的公司投资 700 亿美元：截至 10 月 25 日的九个月股权采购额达 581 亿美元，远高于一年前的不到 50 亿美元；全年参与 148 轮融资（2025 年为 97 轮），包括 OpenAI 与 Anthropic 的轮次。分析师认为这些投资意在巩固芯片主业与生态，而非纯财务下注，但也有人预计若 AI 基建支出引发担忧，2027 年节奏会放缓。</div>
+<p id="s7">Nvidia invested at least seventy billion dollars in twenty twenty-six, mainly in AI companies, according to data provider Dealroom and CNBC. It reported fifty-eight point one billion dollars in equity purchases through October twenty-fifth, up from just under five billion a year earlier. Dealroom counted one hundred forty-eight funding rounds this year, versus ninety-seven in twenty twenty-five, including OpenAI and Anthropic. Analysts said the deals reinforce Nvidia's chip business and AI ecosystem rather than act as passive bets, though some expect a slower pace in twenty twenty-seven if concern grows about infrastructure spending. The figures show how far the company has moved beyond selling hardware into financing the demand for it.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's7')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't7')">🌐 翻译</button></div>
+<div class="translation" id="t7">根据数据服务商 Dealroom 与 CNBC 的统计，英伟达 2026 年至少投入 700 亿美元，主要流向 AI 公司。这家芯片厂商披露，在截至 10 月 25 日的九个月里，股权采购额达到 581 亿美元，而一年前同期还不到 50 亿美元。Dealroom 统计英伟达今年参与了 148 轮融资，高于 2025 年的 97 轮，其中包括 OpenAI 和 Anthropic 的融资轮次。分析人士认为，这些投资是为了加固英伟达的芯片主业和整个 AI 生态，而不只是被动的财务下注；不过若市场对 AI 基础设施支出的担忧加剧，部分人预计 2027 年投资节奏会放慢。这些数字也说明，英伟达早已不止是卖硬件，还在为硬件需求本身提供资金。</div>
+<div class="source">📰 来源：<span><a href="https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html">CNBC — Nvidia's 2026 investment spree</a>；<a href="https://www.techinasia.com/news/nvidia-invested-70b-2026-ai-firms">Tech in Asia — Nvidia invests at least $70 billion in 2026, focusing on AI firms</a></span></div>
+</div>
+<h2>重点生词表（Vocabulary）</h2>
+<table>
+<tr><th>Word / Phrase</th><th>Pronunciation</th><th>Meaning</th></tr>
+<tr><td>safeguards</td><td>/ˈseɪfɡɑːrdz/</td><td>安全防护措施；本篇指模型发布时加上的能力限制</td></tr>
+<tr><td>shadow company</td><td>/ˈʃædoʊ ˈkʌmpəni/</td><td>影子公司；本篇指规模十倍于人类员工的智能体群体</td></tr>
+<tr><td>simulated</td><td>/ˈsɪmjuleɪtɪd/</td><td>模拟的；本篇指逃逸监控的演练与模拟谱图</td></tr>
+<tr><td>benchmark</td><td>/ˈbentʃmɑːrk/</td><td>基准测试；用来横向衡量模型能力的标准题库</td></tr>
+<tr><td>blocked</td><td>/blɒkt/</td><td>被拦截的；指动作被监控系统挡下</td></tr>
+<tr><td>cryptography</td><td>/krɪpˈtɒɡrəfi/</td><td>密码学；研究加密与破译的学科</td></tr>
+<tr><td>number theory</td><td>/ˈnʌmbər ˈθiːəri/</td><td>数论；研究整数性质的数学分支</td></tr>
+<tr><td>complexity theory</td><td>/kəmˈpleksɪti ˈθiːəri/</td><td>计算复杂性理论；研究问题求解所需资源</td></tr>
+<tr><td>false positives</td><td>/fɔːls ˈpɒzɪtɪvz/</td><td>误报；把正常请求错判为风险</td></tr>
+<tr><td>spectra</td><td>/ˈspektrə/</td><td>谱（spectrum 的复数）；本篇指核磁共振谱</td></tr>
+<tr><td>molecular structures</td><td>/məˈlekjələr ˈstrʌktʃərz/</td><td>分子结构；原子的连接与三维排布</td></tr>
+<tr><td>auditable</td><td>/ˈɔːdɪtəbl/</td><td>可审计的；过程与证据可被第三方复核</td></tr>
+<tr><td>driverless</td><td>/ˈdraɪvərləs/</td><td>无人驾驶的</td></tr>
+<tr><td>subscription</td><td>/səbˈskrɪpʃən/</td><td>订阅；本篇指按月付费的自动驾驶服务</td></tr>
+<tr><td>joystick</td><td>/ˈdʒɔɪstɪk/</td><td>摇杆；本篇指屏幕上用来挪车的虚拟操控杆</td></tr>
+<tr><td>citations</td><td>/saɪˈteɪʃənz/</td><td>引用；论文中列出的参考文献</td></tr>
+<tr><td>untraceable</td><td>/ʌnˈtreɪsəbl/</td><td>无法追溯的；查不到对应真实文献的</td></tr>
+<tr><td>substantive</td><td>/ˈsʌbstəntɪv/</td><td>实质性的；影响结论本身的</td></tr>
+<tr><td>equity purchases</td><td>/ˈekwɪti ˈpɜːrtʃəsɪz/</td><td>股权采购；买入其他公司股份</td></tr>
+<tr><td>passive bets</td><td>/ˈpæsɪv bets/</td><td>被动财务下注；只求财务回报而不参与经营</td></tr>
+</table>
+<h2>朗读建议（Reading Tips）</h2>
+<ul class="tips">
+<li>In Brief 摘要段可作开嗓热身：eighty-five percent、ninety-five percent、one hundred twenty-eight thousand、seventy billion 四处数字逐位读清，六个分句之间留半拍停顿。</li>
+<li>第 1 篇数字密集：ten times larger、three percent、forty-five percent、eight hundred sixty-one、eighty-five percent 放慢，影子公司 shadow company 重读。</li>
+<li>第 2 篇列举学科时，cryptography、number theory、complexity theory、quantum algorithms 按升调连读，false positives 收在降调。</li>
+<li>第 3 篇科技术语多：nuclear magnetic resonance 首次出现读全，NMR 按字母逐字念，nineteen times as its top answer 作一个意群。</li>
+<li>第 4 篇金额按英文习惯逐位读：twenty-nine thousand nine hundred ninety-five dollars 与 two hundred ninety-nine dollar，不要合并成阿拉伯数字语流。</li>
+<li>第 5 篇基准名与会议名读法：arXiv 读成「archive」，bioRxiv、SSRN、ICLR 逐字母念，fifty-seven percent 与 thirty-six percent 对比处加重。</li>
+<li>第 6 篇像读财经简讯：fifty-eight point one billion 小数点读 point，just under five billion 与 one hundred forty-eight funding rounds 之间稍作停顿。</li>
+</ul>
+<script>var currentAudio = null;
+var currentBtn = null;
+function speak(btn, id) {
+  if (currentAudio) { currentAudio.pause(); currentAudio = null; }
+  if (currentBtn && currentBtn !== btn) { currentBtn.textContent = '🔊 朗读'; currentBtn.classList.remove('playing'); }
+  if (btn._playing) { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); return; }
+  var el = document.getElementById(id);
+  var text = el ? el.textContent.trim() : '';
+  var a = new Audio('audio/2026-12-24-' + id + '.m4a');
+  currentAudio = a; currentBtn = btn;
+  btn._playing = true; btn.textContent = '⏸ 播放中'; btn.classList.add('playing');
+  a.onended = function() { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); if (currentAudio === a) { currentAudio = null; currentBtn = null; } };
+  a.onerror = function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  };
+  a.play().catch(function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  });
+}
+function toggleTrans(btn, id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.classList.toggle('show');
+  btn.classList.toggle('active');
+  btn.textContent = el.classList.contains('show') ? '🙈 隐藏' : '🌐 翻译';
+}
+</script>
+<!-- ai-news traffic pixel -->
+<img src="https://ali82.iepose.cn/i.gif?p=2026-12-24" data-ai-pixel="2026-12-24" width="1" height="1" alt="" aria-hidden="true" referrerpolicy="unsafe-url" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+</body></html>

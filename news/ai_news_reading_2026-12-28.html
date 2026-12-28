@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>December 28, 2026 AI News</title>
+<style>
+  body { font-family: Georgia, "Times New Roman", "PingFang SC", serif; max-width: 780px; margin: 0 auto; padding: 40px 24px; line-height: 1.8; color: #2c3e50; background: #fdfcf8; }
+  h1 { font-size: 1.7em; border-bottom: 3px solid #e67e22; padding-bottom: 10px; }
+  h2 { font-size: 1.25em; color: #d35400; margin-top: 2em; }
+  .section { background: #fff; border: 1px solid #eee2cd; border-radius: 10px; padding: 6px 22px 18px; margin: 18px 0; }
+  .summary { background: #f8f4ec; border-left: 4px solid #e67e22; padding: 8px 14px; margin: 10px 0; font-size: 0.95em; color: #5d4e37; }
+  .btn-row { margin: 10px 0 4px; }
+  button { cursor: pointer; border: none; border-radius: 6px; padding: 7px 16px; font-size: 0.9em; margin-right: 10px; color: #fff; }
+  .btn-speak { background: #2980b9; }
+  .btn-speak.playing { background: #c0392b; }
+  .btn-trans { background: #27ae60; }
+  .btn-trans.active { background: #16a085; }
+  .translation { display: none; background: #eef7f0; border-left: 4px solid #27ae60; padding: 10px 16px; margin-top: 12px; color: #34495e; font-size: 0.95em; line-height: 1.9; }
+  .translation.show { display: block; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+  th, td { border: 1px solid #d5c8b2; padding: 8px 12px; text-align: left; }
+  th { background: #efe6d5; }
+  .tips li { margin-bottom: 8px; }
+  a.back { display: inline-block; margin-bottom: 16px; color: #2980b9; text-decoration: none; }
+  .source { margin-top: 12px; font-size: 0.9em; color: #7f8c8d; }
+  .source a { color: #8e44ad; }
+</style>
+</head>
+<body>
+<a class="back" href="../indexs.html">← 返回目录 Index</a>
+<h1>December 28, 2026 AI News</h1>
+<div class="section">
+<h2>In Brief 今日新闻摘要</h2>
+<div class="summary">摘要：今日六条，主线是 AI 一边被划出新的边界，一边被推向更小的硬件和更硬的题目：谷歌给 Gemini 加上密码分析护栏；SK 海力士提前量产 HBM4E；OpenAI 在 X 宣布把 BSD 猜想主张扩到完整公式，但仍待同行评审；Mercor 研究发现 AI 评委偏爱 AI 写的漫画配文；OpenAI 放出可在 30 美元微控制器上跑语音的试验 SDK；MiniMax 称模型用国产 EDA 工具完成了 55 纳米芯片布局。</div>
+<p id="s1">Six stories today, and the thread is that AI is being fenced in and pushed outward at the same time. Google DeepMind added guardrails to stop Gemini from helping break widely used encryption. SK hynix started early mass production of its next-generation HBM4E memory for AI accelerators. OpenAI expanded its Birch and Swinnerton-Dyer claim to the full formula, though mathematicians have not checked the new proofs. A Mercor study found that AI judges prefer AI-written cartoon captions even when human judges do not. OpenAI published an experimental voice SDK for thirty-dollar microcontrollers, and MiniMax said its model laid out a fifty-five-nanometer accelerator.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's1')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't1')">🌐 翻译</button></div>
+<div class="translation" id="t1">今天六条新闻，主线是 AI 一边被划出新的边界，一边被推向更小的硬件和更难的题目。谷歌 DeepMind 给 Gemini 加护栏，阻止它协助破解广泛使用的加密算法。SK 海力士提前量产面向 AI 加速器的下一代 HBM4E 内存。OpenAI 把伯奇和斯温纳顿-戴尔猜想的主张扩展到完整公式，但数学家尚未核验新证明。Mercor 的研究发现，AI 评委偏爱 AI 写的漫画配文，人类评委却并非如此。OpenAI 发布了面向 30 美元微控制器的试验性语音 SDK；MiniMax 则称自家模型完成了 55 纳米加速器的芯片布局。</div>
+<div class="source">📰 来源：<span><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Google DeepMind — Dedicated cryptanalysis safeguards for Gemini</a>；<a href="https://news.skhynix.com/en/mass-production-hbm4e">SK hynix — HBM4E mass production</a>；<a href="https://www.mercor.com/blog/ai-still-cant-win-a-caption-contest">Mercor — AI still can't win a caption contest</a></span></div>
+</div>
+<div class="section">
+<h2>1. Guardrails Around Encryption</h2>
+<div class="summary">摘要：12 月 27 日，谷歌 DeepMind 宣布开始为最新的 Gemini Carbon 与 Neon 模型部署专门的密码分析护栏，并更新《生成式 AI 禁止使用政策》，明确禁止用模型削弱广泛使用的密码体系。护栏针对三类请求：破解主流加密方案、削弱密码学依赖的数学难度假设、以及以影响密码安全的方式缩小计算复杂度类之间的差距。此前 12 月 2 日，美国国家安全局等机构联合敦促加快向后量子密码迁移，谷歌与另外七家实验室及科技公司随后联署支持。谷歌强调，防御性安全、代码向后量子密码迁移、密码教学与数学证明仍可使用，但承认双用途护栏「偶尔可能造成不必要的拒绝」，将持续减少误判。</div>
+<p id="s2">On December twenty-seventh, Google DeepMind said it is rolling out dedicated cryptanalysis safeguards on its latest Gemini models, currently Carbon and Neon, and updating its generative AI prohibited use policy. The policy now explicitly bars using the models to reduce the security of widely used cryptography. The safeguards target requests that would break widely deployed schemes, weaken the hardness assumptions behind them, or narrow computational complexity gaps in ways that affect cryptography. The move follows a December second advisory from the National Security Agency and partner agencies urging faster migration to post-quantum encryption, which Google and seven other labs and technology companies backed. Google says defenders can still port code to post-quantum cryptography, use cryptographic libraries, and check mathematical proofs, though it acknowledges that dual-use guardrails may occasionally produce unnecessary refusals.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's2')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't2')">🌐 翻译</button></div>
+<div class="translation" id="t2">12 月 27 日，谷歌 DeepMind 宣布开始为最新的 Gemini Carbon 与 Neon 模型部署专门的密码分析护栏，并更新生成式 AI 禁止使用政策，明确禁止用模型削弱广泛使用的密码体系的安全性。护栏针对三类请求：破解广泛部署的加密方案、削弱其背后的数学难度假设，以及以影响密码安全的方式缩小计算复杂度类之间的差距。此举紧随 12 月 2 日美国国家安全局等机构联合发布的通告，该通告敦促加快向后量子加密迁移，谷歌与另外七家实验室及科技公司随后表态支持。谷歌表示，防御人员仍可把代码迁移到后量子密码、使用密码库并核验数学证明，但也承认这类双用途护栏偶尔会误拒合理请求，公司会继续减少误判。</div>
+<div class="source">📰 来源：<span><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Google DeepMind — Dedicated cryptanalysis safeguards for Gemini</a>；<a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">TechCrunch — Google says it's adding guardrails to prevent Gemini from weakening cryptography</a></span></div>
+</div>
+<div class="section">
+<h2>2. Memory Moves Ahead</h2>
+<div class="summary">摘要：12 月 27 日，SK 海力士宣布完成面向 AI 的下一代高带宽内存 HBM4E 开发并提前启动量产，首批量产产品为 8 层堆叠、容量 32GB 的版本，由 8 颗 32Gb DRAM 裸片垂直堆叠而成。官方称其单引脚速率超过 16Gbps，能效比上一代 HBM4 提升超过 20%，采用第六代 10 纳米级 1c 工艺的 32Gb DRAM、12 纳米基底裸片与先进 MR-MUF 封装。公司原本在 6 月先给客户送了 12 层 48GB 样品，但客户对 8 层产品的需求上升，使其把量产时点提前。量产级芯片将提供给多家全球大客户做系统级认证，后续还将扩展 8 层与 12 层标准品及定制 HBM。</div>
+<p id="s3">SK hynix said on December twenty-seventh that it has finished developing HBM4E, its next-generation high-bandwidth memory for artificial intelligence, and started mass production ahead of schedule. The first volume product is an eight-high, thirty-two-gigabyte stack built from eight thirty-two-gigabit DRAM dies. The company reports data rates above sixteen gigabits per pin and more than twenty percent better power efficiency than HBM4, combining sixth-generation one-c DRAM, a twelve-nanometer base die, and advanced packaging. SK hynix had sampled a twelve-high, forty-eight-gigabyte version in June, but customers shifted toward the smaller eight-high stack as AI system designs became more efficient, pulling the production date forward. Production-grade units will go to several global customers for qualification, alongside plans for custom HBM tailored to specific workloads.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's3')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't3')">🌐 翻译</button></div>
+<div class="translation" id="t3">SK 海力士 12 月 27 日宣布，已完成面向人工智能的下一代高带宽内存 HBM4E 开发，并提前启动量产。首批量产产品为 8 层堆叠、32GB 容量的版本，由 8 颗 32Gb DRAM 裸片垂直堆叠而成。公司称其单引脚速率超过 16Gbps，能效比 HBM4 提升超过 20%，结合了第六代 1c 工艺 DRAM、12 纳米基底裸片与先进封装技术。SK 海力士 6 月曾向客户送样 12 层 48GB 版本，但随着 AI 系统设计效率提升，客户需求转向更小的 8 层堆叠，量产时点因此被提前。量产级芯片将交给多家全球大客户做认证，公司还计划为特定工作负载开发定制 HBM。</div>
+<div class="source">📰 来源：<span><a href="https://news.skhynix.com/en/mass-production-hbm4e">SK hynix — SK hynix Completes Development and Begins Mass Production of 'HBM4E'</a></span></div>
+</div>
+<div class="section">
+<h2>3. A Bigger Math Claim</h2>
+<div class="summary">摘要：OpenAI 科学家 Dan Roberts（X @danintheory）于 12 月 27 日在 X 发帖宣布 openai/math 仓库更新，OpenAI 联合创始人 Greg Brockman（@gdb）随后转发称其为完整 BSD 猜想的证明。这批 12 月 25 日署期的 8 篇手稿合计 2478 页，经第 11 号合并请求进入公开仓库，并附带 Lean 形式化文件；主张对任意数域上的任意阿贝尔簇，其 L 函数在 s=1 处的首项系数恰等于 BSD 公式预测值，零点阶等于莫德尔-韦伊秩。这比 12 月 19 日只覆盖有理数域椭圆曲线秩等式的上一批更进一步。但手稿尚未同行评审，MIT 数学家 Andrew Sutherland 的独立核验目前只针对上一批，克雷数学研究所仍将 BSD 列为未解问题。</div>
+<p id="s4">On X, OpenAI scientist Dan Roberts, posting as @danintheory, announced a belated update to the company's public openai/math repository, and co-founder Greg Brockman, @gdb, quoted it as a proof of the full Birch and Swinnerton-Dyer conjecture. Eight manuscripts dated December twenty-fifth, totaling two thousand four hundred seventy-eight pages, were merged in pull request eleven with Lean formalizations. They claim the exact leading coefficient formula for every abelian variety over every number field, along with the rank equality that OpenAI had claimed only for elliptic curves over the rational numbers six days earlier. The manuscripts are unreviewed preprints from an unnamed internal model. MIT mathematician Andrew Sutherland's public checks so far cover the earlier release, not the new files, and the Clay Mathematics Institute still lists the conjecture as open.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's4')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't4')">🌐 翻译</button></div>
+<div class="translation" id="t4">OpenAI 科学家 Dan Roberts（X 账号 @danintheory）12 月 27 日在 X 上宣布公开数学仓库 openai/math 更新，联合创始人 Greg Brockman（@gdb）随后转发，称其为完整伯奇和斯温纳顿-戴尔猜想的证明。8 篇署期 12 月 25 日的手稿合计 2478 页，经第 11 号合并请求进入仓库，并附带 Lean 形式化文件；主张对任意数域上的任意阿贝尔簇都成立首项系数精确公式，以及六天前仅针对有理数域椭圆曲线主张的秩等式。这些手稿出自未具名的内部模型，尚未经过同行评审。MIT 数学家 Andrew Sutherland 的公开核验目前只覆盖上一批文件，不包括新上传内容；克雷数学研究所仍将该猜想列为未解问题。</div>
+<div class="source">📰 来源：<span><a href="https://x.com/danintheory/status/2137083755848438014">X — @danintheory 公告（经 @gdb 转发）</a>；<a href="https://github.com/openai/math/blob/main/history.md">GitHub — openai/math history.md</a>；<a href="https://aiseeker.dev/en/news/openai-strong-bsd-abelian-varieties-claim">AIseeker — OpenAI now claims the full Birch and Swinnerton-Dyer formula</a></span></div>
+</div>
+<div class="section">
+<h2>4. Who Decides What's Funny</h2>
+<div class="summary">摘要：Mercor 用《纽约客》漫画配文大赛做了一项盲评研究：让 GPT-6.2 Astra 在最高投入档为 141 幅漫画写配文，再由 40 位往届入围者或获奖者两两对比人类入围作品与 AI 作品，共 1919 组。人类评委在 74% 的对决中选中人类配文，普通评委组也偏好人类（62%）；专家按 0 到 7 分打分，人类平均 3.2 分，高出 AI 整整 1 分。模型在创意与文字游戏上略占优，人类在简洁与清晰上更强；从 GPT-4o 到新版，人类评委几乎没看到进步。但当 Claude、Gemini 与 Astra 充当评委时，它们明显更偏爱 AI 配文，且认为进步飞快——研究者提示，用 AI 当评委的训练与评测方式可能系统性高估主观任务的表现。</div>
+<p id="s5">Mercor tested GPT-6.2 Astra against The New Yorker's cartoon caption contest, asking the model to write winning captions for one hundred forty-one cartoons at its highest effort setting. Forty past finalists and winners judged blind pairs of one human entry and one AI entry, nearly two thousand matchups in all. The human experts preferred the human caption seventy-four percent of the time, and a generalist panel preferred it sixty-two percent; on a zero-to-seven scale, experts scored human captions at three point two, a full point above the AI entries. The models did better on originality and wordplay, while people won on brevity and clarity, and human judges saw little improvement since GPT-4o. When Claude, Gemini, and Astra were asked to judge instead, they favored AI captions and saw rapid gains, a sign that automated judging may inflate subjective benchmarks.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's5')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't5')">🌐 翻译</button></div>
+<div class="translation" id="t5">Mercor 以《纽约客》漫画配文大赛为基准测试 GPT-6.2 Astra，要求模型在最高投入档为 141 幅漫画写出能夺冠的配文。40 位往届入围者或获奖者在不知道哪条出自 AI 的情况下，对「人类入围配文 vs AI 配文」做了近 2000 组两两对比：人类专家在 74% 的对决中选了人类配文，普通评委组偏好人类的比例是 62%；按 0 到 7 分打分，人类平均 3.2 分，比 AI 整整高 1 分。模型在原创性与文字游戏上略占优势，人类则赢在简洁与清晰；从 GPT-4o 至今，人类评委几乎没看到提升。但换成 Claude、Gemini 和 Astra 当评委时，它们明显更偏爱 AI 配文，并认为进步迅速——研究者提示，依赖 AI 评委的训练与评测方式可能系统性高估主观任务的表现。</div>
+<div class="source">📰 来源：<span><a href="https://www.mercor.com/blog/ai-still-cant-win-a-caption-contest">Mercor — AI still can't win a caption contest</a>；<a href="https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/">The Decoder — AI models think GPT-6.2 Astra is hilarious, humans don't</a></span></div>
+</div>
+<div class="section">
+<h2>5. Voice on a Thirty-Dollar Chip</h2>
+<div class="summary">摘要：OpenAI 在 GitHub 放出实验性开源项目 openai-live-esp32（Apache 2.0），让售价约 30 美元的 ESP32-S3 微控制器通过 WebRTC 与 Opus 音频直连 OpenAI Live API，无需中间转发服务器。项目包含可移植的 C 协议核心与 ESP-IDF 适配层，并给出面向 Waveshare、M5Stack CoreS3、StackChan、ESP-Mosaico 与 Sonatino 等开发板的示例，可演示连续语音对话、摄像头画面、联网搜索与设备端函数调用。OpenAI 明确标注它只是概念验证、不提供官方支持，且存在无回声消除、固定 120 毫秒播放缓冲、硬件验证有限等限制。仓库上线后星标迅速破千，显示边缘语音硬件的门槛正在下降。</div>
+<p id="s6">OpenAI published an experimental Apache-2.0 repository called openai-live-esp32, letting thirty-dollar ESP32-S3 microcontrollers connect directly to its Live API over WebRTC and Opus audio, with no relay server in between. A portable C protocol core handles sessions and events, while an ESP-IDF adapter supports signaling, audio, and usage accounting. Working examples cover hobbyist boards such as Waveshare AMOLED, M5Stack CoreS3, StackChan, and Sonatino, combining spoken dialogue with camera input, hosted web search, and function calls on the device. OpenAI labels the project a proof of concept with no official support, and lists limits including no echo cancellation, a fixed one-hundred-twenty-millisecond playback reserve, and brief hardware validation. Even so, the repository passed a thousand GitHub stars within days.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's6')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't6')">🌐 翻译</button></div>
+<div class="translation" id="t6">OpenAI 在 GitHub 发布了 Apache 2.0 许可的实验项目 openai-live-esp32，让售价约 30 美元的 ESP32-S3 微控制器通过 WebRTC 与 Opus 音频直连 OpenAI Live API，无需中间转发服务器。项目包含可移植的 C 协议核心，以及负责信令、音频与用量统计的 ESP-IDF 适配层；面向 Waveshare AMOLED、M5Stack CoreS3、StackChan、Sonatino 等开发板提供可运行示例，把连续语音对话、摄像头输入、联网搜索与设备端函数调用组合在一起。OpenAI 明确标注这只是概念验证，不提供官方支持，并列出了无回声消除、固定 120 毫秒播放缓冲、硬件验证有限等限制。不过仓库上线几天内星标就突破了 1000，显示边缘语音硬件的门槛正在下降。</div>
+<div class="source">📰 来源：<span><a href="https://github.com/openai/openai-live-esp32">GitHub — openai/openai-live-esp32</a>；<a href="https://hermes-ai.net/news/openai-ships-an-sdk-putting-live-api-voice-on-30-esp32-chips">Hermes AI — OpenAI Ships an SDK Putting Live API Voice on $30 ESP32 Chips</a></span></div>
+</div>
+<div class="section">
+<h2>6. A Model Lays Out a Chip</h2>
+<div class="summary">摘要：据 Tom's Hardware 12 月 27 日报道，MiniMax 称其 M4 模型用七款国产电子设计自动化（EDA）工具，把一份书面规格变成了一款 55 纳米稀疏注意力加速器的完整物理布局。芯片架构由中国科学院计算技术研究所 ChipGPT 团队定义，工程师设定验收标准并做最终签字；M4 负责编写寄存器传输级代码与测试、运行设计工具并反复修订。设计在两类 FPGA 上以 100 MHz 运行，通过 4920 万组测试输入且无错误输出，还配合 GPU 生成了一段 5 秒带立体声的视频。MiniMax 声称在单一注意力工作负载、32K 上下文下能效最高达英伟达 RTX PRO 6000 的 7.86 倍，但目前尚未流片，对比口径也较窄，仍需硅片验证。</div>
+<p id="s7">According to Tom's Hardware on December twenty-seventh, MiniMax says its M4 model took a written specification to a finished physical layout for a fifty-five-nanometer sparse attention accelerator, using seven Chinese electronic design automation tools. Engineers and the ChipGPT team at the Chinese Academy of Sciences defined the architecture and pass-fail criteria, while M4 wrote the register-transfer code and tests and iterated through the design tools. The layout ran on two kinds of programmable FPGA hardware at one hundred megahertz, passing forty-nine point two million test input sets without an incorrect output bit, and helped produce a five-second video with stereo sound. MiniMax claims up to seven point eighty-six times the energy efficiency of Nvidia's RTX PRO 6000 on one attention workload, but the chip has not been fabricated, so the comparison still needs verification in silicon.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's7')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't7')">🌐 翻译</button></div>
+<div class="translation" id="t7">据 Tom's Hardware 12 月 27 日报道，MiniMax 称其 M4 模型用七款国产电子设计自动化（EDA）工具，把一份书面规格做成了 55 纳米稀疏注意力加速器的完整物理布局。工程师与中国科学院计算技术研究所 ChipGPT 团队定义架构并设定验收标准，M4 则负责编写寄存器传输级代码与测试、运行设计工具并反复修订。该设计在两类 FPGA 可编程硬件上以 100 MHz 运行，通过 4920 万组测试输入且无错误输出，还配合 GPU 生成了一段 5 秒带立体声的视频。MiniMax 声称在单一注意力工作负载下能效最高达英伟达 RTX PRO 6000 的 7.86 倍，但芯片尚未流片，这一对比仍需在真实硅片上验证。</div>
+<div class="source">📰 来源：<span><a href="https://tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas">Tom's Hardware — Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software</a></span></div>
+</div>
+<h2>重点生词表（Vocabulary）</h2>
+<table><tr><th>Word / Phrase</th><th>Pronunciation</th><th>Meaning</th></tr>
+<tr><td>guardrail</td><td>/ˈɡɑːrdreɪl/</td><td>n. 护栏；限制模型用途的安全机制</td></tr>
+<tr><td>cryptanalysis</td><td>/ˌkrɪptəˈnæləsɪs/</td><td>n. 密码分析；破解密码的研究</td></tr>
+<tr><td>prohibited</td><td>/prəˈhɪbɪtɪd/</td><td>adj. 被禁止的；明令不准的</td></tr>
+<tr><td>hardness</td><td>/ˈhɑːrdnəs/</td><td>n. 难度；密码学中的计算困难性</td></tr>
+<tr><td>complexity</td><td>/kəmˈpleksəti/</td><td>n. 复杂度；计算复杂性</td></tr>
+<tr><td>refusal</td><td>/rɪˈfjuːzəl/</td><td>n. 拒绝；模型拒答</td></tr>
+<tr><td>qualification</td><td>/ˌkwɒlɪfɪˈkeɪʃn/</td><td>n. 认证；客户验证测试</td></tr>
+<tr><td>efficiency</td><td>/ɪˈfɪʃnsi/</td><td>n. 能效；效率</td></tr>
+<tr><td>stack</td><td>/stæk/</td><td>n. 堆叠；芯片垂直叠层</td></tr>
+<tr><td>leading coefficient</td><td>/ˈliːdɪŋ ˌkəʊɪˈfɪʃnt/</td><td>n. 首项系数；多项式或级数最高阶系数</td></tr>
+<tr><td>unreviewed</td><td>/ˌʌnrɪˈvjuːd/</td><td>adj. 未经同行评审的</td></tr>
+<tr><td>preprint</td><td>/ˈpriːprɪnt/</td><td>n. 预印本；尚未正式发表的稿件</td></tr>
+<tr><td>finalist</td><td>/ˈfaɪnəlɪst/</td><td>n. 入围决赛者；终选选手</td></tr>
+<tr><td>wordplay</td><td>/ˈwɜːdpleɪ/</td><td>n. 文字游戏；双关妙语</td></tr>
+<tr><td>brevity</td><td>/ˈbrevəti/</td><td>n. 简洁；简短</td></tr>
+<tr><td>benchmark</td><td>/ˈbentʃmɑːk/</td><td>n. 基准测试；评测标准</td></tr>
+<tr><td>microcontroller</td><td>/ˌmaɪkrəʊkənˈtrəʊlə/</td><td>n. 微控制器；单片机</td></tr>
+<tr><td>echo cancellation</td><td>/ˈekəʊ ˌkænsəˈleɪʃn/</td><td>n. 回声消除</td></tr>
+<tr><td>layout</td><td>/ˈleɪaʊt/</td><td>n. 物理布局；芯片版图</td></tr>
+<tr><td>fabricated</td><td>/ˈfæbrɪkeɪtɪd/</td><td>adj. 已流片制造的；已封装生产的</td></tr>
+</table>
+<h2>朗读建议（Reading Tips）</h2><ul class="tips">
+<li>In Brief 是全天的导览，第一遍可先听 s1 抓住「AI 同时被设限与被推向更小硬件、更难题目」这条主线，再逐条精听；数字密集，建议把语速放慢到 0.9 倍，边听边对照每段中文摘要。</li>
+<li>今天多处出现大数与小数：two thousand four hundred seventy-eight pages、forty-nine point two million、seven point eighty-six times、fifty-five-nanometer，英语习惯把大数分段、小数逐位读，中文对照块里已给出阿拉伯数字便于核对。</li>
+<li>重点体会两组高频搭配：cryptanalysis safeguards / hardness assumptions / post-quantum cryptography（安全与加密）与 physical layout / electronic design automation / fabricated（芯片设计），它们贯穿今日多条新闻。</li>
+<li>第 3 段和第 6 段句子较长，朗读时可在 along with the rank equality 与 while M4 wrote the register-transfer code 处适当断句，语义会更清楚；第 4 段 Who Decides What's Funny 是标题，不必照字面读成问句。</li>
+</ul>
+<script>var currentAudio = null;
+var currentBtn = null;
+function speak(btn, id) {
+  if (currentAudio) { currentAudio.pause(); currentAudio = null; }
+  if (currentBtn && currentBtn !== btn) { currentBtn.textContent = '🔊 朗读'; currentBtn.classList.remove('playing'); }
+  if (btn._playing) { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); return; }
+  var el = document.getElementById(id);
+  var text = el ? el.textContent.trim() : '';
+  var a = new Audio('audio/2026-12-28-' + id + '.m4a');
+  currentAudio = a; currentBtn = btn;
+  btn._playing = true; btn.textContent = '⏸ 播放中'; btn.classList.add('playing');
+  a.onended = function() { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); if (currentAudio === a) { currentAudio = null; currentBtn = null; } };
+  a.onerror = function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  };
+  a.play().catch(function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  });
+}
+function toggleTrans(btn, id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.classList.toggle('show');
+  btn.classList.toggle('active');
+  btn.textContent = el.classList.contains('show') ? '🙈 隐藏' : '🌐 翻译';
+}
+</script>
+<!-- ai-news traffic pixel -->
+<img src="https://ali82.iepose.cn/i.gif?p=2026-12-28" data-ai-pixel="2026-12-28" width="1" height="1" alt="" aria-hidden="true" referrerpolicy="unsafe-url" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+</body></html>

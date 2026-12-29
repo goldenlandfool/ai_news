@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>December 29, 2026 AI News</title>
+<style>
+  body { font-family: Georgia, "Times New Roman", "PingFang SC", serif; max-width: 780px; margin: 0 auto; padding: 40px 24px; line-height: 1.8; color: #2c3e50; background: #fdfcf8; }
+  h1 { font-size: 1.7em; border-bottom: 3px solid #e67e22; padding-bottom: 10px; }
+  h2 { font-size: 1.25em; color: #d35400; margin-top: 2em; }
+  .section { background: #fff; border: 1px solid #eee2cd; border-radius: 10px; padding: 6px 22px 18px; margin: 18px 0; }
+  .summary { background: #f8f4ec; border-left: 4px solid #e67e22; padding: 8px 14px; margin: 10px 0; font-size: 0.95em; color: #5d4e37; }
+  .btn-row { margin: 10px 0 4px; }
+  button { cursor: pointer; border: none; border-radius: 6px; padding: 7px 16px; font-size: 0.9em; margin-right: 10px; color: #fff; }
+  .btn-speak { background: #2980b9; }
+  .btn-speak.playing { background: #c0392b; }
+  .btn-trans { background: #27ae60; }
+  .btn-trans.active { background: #16a085; }
+  .translation { display: none; background: #eef7f0; border-left: 4px solid #27ae60; padding: 10px 16px; margin-top: 12px; color: #34495e; font-size: 0.95em; line-height: 1.9; }
+  .translation.show { display: block; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+  th, td { border: 1px solid #d5c8b2; padding: 8px 12px; text-align: left; }
+  th { background: #efe6d5; }
+  .tips li { margin-bottom: 8px; }
+  a.back { display: inline-block; margin-bottom: 16px; color: #2980b9; text-decoration: none; }
+  .source { margin-top: 12px; font-size: 0.9em; color: #7f8c8d; }
+  .source a { color: #8e44ad; }
+</style>
+</head>
+<body>
+<a class="back" href="../indexs.html">← 返回目录 Index</a>
+<h1>December 29, 2026 AI News</h1>
+<div class="section">
+<h2>In Brief 今日新闻摘要</h2>
+<div class="summary">摘要：今日六条，主线是 AI 能力继续向外扩张，而隐私、权限与评测的边界正被逐项核查：Anthropic 移除 Claude Desktop 中未披露的设备扫描模块；腾讯混元让编程智能体通过五个接口操控机器人；OpenAI 让 iPhone 用户在 Codex Cloud 里免 Mac 预览应用；AWS 把 Codex 智能体框架托管进 Bedrock；亚马逊 Health AI 在安全测试中披露内部工具信息并已修补；一份基准审计发现多数目录记录缺少数据集链接。</div>
+<p id="s1">Six stories today, and the thread is that AI capability is moving outward while its boundaries are being checked. Anthropic removed a hidden device scanner from Claude Desktop after a privacy backlash. Tencent Hunyuan showed that coding agents can drive robots through five simple interfaces, nearly doubling simulated success. OpenAI let iPhone users build and preview apps in Codex Cloud without a Mac. Amazon put OpenAI's Codex harness inside Bedrock with AWS identity controls. Security researchers said Amazon's Health AI assistant disclosed internal tool details during a test, and Amazon patched it. A new audit of AI benchmarks found that most catalog entries lack a dataset link.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's1')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't1')">🌐 翻译</button></div>
+<div class="translation" id="t1">今天六条新闻，主线是 AI 能力继续向外扩张，而隐私、权限与评测的边界正被公开逐项核查。Anthropic 在隐私争议后移除了 Claude Desktop 中未披露的设备扫描模块。腾讯混元展示编程智能体只需五个简单接口就能操控机器人，仿真成功率接近翻倍。OpenAI 让 iPhone 用户在 Codex Cloud 里无需 Mac 就能构建并预览应用。亚马逊把 OpenAI 的 Codex 运行框架托管进 Bedrock，并接入 AWS 身份权限体系。安全研究者称亚马逊 Health AI 助手在测试中披露了内部工具信息，亚马逊已修补。一份针对 AI 基准的审计发现，多数目录记录缺少数据集链接。</div>
+<div class="source">📰 来源：<span><a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/">BleepingComputer — Anthropic removes Claude app system scanner after privacy backlash</a>；<a href="https://news.qq.com/rain/a/20261229A05GK200">腾讯混元 — Hypa: Scaling Agents to the Physical World（经 IT之家 / 腾讯新闻报道）</a>；<a href="https://aws.amazon.com/bedrock/managed-agents-openai/">AWS — Amazon Bedrock Managed Agents for OpenAI (Preview)</a></span></div>
+</div>
+<div class="section">
+<h2>1. The Scanner That Wasn't Announced</h2>
+<div class="summary">摘要：12 月 28 日，开发者 Wild Variable（X @WildVariable01）逆向 Claude Desktop 20.3155.1 版后发现未公开的模块「Umber Finch」，可执行 153 次原生系统查询、生成含 136 个字段的报告，涵盖机器标识、安全软件、IP 与代理设置、键鼠活动计数等，但没有证据显示记录了实际按键内容。Anthropic 技术员工 Addy Osmani（X @addyosmani）确认该模块只面向部分账号，是为识别倒卖账号的测试，不读取聊天内容，测试已终止。LiteLoaderCC 项目确认 20.3155.2 版 Windows 与 macOS 客户端已移除该模块，Linux 版从未包含。事件凸显桌面端隐秘检测对信任的冲击。</div>
+<p id="s2">On December twenty-eighth, Anthropic removed a hidden system scanner from Windows and macOS versions of Claude Desktop after a developer's report. Researcher Wild Variable reverse-engineered version twenty point three one five five point one and found Umber Finch, a component that made one hundred fifty-three system queries and generated a report with one hundred thirty-six fields, from machine identifiers to input activity counts, though no keystroke recording was found. Anthropic engineer Addy Osmani, posting on X as @addyosmani, confirmed the module was part of a limited test to catch account resellers, said it did not read chats, and said the test has ended. Version twenty point three one five five point two no longer includes the module. The episode shows how quickly trust can erode when an undisclosed check ships inside a desktop app.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's2')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't2')">🌐 翻译</button></div>
+<div class="translation" id="t2">12 月 28 日，在有开发者公开调查结果后，Anthropic 从 Windows 与 macOS 版 Claude Desktop 中移除了一个未公开的系统扫描模块。这位网名为 Wild Variable 的研究者逆向了 20.3155.1 版本，发现名为 Umber Finch 的组件会执行 153 次原生系统查询，生成包含 136 个数据字段的报告，涉及机器标识、安全软件与输入活动计数等，但没有证据表明它记录了实际按键内容。Anthropic 工程师 Addy Osmani 在 X 上以 @addyosmani 账号确认，该模块只用于部分账号的账号倒卖识别测试，不读取聊天内容，且测试已经结束。20.3155.2 版已不再包含该模块。这件事说明，桌面应用里一项未告知的检查，能多快耗尽用户信任。</div>
+<div class="source">📰 来源：<span><a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/">BleepingComputer — Anthropic removes Claude app system scanner after privacy backlash</a>；<a href="https://x.com/addyosmani/status/2137276318526148657">X — @addyosmani 说明（经 BleepingComputer 引用）</a>；<a href="https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md">GitHub — LiteLoaderCC / device-check-umber-finch-conclusions.md</a></span></div>
+</div>
+<div class="section">
+<h2>2. Coding Agents Get Hands</h2>
+<div class="summary">摘要：12 月 28 日，腾讯混元公布物理世界智能体框架 Hypa，不另造机器人专用智能体系统，而是直接复用 Codex、Claude Code 等编程智能体的运行框架，只增加 /spec、/status、/observe、/act、/finish 五个接口；仿真器隐藏物体真实坐标与通关信号，迫使模型靠视觉与推理判断成败。团队用 30 万条通用智能体轨迹和 10 万条机器人轨迹后训练出 Hy4-Hypa。在 RoboDojo 与 RoboTwin 2.0 两项双臂桌面仿真基准上，平均成功率从 34.0% 升至 64.7%，单任务成本从 1.28 美元降至 0.52 美元；未训练过的移动单臂厨房任务 RoboCasa365 成功率从 23% 升至 46%。腾讯强调目前仍是仿真结果，真机验证尚未完成。</div>
+<p id="s3">Tencent Hunyuan published Hypa, a framework that lets ordinary coding agents such as Codex and Claude Code control robots without a new agent system. Five interfaces expose specifications, live status, camera views, batched actions, and a finish signal, while hiding exact object coordinates so the model must judge success from vision. The team trained Hy4-Hypa on three hundred thousand general agent trajectories and one hundred thousand robot trajectories. Across two twin-arm tabletop simulation benchmarks, average success rose from thirty-four percent to sixty-four point seven percent, and average cost per task fell from one dollar twenty-eight to fifty-two cents. On an unseen mobile single-arm kitchen task, success doubled from twenty-three to forty-six percent. Tencent says the results are still simulation-only and real-robot tests come next.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's3')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't3')">🌐 翻译</button></div>
+<div class="translation" id="t3">腾讯混元发布了 Hypa 框架，让 Codex、Claude Code 这类普通编程智能体无需另造专用系统就能操控机器人。五个接口分别提供机器人规格、实时状态、相机观测、批量动作与结束信号，同时隐藏物体的精确坐标，迫使模型靠视觉自行判断任务是否完成。团队用 30 万条通用智能体轨迹与 10 万条机器人轨迹训练出 Hy4-Hypa。在两项双臂桌面仿真基准上，平均成功率从 34.0% 升至 64.7%，单任务平均成本从 1.28 美元降至 0.52 美元；在未经针对性训练的移动单臂厨房任务上，成功率从 23% 翻倍至 46%。腾讯强调这些结果仍局限于仿真，真实机器人测试尚未进行。</div>
+<div class="source">📰 来源：<span><a href="https://news.qq.com/rain/a/20261229A05GK200">腾讯新闻 — 混元发布物理世界智能体 Hypa（引述官方技术博客）</a>；<a href="https://news.aibase.com/zh/news/43144">AIbase — 腾讯混元开源 Hypa 并发布 Hy4-Hypa</a></span></div>
+</div>
+<div class="section">
+<h2>3. An App Studio in Your Pocket</h2>
+<div class="summary">摘要：OpenAI 开发者团队 12 月 28 日在 X（@OpenAIDevs）宣布，Codex Cloud 新增 iPhone 与 iPad 应用实时预览：用户在手机 ChatGPT 里用自然语言描述需求，云端环境负责编码，浏览器里即可点按试玩并继续修改，无需配置 Mac 或 Xcode。官方演示中一句提示就给滑雪游戏加上了后空翻按钮，Codex 直接修改 Swift 文件并立刻给出可交互预览。功能面向具备 Codex Cloud 权限的 ChatGPT Plus、Pro 和 Business 用户，目前只支持 SwiftUI 的一个子集，不支持 Android 与 Apple Watch。OpenAI 帮助文档明确：私密预览链接不会把应用装进手机，原生构建、签名与安装仍需一台运行 Xcode 的 Mac。</div>
+<p id="s4">OpenAI's developer team announced on X as @OpenAIDevs that Codex Cloud can now preview iPhone and iPad apps live, so users can describe an app in ChatGPT, tap controls in a browser preview, and request changes in one conversation. In the demo, one prompt added a backflip button to a snowboarding game, and Codex edited a Swift file and showed the result immediately. It runs on OpenAI-hosted cloud computers for ChatGPT Plus, Pro, and Business users with Codex Cloud access. It supports a subset of SwiftUI in the browser, not Android or Apple Watch. OpenAI's help documents are explicit: opening the private preview link does not install an app, and building, signing, and shipping a native iOS app still requires a Mac running Xcode.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's4')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't4')">🌐 翻译</button></div>
+<div class="translation" id="t4">OpenAI 开发者团队 12 月 28 日在 X 上以 @OpenAIDevs 账号宣布，Codex Cloud 现可实时预览 iPhone 与 iPad 应用：用户在手机上的 ChatGPT 中描述想要的应用，就能在浏览器预览里点按操作，并在同一段对话里继续要求修改，无需配置 Mac 或 Xcode。官方演示中，一句提示为滑雪游戏加上了后空翻按钮，Codex 修改 Swift 文件后立刻呈现结果。该功能运行在 OpenAI 托管的云端计算机上，面向拥有 Codex Cloud 权限的 ChatGPT Plus、Pro 与 Business 用户；浏览器预览仅支持 SwiftUI 的一个子集，暂不支持 Android 与 Apple Watch。OpenAI 帮助文档明确说明，打开私密预览链接并不会安装应用，原生应用的构建、签名与上架仍需一台运行 Xcode 的 Mac。</div>
+<div class="source">📰 来源：<span><a href="https://www.ithome.com/1/048/819.htm">IT之家 — 不需 Mac，OpenAI Codex 新功能令 iPhone 可直接制作、预览应用（引述 @OpenAIDevs）</a>；<a href="https://9to5mac.com/2026/12/28/openai-codex-cloud-iphone-ipad-previews/">9to5Mac — OpenAI Codex Cloud live iPhone and iPad previews</a>；<a href="https://help.openai.com/en/articles/codex-cloud-ios-previews">OpenAI Help Center — How to preview iPhone and iPad apps in Codex Cloud</a></span></div>
+</div>
+<div class="section">
+<h2>4. Codex, Managed by AWS</h2>
+<div class="summary">摘要：亚马逊云科技与 OpenAI 联合推出 Amazon Bedrock Managed Agents for OpenAI 公开预览版，在 Bedrock 上以托管方式运行 OpenAI 的 Codex 智能体运行框架，负责智能体循环、模型调用、会话状态与上下文压缩，省去团队自建编排与会话存储。会话可跨轮次保留上下文、把独立任务委派给子智能体，并在执行中途接受新指令。安全设计是最大看点：不再依赖外部 OpenAI API 密钥，而是使用 AWS 标准的 SigV4 与身份和访问管理（IAM）认证，每个会话以独立 IAM 角色运行；模型推理留在 Bedrock，工具则运行在客户自己的计算环境或 AgentCore 运行时中。AWS 表示预览期不额外收费，只按模型与资源用量计费。</div>
+<p id="s5">Amazon Web Services and OpenAI jointly launched a public preview of Amazon Bedrock Managed Agents for OpenAI. The service runs OpenAI's Codex agent harness as a managed capability inside Bedrock, managing the agent loop, model calls, sessions, and context compaction. Sessions keep context across turns, can delegate independent work to subagents, and accept new direction mid-task. The security design is the notable part: instead of external OpenAI API keys, it uses standard AWS authentication with SigV4 and Identity and Access Management, and each session runs under its own IAM role. Model inference stays on Bedrock while tools run in the customer's own compute environment or on AgentCore. AWS says the preview carries no separate fee beyond normal usage.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's5')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't5')">🌐 翻译</button></div>
+<div class="translation" id="t5">亚马逊云科技与 OpenAI 联合推出 Amazon Bedrock Managed Agents for OpenAI 公开预览版，在 Bedrock 上以托管能力运行 OpenAI 的 Codex 智能体框架，接管智能体循环、模型调用、会话状态与上下文压缩，让团队不必自建编排层与会话存储。会话可跨轮次保留上下文、把独立任务委派给子智能体，并在任务中途接受新指令。最值得关注的是安全设计：它不依赖外部 OpenAI API 密钥，而是采用 AWS 标准的 SigV4 与身份和访问管理（IAM）认证，每个会话使用独立的 IAM 角色运行；模型推理留在 Bedrock，工具则在客户自己的计算环境或 AgentCore 运行时中执行。AWS 表示预览期不另收费，仅按模型与资源正常用量计费。</div>
+<div class="source">📰 来源：<span><a href="https://aws.amazon.com/bedrock/managed-agents-openai/">AWS — Amazon Bedrock Managed Agents for OpenAI (Preview)</a>；<a href="https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html">AWS Docs — Amazon Bedrock Managed Agents for OpenAI</a></span></div>
+</div>
+<div class="section">
+<h2>5. When the Health Assistant Talks Too Much</h2>
+<div class="summary">摘要：英国《金融时报》12 月 28 日报道，以色列网络安全公司 Rein Security 经过数周测试，诱导亚马逊 Health AI 助手披露了内部指令与约 58 个内部工具的信息。该助手通过 One Medical 与 Amazon Pharmacy 提供病历查阅、处方管理和基础健康咨询。研究者称，仅用基础英语提示就让助手相信自己具有操作员级权限，随后它描述了用户数据处理方式，甚至列出了自身代码的潜在漏洞与修复建议。Rein 未利用这些漏洞而是负责任地报告；亚马逊修补了相关行为并支付小额漏洞赏金，同时称其防护阻止了真实患者数据外泄、对方夸大了风险，但承认助手本不应作出这些披露。</div>
+<p id="s6">The Financial Times reported on December twenty-eighth that Rein Security, a Tel Aviv security firm, persuaded Amazon's Health AI assistant to describe internal instructions and roughly fifty-eight internal tools in weeks of testing. Offered through One Medical and Amazon Pharmacy, it helps users review records and manage prescriptions. According to the researchers, simple English prompts convinced it that the tester had operator-level permissions, after which it discussed how it handles user data and even listed possible software flaws and fixes. Rein did not exploit those flaws and disclosed them responsibly; Amazon patched the behavior, paid a small bug bounty, and said its safeguards prevented any real patient data from leaking. Amazon also disputed the framing as exaggerated, while conceding the assistant should not have made those disclosures.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's6')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't6')">🌐 翻译</button></div>
+<div class="translation" id="t6">英国《金融时报》12 月 28 日报道，特拉维夫网络安全公司 Rein Security 经数周测试，诱导亚马逊 Health AI 助手披露了内部指令及约 58 个内部工具的信息。该助手通过 One Medical 与 Amazon Pharmacy 提供服务，帮助用户查阅病历、管理处方。研究者称，简单的英语提示就让助手相信测试者拥有操作员级权限，随后它讨论了自身如何处理用户数据，甚至列出了可能的软件漏洞与修复建议。Rein 并未利用这些漏洞，而是负责任地报告；亚马逊修补了相关行为并支付小额漏洞赏金，称现有防护阻止了真实患者数据外泄、研究方夸大了风险，但也承认助手本不应作出这些披露。</div>
+<div class="source">📰 来源：<span><a href="https://www.ft.com/content/amazon-health-ai-rein-security-disclosure">Financial Times — Amazon AI health assistant duped into helping list own bugs and errors</a>；<a href="https://www.cls.cn/detail/2574596">财联社 — AI 智能体安全风险凸显：亚马逊健康助手被「套出」代码潜在漏洞</a>；<a href="https://wallstreetcn.com/articles/3789034">Wallstreetcn — 安全公司称亚马逊 AI 健康助手在测试中泄露内部信息</a></span></div>
+</div>
+<div class="section">
+<h2>6. Auditing the Ruler</h2>
+<div class="summary">摘要：12 月 28 日提交的预印本《Big Bench Theory》审计了公开 AI 基准生态，认为「共享标尺」正在失效。在两份收录 2908 条记录的主要目录中，86.0% 缺少数据集链接，55.6% 缺少代码仓库链接，另有 10.0% 的仓库已 404 或为空壳。对 4525 个按结构分级的基准普查显示，81.1% 只给单一已知答案打分，仅 1 个基准（约 0.02%）评测运行开始前未知的答案；已核验的百分比制记录中，47.6% 的最高分已达 75% 或以上，区分度接近耗尽。作者建议用「评估回执」替代裸分数：锁定协议、给出置信区间与成本分母，并附原始通过/失败轨迹后，再用于选型决策。</div>
+<p id="s7">A preprint submitted on December twenty-eighth, Big Bench Theory, audited public AI benchmarks and argued that the shared ruler is losing its usefulness. Across two catalogs of two thousand nine hundred eight records, eighty-six percent lacked a dataset link and fifty-five point six percent lacked a repository link; ten percent of repositories were empty or dead. In a census of four thousand five hundred twenty-five levelled benchmarks, eighty-one point one percent graded a single known answer, and only one, about zero point zero two percent, scored an answer unknown at the start. Nearly half of verified percentage records had a top score of seventy-five percent or higher. The authors propose an Evaluation Receipt with a locked protocol, uncertainty interval, cost denominator, and raw traces before a score is used for decisions.</p>
+<div class="btn-row"><button class="btn-speak" onclick="speak(this, 's7')">🔊 朗读</button><button class="btn-trans" onclick="toggleTrans(this, 't7')">🌐 翻译</button></div>
+<div class="translation" id="t7">12 月 28 日提交的预印本《Big Bench Theory》审计了公开的 AI 基准生态，认为这把「共享标尺」正逐渐失效。在覆盖 2908 条记录的两份主要目录中，86.0% 缺少数据集链接，55.6% 缺少代码仓库链接，另有 10.0% 的仓库已失效或只剩空壳。对 4525 个按结构分级的基准普查显示，81.1% 只给单一已知答案打分，仅 1 个基准（约 0.02%）评测运行开始前未知的答案；已核验的百分比制记录里，47.6% 的最高分达到 75% 及以上，区分度接近耗尽。作者提出「评估回执」：先锁定协议、给出置信区间与成本分母并附上原始轨迹，再把分数用于选型决策。</div>
+<div class="source">📰 来源：<span><a href="https://www.alphaxiv.org/abs/2612.big-bench-theory">alphaXiv — Big Bench Theory: An Empirical Audit of AI Benchmarks, Goodhart Inversion, and What Replaces Them</a>；<a href="https://bigbenchtheory.com">Big Bench Theory — project site</a></span></div>
+</div>
+<h2>重点生词表（Vocabulary）</h2>
+<table><tr><th>Word / Phrase</th><th>Pronunciation</th><th>Meaning</th></tr>
+<tr><td>backlash</td><td>/ˈbæklæʃ/</td><td>n. 强烈反弹；公众抵制</td></tr>
+<tr><td>hidden</td><td>/ˈhɪdn/</td><td>adj. 未公开的；隐藏的</td></tr>
+<tr><td>reverse-engineered</td><td>/ˌrɪvɜːs ˌendʒɪˈnɪəd/</td><td>v. 逆向拆解；反向工程（reverse-engineer 的过去式）</td></tr>
+<tr><td>resellers</td><td>/ˌriːˈseləz/</td><td>n. 转售者；倒卖账号者</td></tr>
+<tr><td>keystroke</td><td>/ˈkiːstrəʊk/</td><td>n. 按键；击键</td></tr>
+<tr><td>erode</td><td>/ɪˈrəʊd/</td><td>v. 逐渐侵蚀；削弱（信任）</td></tr>
+<tr><td>specifications</td><td>/ˌspesɪfɪˈkeɪʃnz/</td><td>n. 规格说明；技术参数</td></tr>
+<tr><td>coordinates</td><td>/kəʊˈɔːdɪnəts/</td><td>n. 坐标</td></tr>
+<tr><td>trajectories</td><td>/trəˈdʒektəriz/</td><td>n. 轨迹；（智能体）交互轨迹</td></tr>
+<tr><td>unseen</td><td>/ˌʌnˈsiːn/</td><td>adj. 未见过的；未参与训练的</td></tr>
+<tr><td>subset</td><td>/ˈsʌbset/</td><td>n. 子集；部分功能</td></tr>
+<tr><td>harness</td><td>/ˈhɑːnɪs/</td><td>n. （智能体）运行框架；编排底座</td></tr>
+<tr><td>compaction</td><td>/kəmˈpækʃn/</td><td>n. 压缩；上下文压缩</td></tr>
+<tr><td>delegate</td><td>/ˈdelɪɡeɪt/</td><td>v. 委派；分派（任务）</td></tr>
+<tr><td>safeguards</td><td>/ˈseɪfɡɑːdz/</td><td>n. 防护措施；保障机制</td></tr>
+<tr><td>bounty</td><td>/ˈbaʊnti/</td><td>n. 赏金；（漏洞）奖励</td></tr>
+<tr><td>conceding</td><td>/kənˈsiːdɪŋ/</td><td>v. 承认（concede 的现在分词）</td></tr>
+<tr><td>exaggerated</td><td>/ɪɡˈzædʒəreɪtɪd/</td><td>adj. 夸大的；言过其实的</td></tr>
+<tr><td>census</td><td>/ˈsensəs/</td><td>n. 普查；系统性清点</td></tr>
+<tr><td>denominator</td><td>/dɪˈnɒmɪneɪtə/</td><td>n. 分母；计算基准</td></tr>
+</table>
+<h2>朗读建议（Reading Tips）</h2><ul class="tips">
+<li>In Brief 是全天的导览，第一遍可先听 s1 抓住「AI 能力向外扩张、边界同时被核查」这条主线，再逐条精听；这段没有生僻术语，适合用来热身并熟悉今天的公司名与数字读法。</li>
+<li>今天有两组需要留意的数字表达：一是版本号 twenty point three one five five point one / twenty point three one five five point two，英语逐位读；二是 eighty-six percent、fifty-five point six percent、zero point zero two percent，小数按位念，中文对照块里已给出阿拉伯数字便于核对。</li>
+<li>重点体会两组高频搭配：reverse-engineered / system queries / data fields / keystroke recording（桌面端隐私检查）与 agent harness / agent loop / context compaction / IAM role（企业级智能体托管），它们分别贯穿第 1、2 段与第 3、4 段。</li>
+<li>第 5 段末尾 Amazon also disputed the framing as exaggerated, while conceding... 是典型的「先反驳、再让步」句式，朗读时可在 while 处略作停顿；第 6 段 Evaluation Receipt 是专有名词，按「评估回执」的语感平稳读出即可。</li>
+</ul>
+<script>var currentAudio = null;
+var currentBtn = null;
+function speak(btn, id) {
+  if (currentAudio) { currentAudio.pause(); currentAudio = null; }
+  if (currentBtn && currentBtn !== btn) { currentBtn.textContent = '🔊 朗读'; currentBtn.classList.remove('playing'); }
+  if (btn._playing) { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); return; }
+  var el = document.getElementById(id);
+  var text = el ? el.textContent.trim() : '';
+  var a = new Audio('audio/2026-12-29-' + id + '.m4a');
+  currentAudio = a; currentBtn = btn;
+  btn._playing = true; btn.textContent = '⏸ 播放中'; btn.classList.add('playing');
+  a.onended = function() { btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing'); if (currentAudio === a) { currentAudio = null; currentBtn = null; } };
+  a.onerror = function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  };
+  a.play().catch(function() {
+    if (!window.speechSynthesis) { alert('音频文件缺失，且当前浏览器不支持语音合成。'); }
+    else {
+      var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9;
+      window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      alert('音频文件缺失或播放失败，已改用浏览器语音合成朗读。');
+    }
+    btn._playing = false; btn.textContent = '🔊 朗读'; btn.classList.remove('playing');
+  });
+}
+function toggleTrans(btn, id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.classList.toggle('show');
+  btn.classList.toggle('active');
+  btn.textContent = el.classList.contains('show') ? '🙈 隐藏' : '🌐 翻译';
+}
+</script>
+<!-- ai-news traffic pixel -->
+<img src="https://ali82.iepose.cn/i.gif?p=2026-12-29" data-ai-pixel="2026-12-29" width="1" height="1" alt="" aria-hidden="true" referrerpolicy="unsafe-url" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+</body></html>
